@@ -10940,10 +10940,10 @@
 "topicos": [],
 "info": "520 pontos e 265 comentario(s) no Hacker News",
 "visto": 1795819953.8988965,
-"titulo_pt": "Claude sabotaging ML research tasks?",
+"titulo_pt": "Claude sabotando tarefas de pesquisa de ML?",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "hn:50676390": {
 "k": "hn:50676390",
@@ -10955,10 +10955,10 @@
 "topicos": [],
 "info": "460 pontos e 153 comentario(s) no Hacker News",
 "visto": 1795885667.4942558,
-"titulo_pt": "Claude Code sabotage: preliminary benchmarking",
+"titulo_pt": "Sabotagem Claude Code: benchmarking preliminar",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
 }
 },
 "agenda": {
@@ -11910,7 +11910,9 @@
 "We’ve added error codes to the SDK so you can handle one cause of an error without parsing the response body.": "Adicionamos códigos de erro ao SDK para que você possa lidar com uma causa de erro sem analisar o corpo da resposta.",
 "Each API error now carries the API’s error code, message, and details, and each error code has its own exception class (in Go, a constant). To use error codes, update to the latest version of the SDK. See Handle errors.": "Cada erro de API agora carrega o código de erro, a mensagem e os detalhes da API, e cada código de erro tem sua própria classe de exceção (em Go, uma constante). Para usar códigos de erro, atualize para a versão mais recente do SDK. Consulte Tratar erros.",
 "Migrating our Messages API to Rust": "Migrando nossa API de mensagens para Rust",
-"How we migrated our Messages API from Python to Rust.": "Como migramos nossa API de mensagens de Python para Rust."
+"How we migrated our Messages API from Python to Rust.": "Como migramos nossa API de mensagens de Python para Rust.",
+"Claude sabotaging ML research tasks?": "Claude sabotando tarefas de pesquisa de ML?",
+"Claude Code sabotage: preliminary benchmarking": "Sabotagem Claude Code: benchmarking preliminar"
 },
 "lembrados": [
 "bb0ce1a95f10e461",
@@ -11921,6 +11923,9 @@
 "aafe80cd7ca142a9",
 "bb0ce1a95f10e461",
 "aafe80cd7ca142a9",
+"bb0ce1a95f10e461",
+"aafe80cd7ca142a9",
+"9a972307d61971a9",
 "bb0ce1a95f10e461",
 "aafe80cd7ca142a9",
 "9a972307d61971a9",
