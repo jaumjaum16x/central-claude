@@ -6822,39 +6822,29 @@
 "api:November 9, 2026": {
 "k": "api:November 9, 2026",
 "cat": "api",
-"titulo": "10 updates to the API and Console",
+"titulo": "5 updates to the API and Console",
 "url": "https://platform.claude.com/docs/en/release-notes/overview",
 "ts": 1794193200.0,
 "resumo": "",
 "topicos": [
-"We’ve launched Claude Fable 5.2 (claude-fable-5-2), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 (claude-mythos-5-2) offers the same capabilities only to organizations verified through Anthropic’s verification programs, such as the Cyber Verification Program. Both models have a 1M token context window, 128k max output tokens, and always-on adaptive thinking. They cost $8 USD per MTok of input and $40 USD per MTok of output (Claude Fable 5.1 and Claude Mythos 5.1 cost $10 USD per MTok of input and $50 USD per MTok of output). Claude Fable 5.2 is available on the Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), Claude Models on Google Cloud (Google managed), and Claude in Microsoft Foundry. See What’s new in Claude Fable 5.2 for API changes and migration guidance. For model-specific prompting patterns, see Prompting Claude Fable 5.2.",
-"Claude Fable 5.2 and Claude Mythos 5.2 enforce the prefix check for every account, whatever its age. Claude Fable 5.1 returns the error by default on accounts created on or after August 31, 2026 (see When prefix_mismatch_behavior is unset). If your code edits the system prompt, tools, or an earlier message and then sends back a Claude Fable 5.2 or Claude Mythos 5.2 thinking block from a later turn, the request returns a 400 error. Before you switch, check whether your code edits the prefix.",
-"Claude Fable 5.2 and Claude Mythos 5.2 read other models’ thinking blocks on the Claude API and Claude Models on Google Cloud (Google managed). So on those platforms, a conversation that moves onto either model keeps its reasoning. The other models include Claude Opus 5.5, Claude Sonnet 5.5, and Claude Haiku 5.5.",
-"No other model reads thinking blocks from Claude Fable 5.2 or Claude Mythos 5.2. When a conversation moves from either one to a model outside this pair, the API drops those blocks. That includes a move to Claude Opus 5.5 or Claude Fable 5.1. The request still succeeds. See Switching models mid-conversation.",
-"Claude Fable 5.2 and Claude Mythos 5.2 support computer use through the computer_toolset_20260801 toolset. A request that declares the earlier computer_20251124 tool returns a 400 error on every platform except Amazon Bedrock, where the earlier tool still works. See Migrate from computer_20251124.",
-"With the advisor tool, which is in beta, a Claude Fable 5.2 or Claude Mythos 5.2 executor accepts only Claude Fable 5.2 or Claude Mythos 5.2 as its advisor. Any other advisor returns a 400 error, so set the advisor’s model to one of these two models when you move an executor to them. Every executor model accepts Claude Fable 5.2 as its advisor. See Model compatibility.",
-"Both models require 30-day data retention, like Claude Fable 5.1 and Claude Mythos 5.1. They aren’t available under zero data retention unless expressly authorized by Anthropic. See Model-specific data retention requirements.",
-"Thinking blocks that Claude Fable 5.2 and Claude Mythos 5.2 produce work only in the account that produced them, or in an account linked to it. See Preserved thinking.",
+"We’ve launched Claude Fable 5.2 (claude-fable-5-2) and Claude Mythos 5.2 (claude-mythos-5-2), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 is available only to organizations verified through Anthropic’s verification programs, such as the Cyber Verification Program. Both cost $8 USD per MTok of input and $40 USD per MTok of output. Claude Fable 5.2 is available on the Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), Claude Models on Google Cloud (Google managed), and Claude in Microsoft Foundry. See What’s new in Claude Fable 5.2, the Claude Fable 5.2 and Claude Mythos 5.2 migration guide, and Prompting Claude Fable 5.2.",
+"Four changes from Claude Fable 5.1 can break code on these models. With prefix_mismatch_behavior unset, a request that fails the prefix check gets a 400 error on every account. Before you switch, check whether your code changes system, tools, or earlier messages. No other model reads their thinking blocks, so the API drops those blocks on a switch, with no error. The earlier computer_20251124 tool returns a 400 error everywhere except Amazon Bedrock, so move to the computer use toolset. As advisor tool executors, they accept only Claude Fable 5.2 or Claude Mythos 5.2 as the advisor, and any other advisor returns a 400 error.",
+"Thinking blocks from both models work only in the account that produced them or in an account linked to it. Both models require 30-day data retention and aren’t available under zero data retention unless expressly authorized by Anthropic.",
 "Dreams (research preview) now supports Claude Fable 5.2. See Supported models.",
 "We’ve launched fast mode for Claude Fable 5.2 in Messages API requests on the Claude API. Fast mode delivers up to 2.5x higher output tokens per second, at $16 USD per MTok of input and $80 USD per MTok of output. Set speed: \"fast\" on your request, with no beta header."
 ],
 "info": "",
 "visto": 1794420015.797185,
-"titulo_pt": "10 atualizações na API e no Console",
+"titulo_pt": "5 atualizações na API e no Console",
 "resumo_pt": "",
 "topicos_pt": [
-"Lançamos Claude Fable 5.2 (claude-fable-5-2), desenvolvido para raciocínio exigente e trabalho de agência de longo horizonte. Claude Mythos 5.2 (claude-mythos-5-2) oferece os mesmos recursos apenas para organizações verificadas por meio dos programas de verificação do Anthropic, como o Programa de Verificação Cibernética. Ambos os modelos têm uma janela de contexto de token de 1 milhão, tokens de saída máximos de 128 mil e pensamento adaptativo sempre ativo. Eles custam US$ 8 por MTok de insumo e US$ 40 por MTok de produção (Claude Fable 5.1 e Claude Mythos 5.1 custam US$ 10 por MTok de insumo e US$ 50 por MTok de produção). Claude Fable 5.2 está disponível na API Claude, Amazon Bedrock (bedrock-runtime), Claude Platform na AWS, Claude Models no Google Cloud (gerenciado pelo Anthropic), Claude Models no Google Cloud (gerenciado pelo Google) e Claude no Microsoft Foundry. Consulte Novidades no Claude Fable 5.2 para alterações na API e orientações de migração. Para padrões de prompt específicos do modelo, consulte Solicitando Claude Fable 5.2.",
-"Claude Fable 5.2 e Claude Mythos 5.2 impõem a verificação de prefixo para todas as contas, independentemente da idade. Claude Fable 5.1 retorna o erro por padrão em contas criadas em ou após 31 de agosto de 2026 (consulte Quando prefix_mismatch_behavior não está definido). Se o seu código editar o prompt do sistema, as ferramentas ou uma mensagem anterior e, em seguida, enviar de volta um bloco de pensamento Claude Fable 5.2 ou Claude Mythos 5.2 de um turno posterior, a solicitação retornará um erro 400. Antes de mudar, verifique se o seu código edita o prefixo.",
-"Claude Fable 5.2 e Claude Mythos 5.2 leem os blocos de pensamento de outros modelos na API Claude e nos modelos Claude no Google Cloud (gerenciado pelo Google). Portanto, nessas plataformas, uma conversa que passa para qualquer um dos modelos mantém seu raciocínio. Os outros modelos incluem Claude Opus 5.5, Claude Sonnet 5.5 e Claude Haiku 5.5.",
-"Nenhum outro modelo lê blocos de pensamento de Claude Fable 5.2 ou Claude Mythos 5.2. Quando uma conversa passa de um deles para um modelo fora desse par, a API descarta esses blocos. Isso inclui uma mudança para Claude Opus 5.5 ou Claude Fable 5.1. A solicitação ainda foi bem-sucedida. Consulte Troca de modelos no meio da conversa.",
-"Claude Fable 5.2 e Claude Mythos 5.2 oferecem suporte ao uso do computador por meio do conjunto de ferramentas computer_toolset_20260801. Uma solicitação que declara a ferramenta anterior computer_20251124 retorna um erro 400 em todas as plataformas, exceto Amazon Bedrock, onde a ferramenta anterior ainda funciona. Consulte Migrar do computador_20251124.",
-"Com a ferramenta Advisor, que está em versão beta, um executor Claude Fable 5.2 ou Claude Mythos 5.2 aceita apenas Claude Fable 5.2 ou Claude Mythos 5.2 como seu orientador. Qualquer outro orientador retornará um erro 400, portanto, defina o modelo do orientador para um desses dois modelos ao mover um executor para eles. Cada modelo de executor aceita Claude Fable 5.2 como seu conselheiro. Consulte Compatibilidade do modelo.",
-"Ambos os modelos requerem retenção de dados de 30 dias, como Claude Fable 5.1 e Claude Mythos 5.1. Eles não estão disponíveis sob retenção zero de dados, a menos que expressamente autorizado pela Anthropic. Consulte Requisitos de retenção de dados específicos do modelo.",
-"Bloqueia-se o pensamento de que Claude Fable 5.2 e Claude Mythos 5.2 produzem trabalho apenas na conta que os produziu, ou em uma conta vinculada a ela. Veja Pensamento preservado.",
+"We’ve launched Claude Fable 5.2 (claude-fable-5-2) and Claude Mythos 5.2 (claude-mythos-5-2), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 is available only to organizations verified through Anthropic’s verification programs, such as the Cyber Verification Program. Both cost $8 USD per MTok of input and $40 USD per MTok of output. Claude Fable 5.2 is available on the Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), Claude Models on Google Cloud (Google managed), and Claude in Microsoft Foundry. See What’s new in Claude Fable 5.2, the Claude Fable 5.2 and Claude Mythos 5.2 migration guide, and Prompting Claude Fable 5.2.",
+"Four changes from Claude Fable 5.1 can break code on these models. With prefix_mismatch_behavior unset, a request that fails the prefix check gets a 400 error on every account. Before you switch, check whether your code changes system, tools, or earlier messages. No other model reads their thinking blocks, so the API drops those blocks on a switch, with no error. The earlier computer_20251124 tool returns a 400 error everywhere except Amazon Bedrock, so move to the computer use toolset. As advisor tool executors, they accept only Claude Fable 5.2 or Claude Mythos 5.2 as the advisor, and any other advisor returns a 400 error.",
+"Thinking blocks from both models work only in the account that produced them or in an account linked to it. Both models require 30-day data retention and aren’t available under zero data retention unless expressly authorized by Anthropic.",
 "Dreams (visualização da pesquisa) agora suporta Claude Fable 5.2. Consulte Modelos suportados.",
 "Lançamos o modo rápido para Claude Fable 5.2 em solicitações da API de mensagens na API Claude. O modo rápido oferece tokens de saída até 2,5x maiores por segundo, a US$ 16 por MTok de entrada e US$ 80 por MTok de saída. Defina a velocidade: \"rápida\" conforme sua solicitação, sem cabeçalho beta."
 ],
-"pt": true
+"pt": false
 },
 "rss:https://claude.com/resources/articles/self-hosted-claude-managed-agents": {
 "k": "rss:https://claude.com/resources/articles/self-hosted-claude-managed-agents",
@@ -11594,14 +11584,14 @@
 "titulo": "We’ve launched Claude Managed Agents in beta on Amazon Bedrock.",
 "url": "https://platform.claude.com/docs/en/release-notes/overview",
 "ts": 1796094000.0,
-"resumo": "AWS operates it and bills your usage, and AWS IAM controls access. See Claude in Amazon Bedrock.",
+"resumo": "AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock.",
 "topicos": [],
 "info": "",
 "visto": 1796166021.1149008,
 "titulo_pt": "Lançamos Claude Managed Agents em versão beta no Amazon Bedrock.",
-"resumo_pt": "A AWS opera e cobra seu uso, e o AWS IAM controla o acesso. Veja Claude em Amazon Bedrock.",
+"resumo_pt": "AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock.",
 "topicos_pt": [],
-"pt": true
+"pt": false
 },
 "hn:50717029": {
 "k": "hn:50717029",
@@ -12200,6 +12190,66 @@
 "[Code Review] Improved the Repositories table in Code Review settings: it shows the review level for repositories reviewed through their GitHub organization, and opens to repositories you add"
 ],
 "pt": true
+},
+"rss:https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories": {
+"k": "rss:https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+"cat": "blog",
+"titulo": "Run Claude on premises via AWS AI Factories",
+"url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+"ts": 1796169600.0,
+"resumo": "Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.",
+"topicos": [],
+"info": "",
+"visto": 1796248677.7714653,
+"titulo_pt": "Run Claude on premises via AWS AI Factories",
+"resumo_pt": "Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.",
+"topicos_pt": [],
+"pt": false
+},
+"rss:https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws": {
+"k": "rss:https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+"cat": "blog",
+"titulo": "New ways to build with Claude on AWS",
+"url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+"ts": 1796169600.0,
+"resumo": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.",
+"topicos": [],
+"info": "",
+"visto": 1796248677.7714653,
+"titulo_pt": "New ways to build with Claude on AWS",
+"resumo_pt": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.",
+"topicos_pt": [],
+"pt": false
+},
+"rss:https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock": {
+"k": "rss:https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+"cat": "blog",
+"titulo": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+"url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+"ts": 1796169600.0,
+"resumo": "Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.",
+"topicos": [],
+"info": "",
+"visto": 1796248677.7714653,
+"titulo_pt": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+"resumo_pt": "Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.",
+"topicos_pt": [],
+"pt": false
+},
+"rss:https://www.anthropic.com/research/wellbeing-ai-use": {
+"k": "rss:https://www.anthropic.com/research/wellbeing-ai-use",
+"cat": "pesquisa",
+"titulo": "Wellbeing and AI use: A study of 2,000 Claude users",
+"url": "https://www.anthropic.com/research/wellbeing-ai-use",
+"ts": 1796169600.0,
+"resumo": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+"topicos": [],
+"info": "",
+"visto": 1796248677.7714653,
+"titulo_pt": "Wellbeing and AI use: A study of 2,000 Claude users",
+"resumo_pt": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+"topicos_pt": [],
+"pt": false
 }
 },
 "agenda": {
@@ -12951,15 +13001,6 @@
 "Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs.": "Nossos parceiros agora podem incorporar seus aplicativos diretamente no Claude, para que você e Claude possam trabalhar na mesma ferramenta, na mesma tela, sem alternar entre guias.",
 "How Curative is building a national provider network with agents on Claude": "Como a Curative está construindo uma rede nacional de provedores com agentes em Claude",
 "Curative’s deal-making agent negotiates 2,000+ provider contracts a week.": "O agente negociador da Curative negocia mais de 2.000 contratos de fornecedores por semana.",
-"10 updates to the API and Console": "10 atualizações na API e no Console",
-"We’ve launched Claude Fable 5.2 (claude-fable-5-2), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 (claude-mythos-5-2) offers the same capabilities only to organizations verified through Anthropic’s verification programs, such as the Cyber Verification Program. Both models have a 1M token context window, 128k max output tokens, and always-on adaptive thinking. They cost $8 USD per MTok of input and $40 USD per MTok of output (Claude Fable 5.1 and Claude Mythos 5.1 cost $10 USD per MTok of input and $50 USD per MTok of output). Claude Fable 5.2 is available on the Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), Claude Models on Google Cloud (Google managed), and Claude in Microsoft Foundry. See What’s new in Claude Fable 5.2 for API changes and migration guidance. For model-specific prompting patterns, see Prompting Claude Fable 5.2.": "Lançamos Claude Fable 5.2 (claude-fable-5-2), desenvolvido para raciocínio exigente e trabalho de agência de longo horizonte. Claude Mythos 5.2 (claude-mythos-5-2) oferece os mesmos recursos apenas para organizações verificadas por meio dos programas de verificação do Anthropic, como o Programa de Verificação Cibernética. Ambos os modelos têm uma janela de contexto de token de 1 milhão, tokens de saída máximos de 128 mil e pensamento adaptativo sempre ativo. Eles custam US$ 8 por MTok de insumo e US$ 40 por MTok de produção (Claude Fable 5.1 e Claude Mythos 5.1 custam US$ 10 por MTok de insumo e US$ 50 por MTok de produção). Claude Fable 5.2 está disponível na API Claude, Amazon Bedrock (bedrock-runtime), Claude Platform na AWS, Claude Models no Google Cloud (gerenciado pelo Anthropic), Claude Models no Google Cloud (gerenciado pelo Google) e Claude no Microsoft Foundry. Consulte Novidades no Claude Fable 5.2 para alterações na API e orientações de migração. Para padrões de prompt específicos do modelo, consulte Solicitando Claude Fable 5.2.",
-"Claude Fable 5.2 and Claude Mythos 5.2 enforce the prefix check for every account, whatever its age. Claude Fable 5.1 returns the error by default on accounts created on or after August 31, 2026 (see When prefix_mismatch_behavior is unset). If your code edits the system prompt, tools, or an earlier message and then sends back a Claude Fable 5.2 or Claude Mythos 5.2 thinking block from a later turn, the request returns a 400 error. Before you switch, check whether your code edits the prefix.": "Claude Fable 5.2 e Claude Mythos 5.2 impõem a verificação de prefixo para todas as contas, independentemente da idade. Claude Fable 5.1 retorna o erro por padrão em contas criadas em ou após 31 de agosto de 2026 (consulte Quando prefix_mismatch_behavior não está definido). Se o seu código editar o prompt do sistema, as ferramentas ou uma mensagem anterior e, em seguida, enviar de volta um bloco de pensamento Claude Fable 5.2 ou Claude Mythos 5.2 de um turno posterior, a solicitação retornará um erro 400. Antes de mudar, verifique se o seu código edita o prefixo.",
-"Claude Fable 5.2 and Claude Mythos 5.2 read other models’ thinking blocks on the Claude API and Claude Models on Google Cloud (Google managed). So on those platforms, a conversation that moves onto either model keeps its reasoning. The other models include Claude Opus 5.5, Claude Sonnet 5.5, and Claude Haiku 5.5.": "Claude Fable 5.2 e Claude Mythos 5.2 leem os blocos de pensamento de outros modelos na API Claude e nos modelos Claude no Google Cloud (gerenciado pelo Google). Portanto, nessas plataformas, uma conversa que passa para qualquer um dos modelos mantém seu raciocínio. Os outros modelos incluem Claude Opus 5.5, Claude Sonnet 5.5 e Claude Haiku 5.5.",
-"No other model reads thinking blocks from Claude Fable 5.2 or Claude Mythos 5.2. When a conversation moves from either one to a model outside this pair, the API drops those blocks. That includes a move to Claude Opus 5.5 or Claude Fable 5.1. The request still succeeds. See Switching models mid-conversation.": "Nenhum outro modelo lê blocos de pensamento de Claude Fable 5.2 ou Claude Mythos 5.2. Quando uma conversa passa de um deles para um modelo fora desse par, a API descarta esses blocos. Isso inclui uma mudança para Claude Opus 5.5 ou Claude Fable 5.1. A solicitação ainda foi bem-sucedida. Consulte Troca de modelos no meio da conversa.",
-"Claude Fable 5.2 and Claude Mythos 5.2 support computer use through the computer_toolset_20260801 toolset. A request that declares the earlier computer_20251124 tool returns a 400 error on every platform except Amazon Bedrock, where the earlier tool still works. See Migrate from computer_20251124.": "Claude Fable 5.2 e Claude Mythos 5.2 oferecem suporte ao uso do computador por meio do conjunto de ferramentas computer_toolset_20260801. Uma solicitação que declara a ferramenta anterior computer_20251124 retorna um erro 400 em todas as plataformas, exceto Amazon Bedrock, onde a ferramenta anterior ainda funciona. Consulte Migrar do computador_20251124.",
-"With the advisor tool, which is in beta, a Claude Fable 5.2 or Claude Mythos 5.2 executor accepts only Claude Fable 5.2 or Claude Mythos 5.2 as its advisor. Any other advisor returns a 400 error, so set the advisor’s model to one of these two models when you move an executor to them. Every executor model accepts Claude Fable 5.2 as its advisor. See Model compatibility.": "Com a ferramenta Advisor, que está em versão beta, um executor Claude Fable 5.2 ou Claude Mythos 5.2 aceita apenas Claude Fable 5.2 ou Claude Mythos 5.2 como seu orientador. Qualquer outro orientador retornará um erro 400, portanto, defina o modelo do orientador para um desses dois modelos ao mover um executor para eles. Cada modelo de executor aceita Claude Fable 5.2 como seu conselheiro. Consulte Compatibilidade do modelo.",
-"Both models require 30-day data retention, like Claude Fable 5.1 and Claude Mythos 5.1. They aren’t available under zero data retention unless expressly authorized by Anthropic. See Model-specific data retention requirements.": "Ambos os modelos requerem retenção de dados de 30 dias, como Claude Fable 5.1 e Claude Mythos 5.1. Eles não estão disponíveis sob retenção zero de dados, a menos que expressamente autorizado pela Anthropic. Consulte Requisitos de retenção de dados específicos do modelo.",
-"Thinking blocks that Claude Fable 5.2 and Claude Mythos 5.2 produce work only in the account that produced them, or in an account linked to it. See Preserved thinking.": "Bloqueia-se o pensamento de que Claude Fable 5.2 e Claude Mythos 5.2 produzem trabalho apenas na conta que os produziu, ou em uma conta vinculada a ela. Veja Pensamento preservado.",
 "Dreams (research preview) now supports Claude Fable 5.2. See Supported models.": "Dreams (visualização da pesquisa) agora suporta Claude Fable 5.2. Consulte Modelos suportados.",
 "We’ve launched fast mode for Claude Fable 5.2 in Messages API requests on the Claude API. Fast mode delivers up to 2.5x higher output tokens per second, at $16 USD per MTok of input and $80 USD per MTok of output. Set speed: \"fast\" on your request, with no beta header.": "Lançamos o modo rápido para Claude Fable 5.2 em solicitações da API de mensagens na API Claude. O modo rápido oferece tokens de saída até 2,5x maiores por segundo, a US$ 16 por MTok de entrada e US$ 80 por MTok de saída. Defina a velocidade: \"rápida\" conforme sua solicitação, sem cabeçalho beta.",
 "Operate Claude Managed Agents inside your security perimeter": "Opere Agentes Gerenciados Claude dentro do seu perímetro de segurança",
@@ -13176,7 +13217,6 @@
 "Added consent to $.prompt.submit and next.origin.isByPerson for mods: a prompt sent in answer to your press, typed command or answer counts as a turn you started": "Adicionado consentimento para $.prompt.submit e next.origin.isByPerson para mods: um prompt enviado em resposta ao seu pressionamento, comando digitado ou resposta conta como um turno que você iniciou",
 "Added wait: false to $.prompt.submit for mods: the prompt enters the running turn at its next step instead of waiting for the turn to end": "Adicionado wait: false a $.prompt.submit para mods: o prompt entra no turno em execução na próxima etapa, em vez de esperar o turno terminar",
 "We’ve launched Claude Managed Agents in beta on Amazon Bedrock.": "Lançamos Claude Managed Agents em versão beta no Amazon Bedrock.",
-"AWS operates it and bills your usage, and AWS IAM controls access. See Claude in Amazon Bedrock.": "A AWS opera e cobra seu uso, e o AWS IAM controla o acesso. Veja Claude em Amazon Bedrock.",
 "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses": "Cache de prompt de Claude de 5 minutos vs cache de 30 minutos do GPT: o custo das pausas",
 "Claude Code v2.1.334": "Claude Code v2.1.334",
 "Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)": "Adicionada uma caixa de pesquisa a /model quando a lista tiver mais de 25 modelos, nomes e IDs de modelos correspondentes; pressione ↓ para se teclas numéricas (anthropics/claude-code#99239) (anthropics/claude-code#107237)",
@@ -13244,5 +13284,5 @@
 "aafe80cd7ca142a9",
 "9a972307d61971a9"
 ],
-"dica_dia": "2026-12-01"
+"dica_dia": "2026-12-02"
 }
