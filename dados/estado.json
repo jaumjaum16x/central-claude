@@ -6838,13 +6838,13 @@
 "titulo_pt": "5 atualizações na API e no Console",
 "resumo_pt": "",
 "topicos_pt": [
-"We’ve launched Claude Fable 5.2 (claude-fable-5-2) and Claude Mythos 5.2 (claude-mythos-5-2), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 is available only to organizations verified through Anthropic’s verification programs, such as the Cyber Verification Program. Both cost $8 USD per MTok of input and $40 USD per MTok of output. Claude Fable 5.2 is available on the Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), Claude Models on Google Cloud (Google managed), and Claude in Microsoft Foundry. See What’s new in Claude Fable 5.2, the Claude Fable 5.2 and Claude Mythos 5.2 migration guide, and Prompting Claude Fable 5.2.",
-"Four changes from Claude Fable 5.1 can break code on these models. With prefix_mismatch_behavior unset, a request that fails the prefix check gets a 400 error on every account. Before you switch, check whether your code changes system, tools, or earlier messages. No other model reads their thinking blocks, so the API drops those blocks on a switch, with no error. The earlier computer_20251124 tool returns a 400 error everywhere except Amazon Bedrock, so move to the computer use toolset. As advisor tool executors, they accept only Claude Fable 5.2 or Claude Mythos 5.2 as the advisor, and any other advisor returns a 400 error.",
-"Thinking blocks from both models work only in the account that produced them or in an account linked to it. Both models require 30-day data retention and aren’t available under zero data retention unless expressly authorized by Anthropic.",
+"Lançamos Claude Fable 5.2 (claude-fable-5-2) e Claude Mythos 5.2 (claude-mythos-5-2), desenvolvidos para raciocínio exigente e trabalho de agente de longo horizonte. Claude Mythos 5.2 está disponível apenas para organizações verificadas por meio dos programas de verificação do Anthropic, como o Programa de Verificação Cibernética. Ambos custam US$ 8 por MTok de entrada e US$ 40 por MTok de produção. Claude Fable 5.2 está disponível na API Claude, Amazon Bedrock (bedrock-runtime), Claude Platform na AWS, Claude Models no Google Cloud (gerenciado pelo Anthropic), Claude Models no Google Cloud (gerenciado pelo Google) e Claude no Microsoft Foundry. Consulte Novidades em Claude Fable 5.2, o guia de migração de Claude Fable 5.2 e Claude Mythos 5.2 e Solicitando Claude Fable 5.2.",
+"Quatro alterações do Claude Fable 5.1 podem quebrar o código nesses modelos. Com prefix_mismatch_behavior não definido, uma solicitação que falha na verificação de prefixo obtém um erro 400 em todas as contas. Antes de mudar, verifique se o seu código altera o sistema, as ferramentas ou as mensagens anteriores. Nenhum outro modelo lê seus blocos de pensamento, então a API descarta esses blocos em um switch, sem erros. A ferramenta anterior computer_20251124 retorna um erro 400 em todos os lugares, exceto Amazon Bedrock, então passe para o conjunto de ferramentas de uso do computador. Como executores da ferramenta consultor, eles aceitam apenas Claude Fable 5.2 ou Claude Mythos 5.2 como orientador, e qualquer outro orientador retorna um erro 400.",
+"Os blocos de pensamento de ambos os modelos funcionam apenas na conta que os produziu ou em uma conta vinculada a ela. Ambos os modelos exigem retenção de dados por 30 dias e não estão disponíveis com retenção zero de dados, a menos que expressamente autorizado pela Anthropic.",
 "Dreams (visualização da pesquisa) agora suporta Claude Fable 5.2. Consulte Modelos suportados.",
 "Lançamos o modo rápido para Claude Fable 5.2 em solicitações da API de mensagens na API Claude. O modo rápido oferece tokens de saída até 2,5x maiores por segundo, a US$ 16 por MTok de entrada e US$ 80 por MTok de saída. Defina a velocidade: \"rápida\" conforme sua solicitação, sem cabeçalho beta."
 ],
-"pt": false
+"pt": true
 },
 "rss:https://claude.com/resources/articles/self-hosted-claude-managed-agents": {
 "k": "rss:https://claude.com/resources/articles/self-hosted-claude-managed-agents",
@@ -11589,9 +11589,9 @@
 "info": "",
 "visto": 1796166021.1149008,
 "titulo_pt": "Lançamos Claude Managed Agents em versão beta no Amazon Bedrock.",
-"resumo_pt": "AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock.",
+"resumo_pt": "A AWS opera e cobra seu uso, e o AWS IAM controla o acesso. Consulte Agentes gerenciados por Claude para Amazon Bedrock.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "hn:50717029": {
 "k": "hn:50717029",
@@ -12201,10 +12201,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796248677.7714653,
-"titulo_pt": "Run Claude on premises via AWS AI Factories",
-"resumo_pt": "Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.",
+"titulo_pt": "Execute Claude no local por meio do AWS AI Factories",
+"resumo_pt": "Acesse a família de modelos de Claude em seu próprio data center, em infraestrutura construída e operada pela AWS.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws": {
 "k": "rss:https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
@@ -12216,10 +12216,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796248677.7714653,
-"titulo_pt": "New ways to build with Claude on AWS",
-"resumo_pt": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.",
+"titulo_pt": "Novas maneiras de construir com Claude na AWS",
+"resumo_pt": "Os agentes gerenciados por Claude para Amazon Bedrock e Claude por meio do AWS AI Factories oferecem aos clientes mais opções sobre como criar agentes e onde implantar Claude.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock": {
 "k": "rss:https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
@@ -12231,10 +12231,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796248677.7714653,
-"titulo_pt": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
-"resumo_pt": "Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.",
+"titulo_pt": "Claude Managed Agents for Amazon Bedrock já está disponível em versão prévia pública",
+"resumo_pt": "Crie e implante agentes com Claude sob os controles de governança da AWS que você já usa na Bedrock.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://www.anthropic.com/research/wellbeing-ai-use": {
 "k": "rss:https://www.anthropic.com/research/wellbeing-ai-use",
@@ -12246,10 +12246,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796248677.7714653,
-"titulo_pt": "Wellbeing and AI use: A study of 2,000 Claude users",
-"resumo_pt": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+"titulo_pt": "Bem-estar e uso de IA: um estudo com 2.000 usuários de Claude",
+"resumo_pt": "Estudamos como o bem-estar de cerca de 2.000 usuários do Claude se relaciona com o uso de IA. A maneira como eles abordavam a IA tendia a estar mais intimamente ligada ao bem-estar do que o quanto eles usavam Claude.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "api:November 23, 2026": {
 "k": "api:November 23, 2026",
@@ -12272,21 +12272,21 @@
 ],
 "info": "",
 "visto": 1796334288.81631,
-"titulo_pt": "10 updates to the API and Console",
+"titulo_pt": "10 atualizações na API e no Console",
 "resumo_pt": "",
 "topicos_pt": [
-"A fix is live for an undercount of web searches in the List User Activity endpoint of the Claude Enterprise Analytics API. The top-level web_search_count did not count every search tool that Claude uses in chats, so it left out some searches. It now includes them, so it can be higher. Most of the added searches come from Chat and Cowork unified.",
-"The web search fix applies to data for November 17, 2026 (UTC), and later, so counts that you already pulled for those days can change. It does not recount earlier days.",
-"A fix is live for an undercount in the Get Connector Usage endpoint of the Claude Enterprise Analytics API. In chats that the session counting change reached, individual_auth_distinct_user_count and managed_auth_distinct_user_count left out users who used a connector. For most organizations, these counts now include most of those users. They can be higher, and can show a number where they used to be null.",
-"The connector fix applies to data for November 19, 2026 (UTC), and later, so counts that you already pulled for those days can change. It does not recount earlier days.",
-"On November 24, 2026, a fix for an undercount of project activity in the Claude Enterprise Analytics API will go live. The Get Chat Project Usage endpoint leaves out some messages in project chats. One example is messages sent after a chat moves into a Cowork cloud session. After the fix, it will count most of those messages. message_count, distinct_conversation_count, and distinct_user_count can then be higher, and more projects can appear in the results.",
-"The List User Activity endpoint will change in the same way when you filter by project_id. message_count and distinct_conversation_count can be higher, last_activity_date can be later, and more users can appear. Without the filter, some of these messages count in chat_cowork_unified_metrics.sessions.message_count. So the chat message_count for a user can be higher with the filter than without it.",
-"The project fix will apply to data for November 20, 2026 (UTC), and later, so counts that you already pulled for those days can change. It does not recount earlier days.",
-"We announced the deprecation of the Claude Opus 4.5 model (claude-opus-4-5-20251101 and claude-opus-4-5), with retirement on the Claude API scheduled for January 22, 2027. We recommend migrating to Claude Opus 5.5. See Migrating from Claude Opus 4.5 or earlier. To check which dates apply on other platforms, see Model deprecations.",
-"We’ve launched Enterprise Frontier Safeguards (EFS) in beta on Claude Platform, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed). EFS is Zero Data Retention (ZDR) for eligible organizations that use Claude’s most capable models. Anthropic doesn’t retain your prompts and responses. Encrypted copies of them, called Sealed Safety Data, go to a bucket in your own cloud account. A workspace on Anthropic-managed storage isn’t on EFS, because Anthropic stores that workspace’s Sealed Safety Data. To get access, see Setup guide.",
-"We’ve added two event types to organization webhooks, which are in beta. We send external_storage.failed when a bucket that you use as customer-owned storage fails our daily check, and external_storage.recovered when it passes again."
+"Uma correção está ativa para uma contagem insuficiente de pesquisas na web no endpoint Listar atividades do usuário da API Claude Enterprise Analytics. O web_search_count de nível superior não contou todas as ferramentas de pesquisa que Claude usa em bate-papos, por isso deixou de fora algumas pesquisas. Agora os inclui, então pode ser maior. A maioria das pesquisas adicionadas vem do Chat e do Cowork unificado.",
+"A correção da pesquisa na web se aplica aos dados de 17 de novembro de 2026 (UTC) e posteriores, portanto, as contagens que você já extraiu para esses dias podem mudar. Não conta dias anteriores.",
+"Uma correção está ativa para uma contagem insuficiente no endpoint Get Connector Usage da API Claude Enterprise Analytics. Nos chats que a contagem de sessões foi alterada, individual_auth_distinct_user_count e gerenciado_auth_distinct_user_count deixaram de fora os usuários que usaram um conector. Para a maioria das organizações, essas contagens agora incluem a maioria desses usuários. Eles podem ser maiores e mostrar um número onde costumavam ser nulos.",
+"A correção do conector se aplica aos dados de 19 de novembro de 2026 (UTC) e posteriores, portanto, as contagens que você já extraiu para esses dias podem mudar. Não conta dias anteriores.",
+"Em 24 de novembro de 2026, uma correção para uma contagem insuficiente de atividades de projeto na API Claude Enterprise Analytics será lançada. O endpoint Get Chat Project Usage deixa de fora algumas mensagens nos chats do projeto. Um exemplo são as mensagens enviadas depois que um bate-papo passa para uma sessão na nuvem Cowork. Após a correção, a maioria dessas mensagens será contada. message_count, distinto_conversation_count e distinto_user_count podem então ser maiores e mais projetos podem aparecer nos resultados.",
+"O endpoint Listar atividades do usuário mudará da mesma maneira quando você filtrar por project_id. message_count e distinto_conversation_count podem ser maiores, last_activity_date pode ser posterior e mais usuários podem aparecer. Sem o filtro, algumas dessas mensagens contam em chat_cowork_unified_metrics.sessions.message_count. Portanto, o message_count do chat para um usuário pode ser maior com o filtro do que sem ele.",
+"A correção do projeto será aplicada aos dados de 20 de novembro de 2026 (UTC) e posteriores, portanto, as contagens que você já extraiu para esses dias podem mudar. Não conta dias anteriores.",
+"Anunciamos a descontinuação do modelo Claude Opus 4.5 (claude-opus-4-5-20251101 e claude-opus-4-5), com descontinuação da API Claude agendada para 22 de janeiro de 2027. Recomendamos a migração para Claude Opus 5.5. Consulte Migrando do Claude Opus 4.5 ou anterior. Para verificar quais datas se aplicam a outras plataformas, consulte Suspensões de uso do modelo.",
+"Lançamos Enterprise Frontier Safeguards (EFS) em versão beta no Claude Platform, Claude Platform na AWS e Claude Models no Google Cloud (gerenciado pelo Anthropic). EFS é Zero Data Retention (ZDR) para organizações qualificadas que usam os modelos mais capazes de Claude. Anthropic não retém suas solicitações e respostas. Cópias criptografadas deles, chamadas de Dados de Segurança Selados, vão para um depósito em sua própria conta na nuvem. Um espaço de trabalho no armazenamento gerenciado pelo Anthropic não está no EFS, porque o Anthropic armazena os dados de segurança selados desse espaço de trabalho. Para obter acesso, consulte o guia de configuração.",
+"Adicionamos dois tipos de eventos aos webhooks da organização, que estão em versão beta. Enviamos external_storage.failed quando um bucket que você usa como armazenamento de propriedade do cliente falha em nossa verificação diária e external_storage.recovered quando passa novamente."
 ],
-"pt": false
+"pt": true
 },
 "rss:https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
 "k": "rss:https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
@@ -12298,10 +12298,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796334288.81631,
-"titulo_pt": "Joint statement on transition to post-quantum cryptography",
-"resumo_pt": "Joint statement on transition to post-quantum cryptography",
+"titulo_pt": "Declaração conjunta sobre a transição para a criptografia pós-quântica",
+"resumo_pt": "Declaração conjunta sobre a transição para a criptografia pós-quântica",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://claude.com/resources/articles/understanding-the-business-value-of-claude-code": {
 "k": "rss:https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
@@ -12313,10 +12313,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796334288.81631,
-"titulo_pt": "Understanding the business value of Claude Code",
-"resumo_pt": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
+"titulo_pt": "Compreendendo o valor comercial do Claude Code",
+"resumo_pt": "Compartilhamos as descobertas do estudo da IDC, patrocinado pela Anthropic, sobre como quatro empresas usam o Claude Code ao longo do ciclo de vida de desenvolvimento de software e o valor que elas obtiveram.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://www.anthropic.com/research/2026-midterms": {
 "k": "rss:https://www.anthropic.com/research/2026-midterms",
@@ -12328,10 +12328,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796334288.81631,
-"titulo_pt": "Looking back on the 2026 midterms",
-"resumo_pt": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+"titulo_pt": "Olhando para trás, para as provas intermediárias de 2026",
+"resumo_pt": "Vemos como as pessoas usaram Claude durante as provas intermediárias de 2026 nos EUA. No dia da eleição, cerca de 10% das conversas do US Claude.ai abordaram política, e a maioria das conversas eleitorais envolveu usuários em busca de informações.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "code:v2.1.335": {
 "k": "code:v2.1.335",
@@ -12472,18 +12472,18 @@
 "titulo_pt": "Claude Code v2.1.335",
 "resumo_pt": "",
 "topicos_pt": [
-"Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans",
-"Added Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you typed unless you arrow to a row",
-"Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file beside the chat, at the line named",
-"Added support for cloud sessions loading the plugins and mods in a repository's .claude/skills; a hook that reaches out of its plugin's folder with ../ fails there and can block shell commands",
-"Added a way to finish signing in to your organization's gateway through its identity provider from /login, over SSH or on Linux with no display",
-"Linux: Added /desktop and claude --desktop on Linux desktops",
-"Added /claude-api harness-audit to find agent harness code written for older models (loop limits, sub-agents, context management, injected reminders, session-start code) and propose fixes as a diff",
-"Added support for mods calling on() inside their session.start hook, so hooks can be registered based on a fetch or MCP call",
-"Added source and via to the session.stop mod event, saying who sent the Stop and how it arrived",
-"Added requiredByOrganization to claude plugin list --json for plugins your organization requires",
-"Added an Interrupt hook event that fires when a turn is interrupted and says whether a person, another session or the system stopped it",
-"Added /access to view the verification programs your claude.ai account is in, such as the Cyber Verification Program",
+"Adicionado claude mcp add --web para adicionar um servidor MCP remoto como um conector claude.ai do seu terminal, em planos pagos",
+"Adicionado preenchimento de guia para argumentos /model, /effort, /mcp, /advisor, /tui e /color; nestes e nos menus /plugin e /config, Enter executa o que você digitou, a menos que você direcione a seta para uma linha",
+"Adicionado clique para visualizar: em tela cheia fora do VS Code, em um repositório git e uma janela com 110 colunas ou mais, clique em um caminho de arquivo em uma resposta ou linha de ferramenta para ver o arquivo ao lado do bate-papo, na linha chamada",
+"Adicionado suporte para sessões na nuvem carregando os plugins e mods em .claude/skills de um repositório; um gancho que sai da pasta do plugin com ../ falha e pode bloquear comandos do shell",
+"Adicionada uma maneira de concluir o login no gateway da sua organização por meio do provedor de identidade de /login, por SSH ou no Linux sem exibição",
+"Linux: Adicionados /desktop e claude --desktop em desktops Linux",
+"Adicionado /claude-api chicote-audit para encontrar código de chicote de agente escrito para modelos mais antigos (limites de loop, subagentes, gerenciamento de contexto, lembretes injetados, código de início de sessão) e propor correções como uma comparação",
+"Adicionado suporte para mods chamando on() dentro de seu gancho session.start, para que os ganchos possam ser registrados com base em uma chamada fetch ou MCP",
+"Adicionado fonte e via ao evento mod session.stop, informando quem enviou o Stop e como ele chegou",
+"Adicionado requireByOrganization à lista de plug-ins claude --json para plug-ins que sua organização exige",
+"Adicionado um evento de gancho de interrupção que é acionado quando um turno é interrompido e informa se uma pessoa, outra sessão ou o sistema o interrompeu",
+"Adicionado /access para visualizar os programas de verificação em que sua conta claude.ai está, como o Programa de verificação cibernética",
 "Windows: Added the disableWindowsBashCommandSplit managed setting: on Pro and Max, true keeps Bash commands in one argument for tools matching command lines; long ones may fail (v2.1.319 or later)",
 "Fixed the model button in the Claude mobile apps keeping the old model after /model in a cloud session",
 "Fixed self-hosted runners reporting a session as failed after the service had archived it or taken it from them; post-session hooks now usually get completed or interrupted there",
@@ -12598,7 +12598,7 @@
 "[VSCode] Changed the Windows shortcuts to Alt+Y (focus Claude) and Shift+Alt+Y (new tab), since Windows takes Ctrl+Esc and Ctrl+Shift+Esc",
 "[VSCode] Changed the working indicator and the in-progress to-do mark from a star to three dots"
 ],
-"pt": false
+"pt": true
 },
 "api:December 3, 2026": {
 "k": "api:December 3, 2026",
@@ -12610,10 +12610,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796334288.81631,
-"titulo_pt": "We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code.",
-"resumo_pt": "It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS, you can manage many of these resources. On Claude Managed Agents on Amazon Bedrock, you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic.",
+"titulo_pt": "Lançamos o provedor Terraform em versão beta, para que você possa gerenciar recursos Claude Platform como código.",
+"resumo_pt": "Ele gerencia recursos da organização, como espaços de trabalho, contas de serviço, emissores de Federação de Identidade de Carga de Trabalho e regras de federação. Ele também gerencia recursos de Agentes Gerenciados Claude, como agentes, ambientes, cofres e habilidades. No Claude Models no Google Cloud (gerenciado pelo Anthropic) e no Claude Platform na AWS, você pode gerenciar muitos desses recursos. No Claude Managed Agents no Amazon Bedrock, você pode gerenciar agentes, armazenamentos de memória e memórias. Instale-o a partir do Terraform Registry com o endereço de origem anthropics/anthropic.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "code:v2.1.336": {
 "k": "code:v2.1.336",
@@ -12811,18 +12811,18 @@
 "titulo_pt": "Claude Code v2.1.336",
 "resumo_pt": "",
 "topicos_pt": [
-"Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console",
-"Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console",
-"Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run /login, once an admin has registered the /gateway-sign-in/callback address",
-"Added rows to /status for organizations managed in Anthropic's Enterprise Admin Console: the AWS profile they chose, and how their sign-in relates to your own ANTHROPIC_BASE_URL",
-"Added answering an in-process agent teammate's permission prompt from Remote Control",
-"Added search to the command lists in /help, and changed search fields to one line instead of a box",
-"Added clickable file names and labelled links in Claude Code Desktop's terminal (macOS and Linux)",
-"Added for mods: $.process.open to hold a long-lived child process, and view.isScrolledBack to tell when the fullscreen transcript is scrolled away from the bottom",
-"Added a claude plugin validate warning for a plugin with files in its bin/ folder, which claude.ai refuses; --strict now fails on such a plugin",
-"Added a line that says when automatic compaction gives up",
-"Added the time you last opened each artifact to the Artifact tool's list, so Claude can find what you opened recently",
-"Added CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS so unattended retry mode can end a subagent's wait at some usage limits instead of sleeping until they reset",
+"Adicionados ganchos e uma linha de status às configurações que o Claude Code aplica de uma organização gerenciada no Enterprise Admin Console do Anthropic, incluindo ganchos já salvos no console",
+"Adicionado suporte para um URL base nas conexões Amazon Bedrock, Mantle, Agent Platform do Google Cloud e Microsoft Foundry em organizações gerenciadas no Enterprise Admin Console do Anthropic",
+"Adicionado login do provedor de identidade para um proxy Amazon Bedrock em organizações do Enterprise Admin Console: execute /login, depois que um administrador registrar o endereço /gateway-sign-in/callback",
+"Foram adicionadas linhas a /status para organizações gerenciadas no Enterprise Admin Console do Anthropic: o perfil da AWS escolhido e como o login deles se relaciona com o seu próprio ANTHROPIC_BASE_URL",
+"Adicionada resposta ao prompt de permissão de um colega de equipe do agente em processo no Controle Remoto",
+"Adicionada pesquisa às listas de comandos em /help e alterado os campos de pesquisa para uma linha em vez de uma caixa",
+"Adicionados nomes de arquivos clicáveis e links rotulados no terminal do Claude Code Desktop (macOS e Linux)",
+"Adicionado para mods: $.process.open para manter um processo filho de longa duração e view.isScrolledBack para saber quando a transcrição em tela cheia é rolada para fora da parte inferior",
+"Adicionado um aviso de validação do plugin claude para um plugin com arquivos em sua pasta bin/, que claude.ai recusa; --strict agora falha nesse plugin",
+"Adicionada uma linha que diz quando a compactação automática desiste",
+"Adicionada a hora em que você abriu cada artefato pela última vez à lista da ferramenta Artefato, para que Claude possa encontrar o que você abriu recentemente",
+"Adicionado CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS para que o modo de nova tentativa autônoma possa encerrar a espera de um subagente em alguns limites de uso, em vez de dormir até que eles sejam reiniciados",
 "Added BASH_DEFAULT_BACKGROUND_TIMEOUT_MS to lengthen the default time limit of background shell commands in Agent SDK and cloud sessions, leaving foreground timeouts alone",
 "Added the allowedAdminConsoleOrgUUIDs managed setting: it applies an Enterprise Admin Console organization's settings after sign-in and, unlike forceLoginOrgUUID, still allows API keys and tokens",
 "Fixed a freeze when an edit or overwrite changed thousands of lines; very long diffs now show their line counts, and ctrl+o shows the whole diff",
@@ -12994,7 +12994,7 @@
 "[Claude Code on the web] Improved cloud and Remote Control sessions showing \"Some messages may be missing\": the page now usually keeps trying to load them without a click",
 "[Claude Code on the web] Improved editing a scheduled task's GitHub trigger: its repository menu now lists the task's own repositories first, replacing a second menu that could appear below it"
 ],
-"pt": false
+"pt": true
 }
 },
 "agenda": {
@@ -13946,7 +13946,63 @@
 "Fixed requests failing with thinking turned off on models that don't accept turning it off: Claude Code now resends without that setting, so the model may think on those requests": "Corrigidas solicitações que falhavam com o pensamento desativado em modelos que não aceitam desativá-lo: Claude Code agora reenvia sem essa configuração, para que o modelo possa pensar nessas solicitações",
 "Fixed sessions with an mTLS client certificate switching to expired or unusable certificate files on disk after a single temporary HTTP 400 certificate error": "Sessões corrigidas com um certificado de cliente mTLS alternando para arquivos de certificado expirados ou inutilizáveis no disco após um único erro temporário de certificado HTTP 400",
 "Fixed worktrees starting from the wrong branch or local HEAD after Claude moved into another repository, and with --worktree in some bare repositories whose default branch isn't main": "Árvores de trabalho corrigidas iniciando no branch errado ou HEAD local depois que Claude mudou para outro repositório, e com --worktree em alguns repositórios vazios cujo branch padrão não é principal",
-"Fixed resuming an unchanged worktree dropping an unpushed commit that only its branch still had": "Corrigida a retomada de uma árvore de trabalho inalterada, descartando um commit não enviado que apenas seu branch ainda tinha"
+"Fixed resuming an unchanged worktree dropping an unpushed commit that only its branch still had": "Corrigida a retomada de uma árvore de trabalho inalterada, descartando um commit não enviado que apenas seu branch ainda tinha",
+"We’ve launched Claude Fable 5.2 (claude-fable-5-2) and Claude Mythos 5.2 (claude-mythos-5-2), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 is available only to organizations verified through Anthropic’s verification programs, such as the Cyber Verification Program. Both cost $8 USD per MTok of input and $40 USD per MTok of output. Claude Fable 5.2 is available on the Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), Claude Models on Google Cloud (Google managed), and Claude in Microsoft Foundry. See What’s new in Claude Fable 5.2, the Claude Fable 5.2 and Claude Mythos 5.2 migration guide, and Prompting Claude Fable 5.2.": "Lançamos Claude Fable 5.2 (claude-fable-5-2) e Claude Mythos 5.2 (claude-mythos-5-2), desenvolvidos para raciocínio exigente e trabalho de agente de longo horizonte. Claude Mythos 5.2 está disponível apenas para organizações verificadas por meio dos programas de verificação do Anthropic, como o Programa de Verificação Cibernética. Ambos custam US$ 8 por MTok de entrada e US$ 40 por MTok de produção. Claude Fable 5.2 está disponível na API Claude, Amazon Bedrock (bedrock-runtime), Claude Platform na AWS, Claude Models no Google Cloud (gerenciado pelo Anthropic), Claude Models no Google Cloud (gerenciado pelo Google) e Claude no Microsoft Foundry. Consulte Novidades em Claude Fable 5.2, o guia de migração de Claude Fable 5.2 e Claude Mythos 5.2 e Solicitando Claude Fable 5.2.",
+"Four changes from Claude Fable 5.1 can break code on these models. With prefix_mismatch_behavior unset, a request that fails the prefix check gets a 400 error on every account. Before you switch, check whether your code changes system, tools, or earlier messages. No other model reads their thinking blocks, so the API drops those blocks on a switch, with no error. The earlier computer_20251124 tool returns a 400 error everywhere except Amazon Bedrock, so move to the computer use toolset. As advisor tool executors, they accept only Claude Fable 5.2 or Claude Mythos 5.2 as the advisor, and any other advisor returns a 400 error.": "Quatro alterações do Claude Fable 5.1 podem quebrar o código nesses modelos. Com prefix_mismatch_behavior não definido, uma solicitação que falha na verificação de prefixo obtém um erro 400 em todas as contas. Antes de mudar, verifique se o seu código altera o sistema, as ferramentas ou as mensagens anteriores. Nenhum outro modelo lê seus blocos de pensamento, então a API descarta esses blocos em um switch, sem erros. A ferramenta anterior computer_20251124 retorna um erro 400 em todos os lugares, exceto Amazon Bedrock, então passe para o conjunto de ferramentas de uso do computador. Como executores da ferramenta consultor, eles aceitam apenas Claude Fable 5.2 ou Claude Mythos 5.2 como orientador, e qualquer outro orientador retorna um erro 400.",
+"Thinking blocks from both models work only in the account that produced them or in an account linked to it. Both models require 30-day data retention and aren’t available under zero data retention unless expressly authorized by Anthropic.": "Os blocos de pensamento de ambos os modelos funcionam apenas na conta que os produziu ou em uma conta vinculada a ela. Ambos os modelos exigem retenção de dados por 30 dias e não estão disponíveis com retenção zero de dados, a menos que expressamente autorizado pela Anthropic.",
+"AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock.": "A AWS opera e cobra seu uso, e o AWS IAM controla o acesso. Consulte Agentes gerenciados por Claude para Amazon Bedrock.",
+"Run Claude on premises via AWS AI Factories": "Execute Claude no local por meio do AWS AI Factories",
+"Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.": "Acesse a família de modelos de Claude em seu próprio data center, em infraestrutura construída e operada pela AWS.",
+"New ways to build with Claude on AWS": "Novas maneiras de construir com Claude na AWS",
+"Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.": "Os agentes gerenciados por Claude para Amazon Bedrock e Claude por meio do AWS AI Factories oferecem aos clientes mais opções sobre como criar agentes e onde implantar Claude.",
+"Claude Managed Agents for Amazon Bedrock is now available in public preview": "Claude Managed Agents for Amazon Bedrock já está disponível em versão prévia pública",
+"Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.": "Crie e implante agentes com Claude sob os controles de governança da AWS que você já usa na Bedrock.",
+"Wellbeing and AI use: A study of 2,000 Claude users": "Bem-estar e uso de IA: um estudo com 2.000 usuários de Claude",
+"We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.": "Estudamos como o bem-estar de cerca de 2.000 usuários do Claude se relaciona com o uso de IA. A maneira como eles abordavam a IA tendia a estar mais intimamente ligada ao bem-estar do que o quanto eles usavam Claude.",
+"10 updates to the API and Console": "10 atualizações na API e no Console",
+"A fix is live for an undercount of web searches in the List User Activity endpoint of the Claude Enterprise Analytics API. The top-level web_search_count did not count every search tool that Claude uses in chats, so it left out some searches. It now includes them, so it can be higher. Most of the added searches come from Chat and Cowork unified.": "Uma correção está ativa para uma contagem insuficiente de pesquisas na web no endpoint Listar atividades do usuário da API Claude Enterprise Analytics. O web_search_count de nível superior não contou todas as ferramentas de pesquisa que Claude usa em bate-papos, por isso deixou de fora algumas pesquisas. Agora os inclui, então pode ser maior. A maioria das pesquisas adicionadas vem do Chat e do Cowork unificado.",
+"The web search fix applies to data for November 17, 2026 (UTC), and later, so counts that you already pulled for those days can change. It does not recount earlier days.": "A correção da pesquisa na web se aplica aos dados de 17 de novembro de 2026 (UTC) e posteriores, portanto, as contagens que você já extraiu para esses dias podem mudar. Não conta dias anteriores.",
+"A fix is live for an undercount in the Get Connector Usage endpoint of the Claude Enterprise Analytics API. In chats that the session counting change reached, individual_auth_distinct_user_count and managed_auth_distinct_user_count left out users who used a connector. For most organizations, these counts now include most of those users. They can be higher, and can show a number where they used to be null.": "Uma correção está ativa para uma contagem insuficiente no endpoint Get Connector Usage da API Claude Enterprise Analytics. Nos chats que a contagem de sessões foi alterada, individual_auth_distinct_user_count e gerenciado_auth_distinct_user_count deixaram de fora os usuários que usaram um conector. Para a maioria das organizações, essas contagens agora incluem a maioria desses usuários. Eles podem ser maiores e mostrar um número onde costumavam ser nulos.",
+"The connector fix applies to data for November 19, 2026 (UTC), and later, so counts that you already pulled for those days can change. It does not recount earlier days.": "A correção do conector se aplica aos dados de 19 de novembro de 2026 (UTC) e posteriores, portanto, as contagens que você já extraiu para esses dias podem mudar. Não conta dias anteriores.",
+"On November 24, 2026, a fix for an undercount of project activity in the Claude Enterprise Analytics API will go live. The Get Chat Project Usage endpoint leaves out some messages in project chats. One example is messages sent after a chat moves into a Cowork cloud session. After the fix, it will count most of those messages. message_count, distinct_conversation_count, and distinct_user_count can then be higher, and more projects can appear in the results.": "Em 24 de novembro de 2026, uma correção para uma contagem insuficiente de atividades de projeto na API Claude Enterprise Analytics será lançada. O endpoint Get Chat Project Usage deixa de fora algumas mensagens nos chats do projeto. Um exemplo são as mensagens enviadas depois que um bate-papo passa para uma sessão na nuvem Cowork. Após a correção, a maioria dessas mensagens será contada. message_count, distinto_conversation_count e distinto_user_count podem então ser maiores e mais projetos podem aparecer nos resultados.",
+"The List User Activity endpoint will change in the same way when you filter by project_id. message_count and distinct_conversation_count can be higher, last_activity_date can be later, and more users can appear. Without the filter, some of these messages count in chat_cowork_unified_metrics.sessions.message_count. So the chat message_count for a user can be higher with the filter than without it.": "O endpoint Listar atividades do usuário mudará da mesma maneira quando você filtrar por project_id. message_count e distinto_conversation_count podem ser maiores, last_activity_date pode ser posterior e mais usuários podem aparecer. Sem o filtro, algumas dessas mensagens contam em chat_cowork_unified_metrics.sessions.message_count. Portanto, o message_count do chat para um usuário pode ser maior com o filtro do que sem ele.",
+"The project fix will apply to data for November 20, 2026 (UTC), and later, so counts that you already pulled for those days can change. It does not recount earlier days.": "A correção do projeto será aplicada aos dados de 20 de novembro de 2026 (UTC) e posteriores, portanto, as contagens que você já extraiu para esses dias podem mudar. Não conta dias anteriores.",
+"We announced the deprecation of the Claude Opus 4.5 model (claude-opus-4-5-20251101 and claude-opus-4-5), with retirement on the Claude API scheduled for January 22, 2027. We recommend migrating to Claude Opus 5.5. See Migrating from Claude Opus 4.5 or earlier. To check which dates apply on other platforms, see Model deprecations.": "Anunciamos a descontinuação do modelo Claude Opus 4.5 (claude-opus-4-5-20251101 e claude-opus-4-5), com descontinuação da API Claude agendada para 22 de janeiro de 2027. Recomendamos a migração para Claude Opus 5.5. Consulte Migrando do Claude Opus 4.5 ou anterior. Para verificar quais datas se aplicam a outras plataformas, consulte Suspensões de uso do modelo.",
+"We’ve launched Enterprise Frontier Safeguards (EFS) in beta on Claude Platform, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed). EFS is Zero Data Retention (ZDR) for eligible organizations that use Claude’s most capable models. Anthropic doesn’t retain your prompts and responses. Encrypted copies of them, called Sealed Safety Data, go to a bucket in your own cloud account. A workspace on Anthropic-managed storage isn’t on EFS, because Anthropic stores that workspace’s Sealed Safety Data. To get access, see Setup guide.": "Lançamos Enterprise Frontier Safeguards (EFS) em versão beta no Claude Platform, Claude Platform na AWS e Claude Models no Google Cloud (gerenciado pelo Anthropic). EFS é Zero Data Retention (ZDR) para organizações qualificadas que usam os modelos mais capazes de Claude. Anthropic não retém suas solicitações e respostas. Cópias criptografadas deles, chamadas de Dados de Segurança Selados, vão para um depósito em sua própria conta na nuvem. Um espaço de trabalho no armazenamento gerenciado pelo Anthropic não está no EFS, porque o Anthropic armazena os dados de segurança selados desse espaço de trabalho. Para obter acesso, consulte o guia de configuração.",
+"We’ve added two event types to organization webhooks, which are in beta. We send external_storage.failed when a bucket that you use as customer-owned storage fails our daily check, and external_storage.recovered when it passes again.": "Adicionamos dois tipos de eventos aos webhooks da organização, que estão em versão beta. Enviamos external_storage.failed quando um bucket que você usa como armazenamento de propriedade do cliente falha em nossa verificação diária e external_storage.recovered quando passa novamente.",
+"Joint statement on transition to post-quantum cryptography": "Declaração conjunta sobre a transição para a criptografia pós-quântica",
+"Understanding the business value of Claude Code": "Compreendendo o valor comercial do Claude Code",
+"We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.": "Compartilhamos as descobertas do estudo da IDC, patrocinado pela Anthropic, sobre como quatro empresas usam o Claude Code ao longo do ciclo de vida de desenvolvimento de software e o valor que elas obtiveram.",
+"Looking back on the 2026 midterms": "Olhando para trás, para as provas intermediárias de 2026",
+"We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.": "Vemos como as pessoas usaram Claude durante as provas intermediárias de 2026 nos EUA. No dia da eleição, cerca de 10% das conversas do US Claude.ai abordaram política, e a maioria das conversas eleitorais envolveu usuários em busca de informações.",
+"Claude Code v2.1.335": "Claude Code v2.1.335",
+"Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans": "Adicionado claude mcp add --web para adicionar um servidor MCP remoto como um conector claude.ai do seu terminal, em planos pagos",
+"Added Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you typed unless you arrow to a row": "Adicionado preenchimento de guia para argumentos /model, /effort, /mcp, /advisor, /tui e /color; nestes e nos menus /plugin e /config, Enter executa o que você digitou, a menos que você direcione a seta para uma linha",
+"Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file beside the chat, at the line named": "Adicionado clique para visualizar: em tela cheia fora do VS Code, em um repositório git e uma janela com 110 colunas ou mais, clique em um caminho de arquivo em uma resposta ou linha de ferramenta para ver o arquivo ao lado do bate-papo, na linha chamada",
+"Added support for cloud sessions loading the plugins and mods in a repository's .claude/skills; a hook that reaches out of its plugin's folder with ../ fails there and can block shell commands": "Adicionado suporte para sessões na nuvem carregando os plugins e mods em .claude/skills de um repositório; um gancho que sai da pasta do plugin com ../ falha e pode bloquear comandos do shell",
+"Added a way to finish signing in to your organization's gateway through its identity provider from /login, over SSH or on Linux with no display": "Adicionada uma maneira de concluir o login no gateway da sua organização por meio do provedor de identidade de /login, por SSH ou no Linux sem exibição",
+"Linux: Added /desktop and claude --desktop on Linux desktops": "Linux: Adicionados /desktop e claude --desktop em desktops Linux",
+"Added /claude-api harness-audit to find agent harness code written for older models (loop limits, sub-agents, context management, injected reminders, session-start code) and propose fixes as a diff": "Adicionado /claude-api chicote-audit para encontrar código de chicote de agente escrito para modelos mais antigos (limites de loop, subagentes, gerenciamento de contexto, lembretes injetados, código de início de sessão) e propor correções como uma comparação",
+"Added support for mods calling on() inside their session.start hook, so hooks can be registered based on a fetch or MCP call": "Adicionado suporte para mods chamando on() dentro de seu gancho session.start, para que os ganchos possam ser registrados com base em uma chamada fetch ou MCP",
+"Added source and via to the session.stop mod event, saying who sent the Stop and how it arrived": "Adicionado fonte e via ao evento mod session.stop, informando quem enviou o Stop e como ele chegou",
+"Added requiredByOrganization to claude plugin list --json for plugins your organization requires": "Adicionado requireByOrganization à lista de plug-ins claude --json para plug-ins que sua organização exige",
+"Added an Interrupt hook event that fires when a turn is interrupted and says whether a person, another session or the system stopped it": "Adicionado um evento de gancho de interrupção que é acionado quando um turno é interrompido e informa se uma pessoa, outra sessão ou o sistema o interrompeu",
+"Added /access to view the verification programs your claude.ai account is in, such as the Cyber Verification Program": "Adicionado /access para visualizar os programas de verificação em que sua conta claude.ai está, como o Programa de verificação cibernética",
+"We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code.": "Lançamos o provedor Terraform em versão beta, para que você possa gerenciar recursos Claude Platform como código.",
+"It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS, you can manage many of these resources. On Claude Managed Agents on Amazon Bedrock, you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic.": "Ele gerencia recursos da organização, como espaços de trabalho, contas de serviço, emissores de Federação de Identidade de Carga de Trabalho e regras de federação. Ele também gerencia recursos de Agentes Gerenciados Claude, como agentes, ambientes, cofres e habilidades. No Claude Models no Google Cloud (gerenciado pelo Anthropic) e no Claude Platform na AWS, você pode gerenciar muitos desses recursos. No Claude Managed Agents no Amazon Bedrock, você pode gerenciar agentes, armazenamentos de memória e memórias. Instale-o a partir do Terraform Registry com o endereço de origem anthropics/anthropic.",
+"Claude Code v2.1.336": "Claude Code v2.1.336",
+"Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console": "Adicionados ganchos e uma linha de status às configurações que o Claude Code aplica de uma organização gerenciada no Enterprise Admin Console do Anthropic, incluindo ganchos já salvos no console",
+"Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console": "Adicionado suporte para um URL base nas conexões Amazon Bedrock, Mantle, Agent Platform do Google Cloud e Microsoft Foundry em organizações gerenciadas no Enterprise Admin Console do Anthropic",
+"Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run /login, once an admin has registered the /gateway-sign-in/callback address": "Adicionado login do provedor de identidade para um proxy Amazon Bedrock em organizações do Enterprise Admin Console: execute /login, depois que um administrador registrar o endereço /gateway-sign-in/callback",
+"Added rows to /status for organizations managed in Anthropic's Enterprise Admin Console: the AWS profile they chose, and how their sign-in relates to your own ANTHROPIC_BASE_URL": "Foram adicionadas linhas a /status para organizações gerenciadas no Enterprise Admin Console do Anthropic: o perfil da AWS escolhido e como o login deles se relaciona com o seu próprio ANTHROPIC_BASE_URL",
+"Added answering an in-process agent teammate's permission prompt from Remote Control": "Adicionada resposta ao prompt de permissão de um colega de equipe do agente em processo no Controle Remoto",
+"Added search to the command lists in /help, and changed search fields to one line instead of a box": "Adicionada pesquisa às listas de comandos em /help e alterado os campos de pesquisa para uma linha em vez de uma caixa",
+"Added clickable file names and labelled links in Claude Code Desktop's terminal (macOS and Linux)": "Adicionados nomes de arquivos clicáveis e links rotulados no terminal do Claude Code Desktop (macOS e Linux)",
+"Added for mods: $.process.open to hold a long-lived child process, and view.isScrolledBack to tell when the fullscreen transcript is scrolled away from the bottom": "Adicionado para mods: $.process.open para manter um processo filho de longa duração e view.isScrolledBack para saber quando a transcrição em tela cheia é rolada para fora da parte inferior",
+"Added a claude plugin validate warning for a plugin with files in its bin/ folder, which claude.ai refuses; --strict now fails on such a plugin": "Adicionado um aviso de validação do plugin claude para um plugin com arquivos em sua pasta bin/, que claude.ai recusa; --strict agora falha nesse plugin",
+"Added a line that says when automatic compaction gives up": "Adicionada uma linha que diz quando a compactação automática desiste",
+"Added the time you last opened each artifact to the Artifact tool's list, so Claude can find what you opened recently": "Adicionada a hora em que você abriu cada artefato pela última vez à lista da ferramenta Artefato, para que Claude possa encontrar o que você abriu recentemente",
+"Added CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS so unattended retry mode can end a subagent's wait at some usage limits instead of sleeping until they reset": "Adicionado CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS para que o modo de nova tentativa autônoma possa encerrar a espera de um subagente em alguns limites de uso, em vez de dormir até que eles sejam reiniciados"
 },
 "lembrados": [],
 "dica_dia": "2026-12-03"
