@@ -13297,6 +13297,21 @@
 "[VSCode] Removed the warning about reading outside the project from permission cards for reads and searches in the new look"
 ],
 "pt": true
+},
+"hn:50764475": {
+"k": "hn:50764475",
+"cat": "comunidade",
+"titulo": "Claude still falls for old jailbreak exploits",
+"url": "https://spectrum.ieee.org/anthropic-ipo-security",
+"ts": 1796407399,
+"resumo": "",
+"topicos": [],
+"info": "324 pontos e 184 comentario(s) no Hacker News",
+"visto": 1796442419.6025712,
+"titulo_pt": "Claude still falls for old jailbreak exploits",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": false
 }
 },
 "agenda": {
