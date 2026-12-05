@@ -13308,10 +13308,10 @@
 "topicos": [],
 "info": "324 pontos e 184 comentario(s) no Hacker News",
 "visto": 1796442419.6025712,
-"titulo_pt": "Claude still falls for old jailbreak exploits",
+"titulo_pt": "Claude ainda se apaixona por antigas façanhas de jailbreak",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
 }
 },
 "agenda": {
@@ -14338,8 +14338,9 @@
 "Fixed a long pasted ! command running twice after pasting it again to expand it": "Corrigido um arquivo colado há muito tempo! comando sendo executado duas vezes após colá-lo novamente para expandi-lo",
 "Fixed a freeze when a long diff with tabs or thousands of small hunks was shown with syntax highlighting off": "Corrigido um congelamento quando uma comparação longa com abas ou milhares de pequenos pedaços era mostrada com o realce de sintaxe desativado",
 "Fixed background sessions being restarted with \"Session not responding\" when they were only slow to start": "Corrigidas sessões em segundo plano sendo reiniciadas com \"Sessão não respondendo\" quando demoravam apenas para iniciar",
-"Fixed worktree sessions and subagents refusing commands that name a path or branch such as tests/eval or x/source": "Sessões de árvore de trabalho e subagentes corrigidos recusando comandos que nomeiam um caminho ou ramificação, como testes/eval ou x/source"
+"Fixed worktree sessions and subagents refusing commands that name a path or branch such as tests/eval or x/source": "Sessões de árvore de trabalho e subagentes corrigidos recusando comandos que nomeiam um caminho ou ramificação, como testes/eval ou x/source",
+"Claude still falls for old jailbreak exploits": "Claude ainda se apaixona por antigas façanhas de jailbreak"
 },
 "lembrados": [],
-"dica_dia": "2026-12-04"
+"dica_dia": "2026-12-05"
 }
