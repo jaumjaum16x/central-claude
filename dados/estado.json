@@ -13327,6 +13327,21 @@
 "resumo_pt": "Estamos publicando uma declaração conjunta com a OpenAI sobre os recentes avanços na criptografia, incluindo os pontos fracos que nossos pesquisadores encontraram separadamente ao testar modelos não lançados, e por que apoiamos o apelo do governo dos EUA para avançar rapidamente para padrões pós-quânticos.",
 "topicos_pt": [],
 "pt": true
+},
+"hn:50778976": {
+"k": "hn:50778976",
+"cat": "comunidade",
+"titulo": "I gave Claude a $100 drone and some instructions",
+"url": "https://oleksgorpynich.com/blog/claude-drone",
+"ts": 1796512383,
+"resumo": "",
+"topicos": [],
+"info": "315 pontos e 119 comentario(s) no Hacker News",
+"visto": 1796594485.7286625,
+"titulo_pt": "Dei a Claude um drone de US$ 100 e algumas instruções",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
 }
 },
 "agenda": {
@@ -14356,7 +14371,8 @@
 "Fixed worktree sessions and subagents refusing commands that name a path or branch such as tests/eval or x/source": "Sessões de árvore de trabalho e subagentes corrigidos recusando comandos que nomeiam um caminho ou ramificação, como testes/eval ou x/source",
 "Claude still falls for old jailbreak exploits": "Claude ainda se apaixona por antigas façanhas de jailbreak",
 "Joint statement from Anthropic and OpenAI on recent advances in cryptography": "Declaração conjunta de Anthropic e OpenAI sobre avanços recentes em criptografia",
-"We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.": "Estamos publicando uma declaração conjunta com a OpenAI sobre os recentes avanços na criptografia, incluindo os pontos fracos que nossos pesquisadores encontraram separadamente ao testar modelos não lançados, e por que apoiamos o apelo do governo dos EUA para avançar rapidamente para padrões pós-quânticos."
+"We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.": "Estamos publicando uma declaração conjunta com a OpenAI sobre os recentes avanços na criptografia, incluindo os pontos fracos que nossos pesquisadores encontraram separadamente ao testar modelos não lançados, e por que apoiamos o apelo do governo dos EUA para avançar rapidamente para padrões pós-quânticos.",
+"I gave Claude a $100 drone and some instructions": "Dei a Claude um drone de US$ 100 e algumas instruções"
 },
 "lembrados": [],
 "dica_dia": "2026-12-06"
