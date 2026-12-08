@@ -13650,6 +13650,51 @@
 "[Claude Tag] Fixed members with the Claude Tag Admin permission getting \"Couldn't load scheduled work\" on the Activity page; they can now see, pause, resume and delete channels' scheduled tasks"
 ],
 "pt": false
+},
+"rss:https://claude.com/resources/articles/workload-authorization-grant": {
+"k": "rss:https://claude.com/resources/articles/workload-authorization-grant",
+"cat": "blog",
+"titulo": "Workload Authorization Grant: an open standard for secure agent access",
+"url": "https://claude.com/resources/articles/workload-authorization-grant",
+"ts": 1796688000.0,
+"resumo": "Workload Authorization Grant: an open standard for secure agent access",
+"topicos": [],
+"info": "",
+"visto": 1796756267.177061,
+"titulo_pt": "Workload Authorization Grant: an open standard for secure agent access",
+"resumo_pt": "Workload Authorization Grant: an open standard for secure agent access",
+"topicos_pt": [],
+"pt": false
+},
+"rss:https://claude.com/resources/articles/intuit-quickbooks-in-claude": {
+"k": "rss:https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+"cat": "blog",
+"titulo": "Bringing QuickBooks Financial Platform into Claude",
+"url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+"ts": 1796688000.0,
+"resumo": "Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.",
+"topicos": [],
+"info": "",
+"visto": 1796756267.177061,
+"titulo_pt": "Bringing QuickBooks Financial Platform into Claude",
+"resumo_pt": "Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.",
+"topicos_pt": [],
+"pt": false
+},
+"hn:50809071": {
+"k": "hn:50809071",
+"cat": "comunidade",
+"titulo": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+"url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+"ts": 1796741333,
+"resumo": "",
+"topicos": [],
+"info": "366 pontos e 261 comentario(s) no Hacker News",
+"visto": 1796756267.177061,
+"titulo_pt": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": false
 }
 },
 "agenda": {
@@ -14683,5 +14728,5 @@
 "I gave Claude a $100 drone and some instructions": "Dei a Claude um drone de US$ 100 e algumas instruções"
 },
 "lembrados": [],
-"dica_dia": "2026-12-06"
+"dica_dia": "2026-12-08"
 }
