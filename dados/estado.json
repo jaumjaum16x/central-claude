@@ -13977,7 +13977,7 @@
 "api:December 9, 2026": {
 "k": "api:December 9, 2026",
 "cat": "api",
-"titulo": "9 updates to the API and Console",
+"titulo": "10 updates to the API and Console",
 "url": "https://platform.claude.com/docs/en/release-notes/overview",
 "ts": 1796785200.0,
 "resumo": "",
@@ -13988,13 +13988,14 @@
 "A Compliance Access Key with the read:compliance_org_data scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API. The Connectors API is in beta for Claude Enterprise organizations. The Activity Feed records the approvals, denials, and blocks that Enterprise Admin API keys make. See Read connectors and connector requests.",
 "The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project. The file metadata and chat messages endpoints can return the labels of files in chats too. Labels are in beta for Claude Enterprise organizations. See Microsoft Purview sensitivity labels (MIP labels).",
 "We’ve launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set async_tools to {\"type\": \"enabled\"} when you create a session. Async tools change how your client answers tool calls, so read Async tools in Claude Managed Agents first.",
+"API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the ant CLI as an admin, or use a service account’s org:admin token. With a sign-in or a token, leave ANTHROPIC_API_KEY unset. See Admin API and CLI.",
 "Security posture is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API.",
 "You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and refuses new work until you unpause the agent. Some work can continue during a pause.",
 "We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects."
 ],
 "info": "",
 "visto": 1796852090.654661,
-"titulo_pt": "9 updates to the API and Console",
+"titulo_pt": "10 atualizações na API e no Console",
 "resumo_pt": "",
 "topicos_pt": [
 "We’ve added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the calls that are allowed. API responses now show always_allow on custom tools with no policy, so update ant before your next ant apply. See Custom tools.",
@@ -14003,6 +14004,7 @@
 "A Compliance Access Key with the read:compliance_org_data scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API. The Connectors API is in beta for Claude Enterprise organizations. The Activity Feed records the approvals, denials, and blocks that Enterprise Admin API keys make. See Read connectors and connector requests.",
 "The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project. The file metadata and chat messages endpoints can return the labels of files in chats too. Labels are in beta for Claude Enterprise organizations. See Microsoft Purview sensitivity labels (MIP labels).",
 "We’ve launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set async_tools to {\"type\": \"enabled\"} when you create a session. Async tools change how your client answers tool calls, so read Async tools in Claude Managed Agents first.",
+"API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the ant CLI as an admin, or use a service account’s org:admin token. With a sign-in or a token, leave ANTHROPIC_API_KEY unset. See Admin API and CLI.",
 "Security posture is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API.",
 "You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and refuses new work until you unpause the agent. Some work can continue during a pause.",
 "We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects."
@@ -14204,6 +14206,36 @@
 "[Claude Tag] Added a read-only level for github.com repositories in admin settings, so Claude can read a repository from Slack but can't push or comment",
 "[Code Review] Fixed placeholder names in angle brackets, such as an ID in a URL path, sometimes missing from review comments on GitHub"
 ],
+"pt": false
+},
+"rss:https://claude.com/resources/articles/async-tools": {
+"k": "rss:https://claude.com/resources/articles/async-tools",
+"cat": "blog",
+"titulo": "Keep agents working while they wait for tools",
+"url": "https://claude.com/resources/articles/async-tools",
+"ts": 1796774400.0,
+"resumo": "Keep agents working while they wait for tools",
+"topicos": [],
+"info": "",
+"visto": 1796899379.1254508,
+"titulo_pt": "Keep agents working while they wait for tools",
+"resumo_pt": "Keep agents working while they wait for tools",
+"topicos_pt": [],
+"pt": false
+},
+"hn:50826435": {
+"k": "hn:50826435",
+"cat": "comunidade",
+"titulo": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+"url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+"ts": 1796840652,
+"resumo": "",
+"topicos": [],
+"info": "423 pontos e 142 comentario(s) no Hacker News",
+"visto": 1796899379.1254508,
+"titulo_pt": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+"resumo_pt": "",
+"topicos_pt": [],
 "pt": false
 }
 },
