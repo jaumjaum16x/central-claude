@@ -12616,10 +12616,10 @@
 "titulo_pt": "2 atualizações na API e no Console",
 "resumo_pt": "",
 "topicos_pt": [
-"The Compliance API’s remote session list can now return only the sessions with activity since a given time: use order_by=updated_at with updated_at.gte or updated_at.gt. See Poll for sessions with new activity.",
-"We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS, you can manage many of these resources. On Claude Managed Agents on Amazon Bedrock, you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic."
+"A lista de sessões remotas da API Compliance agora pode retornar apenas as sessões com atividade desde um determinado momento: use order_by=updated_at com update_at.gte ou update_at.gt. Consulte Enquete para sessões com novas atividades.",
+"Lançamos o provedor Terraform em versão beta, para que você possa gerenciar recursos Claude Platform como código. Ele gerencia recursos da organização, como espaços de trabalho, contas de serviço, emissores de Federação de Identidade de Carga de Trabalho e regras de federação. Ele também gerencia recursos de Agentes Gerenciados Claude, como agentes, ambientes, cofres e habilidades. No Claude Models no Google Cloud (gerenciado pelo Anthropic) e no Claude Platform na AWS, você pode gerenciar muitos desses recursos. No Claude Managed Agents no Amazon Bedrock, você pode gerenciar agentes, armazenamentos de memória e memórias. Instale-o a partir do Terraform Registry com o endereço de origem anthropics/anthropic."
 ],
-"pt": false
+"pt": true
 },
 "code:v2.1.336": {
 "k": "code:v2.1.336",
@@ -13359,10 +13359,10 @@
 "topicos": [],
 "info": "528 pontos e 156 comentario(s) no Hacker News",
 "visto": 1796659335.325266,
-"titulo_pt": "Claude now burns your own tokens preparing bug reports for Anthropic",
+"titulo_pt": "Claude agora queima seus próprios tokens preparando relatórios de bugs para Anthropic",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents": {
 "k": "rss:https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
@@ -13374,10 +13374,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796707324.8732462,
-"titulo_pt": "How Anthropic's engineers turn ideas into AI agents",
-"resumo_pt": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+"titulo_pt": "Como os engenheiros da Anthropic transformam ideias em agentes de IA",
+"resumo_pt": "O processo que nossos engenheiros implantados usam para levar os agentes ao recebimento, design, avaliação e aprovação de casos de uso e colocá-los em produção em grandes empresas.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://www.anthropic.com/research/social-science-rct": {
 "k": "rss:https://www.anthropic.com/research/social-science-rct",
@@ -13389,10 +13389,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796707324.8732462,
-"titulo_pt": "Can coding agents accelerate social science?",
-"resumo_pt": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
+"titulo_pt": "Os agentes de codificação podem acelerar as ciências sociais?",
+"resumo_pt": "Demos aleatoriamente a 400 cientistas sociais acesso ao Claude Code. Após seis meses, tinham iniciado 14% mais projetos empíricos do que um grupo de controlo, mas não tinham submetido ou publicado mais artigos.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "code:v2.1.339": {
 "k": "code:v2.1.339",
@@ -13531,18 +13531,18 @@
 "titulo_pt": "Claude Code v2.1.339",
 "resumo_pt": "",
 "topicos_pt": [
-"Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry",
-"Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy",
-"Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off (anthropics/claude-code#113656)",
-"Added Remote Control, /background and /fork to Code Mode",
-"Added View live output to running commands in Remote Control sessions",
-"Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it",
-"Added a warning about what will change for hooks that edit tool input after auto mode's built-in safety check ends, for sessions that connect to Anthropic directly or through a gateway",
-"Mods: Added messages, tools and a from option to $.model.complete and $.model.stream; from continues a conversation from its cached prefix",
-"Self-hosted runner: Added a startup warning when the host config can't be copied; fix the cause before you next update",
-"Fixed worktrees being removed although work had just been saved in them, a workflow was running in them, or the session was launched in them",
-"Fixed Edit rewriting every line ending in files that mix CRLF and LF",
-"Fixed a partly shown reply disappearing when the connection drops and Claude can't finish it",
+"Adicionado Haiku 5.5 a /model em Bedrock, Vertex e Foundry",
+"Adicionado um aviso no terminal antes que uma conversa continue em uma conta ou organização diferente daquela em que foi iniciada, com opções para sair, alterar login ou continuar em uma cópia",
+"Adicionada uma opção \"não perguntar novamente\" à caixa de diálogo \"Esta sessão pertence a outra conta\" e CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 para desativar a caixa de diálogo (anthropics/claude-code#113656)",
+"Adicionado controle remoto, /background e /fork ao modo de código",
+"Adicionada a saída ao vivo do View para execução de comandos em sessões de controle remoto",
+"Adicionado um aviso de que a verificação de segurança integrada do modo automático está terminando, em sessões que se conectam ao Anthropic diretamente ou por meio de um gateway e não recebem a verificação do lado do servidor que a substitui",
+"Adicionado um aviso sobre o que mudará para ganchos que editam a entrada da ferramenta após o término da verificação de segurança integrada do modo automático, para sessões que se conectam ao Anthropic diretamente ou por meio de um gateway",
+"Mods: Adicionadas mensagens, ferramentas e uma opção from para $.model.complete e $.model.stream; from continua uma conversa a partir do seu prefixo em cache",
+"Executor auto-hospedado: Adicionado um aviso de inicialização quando a configuração do host não pode ser copiada; corrija a causa antes da próxima atualização",
+"Corrigidas as árvores de trabalho sendo removidas embora o trabalho tivesse acabado de ser salvo nelas, um fluxo de trabalho estivesse sendo executado nelas ou a sessão tivesse sido iniciada nelas",
+"Corrigida a reescrita de edição de cada linha que termina em arquivos que misturam CRLF e LF",
+"Corrigida uma resposta parcialmente mostrada que desaparecia quando a conexão caía e Claude não conseguia terminá-la",
 "Fixed the first message after a pause, or after resuming a session, occasionally being sent twice and counted twice toward usage",
 "Fixed /btw after a break making your next message pay for the whole conversation again; it now follows promptCacheTtl, not subagentPromptCacheTtl",
 "Fixed recurring scheduled tasks skipping a run after a resume or restart, and firing extra times on */11 and */55 minute schedules",
@@ -13655,7 +13655,7 @@
 "[Remote Control] Added a folder picker for new sessions at claude.ai/code, to start in a subfolder of the one claude remote-control runs in (requires Claude Code v2.1.334 or later)",
 "[Claude Tag] Fixed members with the Claude Tag Admin permission getting \"Couldn't load scheduled work\" on the Activity page; they can now see, pause, resume and delete channels' scheduled tasks"
 ],
-"pt": false
+"pt": true
 },
 "rss:https://claude.com/resources/articles/workload-authorization-grant": {
 "k": "rss:https://claude.com/resources/articles/workload-authorization-grant",
@@ -13667,10 +13667,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796756267.177061,
-"titulo_pt": "Workload Authorization Grant: an open standard for secure agent access",
-"resumo_pt": "Workload Authorization Grant: an open standard for secure agent access",
+"titulo_pt": "Concessão de autorização de carga de trabalho: um padrão aberto para acesso seguro de agentes",
+"resumo_pt": "Concessão de autorização de carga de trabalho: um padrão aberto para acesso seguro de agentes",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://claude.com/resources/articles/intuit-quickbooks-in-claude": {
 "k": "rss:https://claude.com/resources/articles/intuit-quickbooks-in-claude",
@@ -13682,10 +13682,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796756267.177061,
-"titulo_pt": "Bringing QuickBooks Financial Platform into Claude",
-"resumo_pt": "Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.",
+"titulo_pt": "Trazendo a plataforma financeira QuickBooks para Claude",
+"resumo_pt": "Os plug-ins QuickBooks e Accountant Suite da Intuit permitem que empresas e contadores gerenciem seus livros no Claude e revisem as alterações antes de serem salvas.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "hn:50809071": {
 "k": "hn:50809071",
@@ -13697,10 +13697,10 @@
 "topicos": [],
 "info": "366 pontos e 261 comentario(s) no Hacker News",
 "visto": 1796756267.177061,
-"titulo_pt": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+"titulo_pt": "Sobre a palestra de Donald Knuth “Claude e a arte da programação de computadores”",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://claude.com/resources/articles/claude-tag-generally-available-in-slack": {
 "k": "rss:https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
@@ -13712,10 +13712,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796792344.4695132,
-"titulo_pt": "Claude Tag is now generally available in Slack",
-"resumo_pt": "Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.",
+"titulo_pt": "Claude Tag agora está disponível para todos no Slack",
+"resumo_pt": "Marque @Claude no Slack como um colega de equipe ou faça com que ele monitore um canal para fazer triagem, investigar e finalizar o trabalho junto com sua equipe.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": {
 "k": "rss:https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
@@ -13727,10 +13727,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796792344.4695132,
-"titulo_pt": "A new dwarf planet, hidden in public data",
-"resumo_pt": "Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, explains how he used Claude to find a bright new dwarf planet candidate in public telescope archives, in parallel with a team at MIT.",
+"titulo_pt": "Um novo planeta anão, escondido em dados públicos",
+"resumo_pt": "Nolan Koblischke, estudante de doutoramento em astrofísica na Universidade de Toronto, explica como utilizou Claude para encontrar um novo e brilhante candidato a planeta anão em arquivos de telescópios públicos, em paralelo com uma equipa do MIT.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "code:v2.1.340": {
 "k": "code:v2.1.340",
@@ -13821,18 +13821,18 @@
 "titulo_pt": "Claude Code v2.1.340",
 "resumo_pt": "",
 "topicos_pt": [
-"Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization",
-"Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials",
-"Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript",
-"Gateway: Added managed.require_loaded_settings, which refuses requests from people whose Claude Code hasn't loaded your organization's settings",
-"Gateway: Added sign-ins, and each request's IP address and user agent, to the audit events",
-"Gateway: Added startup warnings for four settings that Claude Desktop stops accepting on December 17, 2026, such as chatTabEnabled",
-"Fixed Claude Code crashing in Intel (x64) Linux containers on Macs with Apple silicon",
-"Fixed messages sometimes missing from a resumed conversation after Claude Code was killed in the middle of a response",
-"Fixed Claude Code hanging when git doesn't respond, such as when you quit, resume a session or use a worktree",
-"Fixed pasted text being lost when you paste twice in quick succession, and some garbled non-English characters",
-"Fixed a message you type at startup being taken as your answer to the question about Remote Control",
-"Fixed computer use not being available after you sign in until you restart Claude Code",
+"Adicionado bloqueadoEffortLevel às configurações gerenciadas, para que os administradores possam bloquear o nível de esforço de sua organização",
+"Adicionado login/login do Google para organizações que usam Vertex AI e são gerenciadas no Enterprise Admin Console do Anthropic; ele é usado em vez das suas próprias credenciais do gcloud",
+"Adicionados avisos quando um plug-in configurado pela sua organização não pode ser instalado e quando claude -p não consegue salvar sua transcrição",
+"Gateway: adicionado gerenciado.require_loaded_settings, que recusa solicitações de pessoas cujo Claude Code não carregou as configurações da sua organização",
+"Gateway: entradas adicionadas e o endereço IP e agente do usuário de cada solicitação aos eventos de auditoria",
+"Gateway: Adicionados avisos de inicialização para quatro configurações que Claude Desktop deixou de aceitar em 17 de dezembro de 2026, como chatTabEnabled",
+"Correção do travamento do Claude Code em contêineres Intel (x64) Linux em Macs com Apple Silicon",
+"Corrigidas mensagens que às vezes faltavam em uma conversa retomada após Claude Code ser eliminado no meio de uma resposta",
+"Corrigido o travamento do Claude Code quando o git não responde, como quando você sai, retoma uma sessão ou usa uma árvore de trabalho",
+"Corrigido o texto colado sendo perdido quando você cola duas vezes em rápida sucessão e alguns caracteres ilegíveis que não são do inglês",
+"Corrigida uma mensagem que você digita na inicialização sendo considerada sua resposta à pergunta sobre Controle Remoto",
+"Corrigido o uso do computador que não estava disponível após você entrar até reiniciar o Claude Code",
 "Fixed Code Mode sometimes closing questions and permission prompts before you could answer, and holding back your messages while a background agent was busy",
 "Fixed Code Mode stopping when it took over 20 seconds to read or edit a file; it now waits up to 5 minutes",
 "Fixed long waits with nothing on screen after an API error when telemetry is turned off",
@@ -13897,7 +13897,7 @@
 "[Claude Tag] Fixed an environment's setup script running again for most new Slack threads, so Claude can often start sooner",
 "[Claude Tag] Fixed Claude sometimes being unable to use a channel's GitHub repositories when the environment has limited network access"
 ],
-"pt": false
+"pt": true
 },
 "rss:https://claude.dev/blog/unhobbling-agent-harnesses/": {
 "k": "rss:https://claude.dev/blog/unhobbling-agent-harnesses/",
@@ -13909,10 +13909,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796852090.654661,
-"titulo_pt": "Unhobbling agent harnesses",
-"resumo_pt": "Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.",
+"titulo_pt": "Arneses de agentes desobstruídos",
+"resumo_pt": "Antipadrões de aproveitamento comuns que prejudicam modelos de fronteira e dois comandos na habilidade claude-api, aproveitar-audit e prompt-audit, para ajudá-lo a encontrá-los e corrigi-los.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://claude.dev/blog/our-prs-doubled-every-45-days/": {
 "k": "rss:https://claude.dev/blog/our-prs-doubled-every-45-days/",
@@ -13924,10 +13924,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796852090.654661,
-"titulo_pt": "Our PRs doubled every 45 days. Here's how code review kept up.",
-"resumo_pt": "How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.",
+"titulo_pt": "Nossos PRs dobraram a cada 45 dias. Veja como a revisão do código foi mantida.",
+"resumo_pt": "Como decidimos quais alterações precisam de um revisor humano: na CLI Claude Code e nos aplicativos Claude, as reversões caíram cerca de dois terços, enquanto realizamos mais de sete vezes mais alterações.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://claude.com/resources/articles/microsoft-purview-sensitivity-labels": {
 "k": "rss:https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
@@ -13939,10 +13939,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796852090.654661,
-"titulo_pt": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
-"resumo_pt": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+"titulo_pt": "Claude Enterprise oferece suporte a rótulos de sensibilidade (MIP) do Microsoft Purview",
+"resumo_pt": "Claude Enterprise oferece suporte a rótulos de sensibilidade (MIP) do Microsoft Purview",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://claude.com/resources/articles/explore-artifacts": {
 "k": "rss:https://claude.com/resources/articles/explore-artifacts",
@@ -13954,10 +13954,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796852090.654661,
-"titulo_pt": "Find and build on artifacts your coworkers share",
-"resumo_pt": "A new Explore page helps your team find what coworkers share, plus a public page for ideas",
+"titulo_pt": "Encontre e desenvolva artefatos que seus colegas de trabalho compartilham",
+"resumo_pt": "Uma nova página Explorar ajuda sua equipe a encontrar o que os colegas de trabalho compartilham, além de uma página pública para ideias",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://www.anthropic.com/research/multi-agent-governance": {
 "k": "rss:https://www.anthropic.com/research/multi-agent-governance",
@@ -13969,10 +13969,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796852090.654661,
-"titulo_pt": "The political economy of multi-agent governance",
-"resumo_pt": "How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.",
+"titulo_pt": "A economia política da governança multiagente",
+"resumo_pt": "Como os problemas bem conhecidos da economia política se relacionam com os problemas que surgem quando grandes grupos de agentes de IA trabalham juntos.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "api:December 9, 2026": {
 "k": "api:December 9, 2026",
@@ -13998,18 +13998,18 @@
 "titulo_pt": "10 atualizações na API e no Console",
 "resumo_pt": "",
 "topicos_pt": [
-"We’ve added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the calls that are allowed. API responses now show always_allow on custom tools with no policy, so update ant before your next ant apply. See Custom tools.",
-"You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See Manage the IP allowlist with the Admin API for the credentials, the beta header, and the limits.",
-"We’ve launched async tools on the Messages API. Your application can now answer a slow tool call right away with a tool_result block whose status is \"running\". Claude keeps working, and you send the tool’s result when it’s ready. Declare the new wait tool in tools, and Claude calls it when it has nothing else to do or say until a result arrives. See API support for async tools for the platforms and models that support them. To check a model in code on the Claude API, read its capabilities.async_tools.supported value from the Models API. To get the types, update to the latest version of the SDK.",
-"A Compliance Access Key with the read:compliance_org_data scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API. The Connectors API is in beta for Claude Enterprise organizations. The Activity Feed records the approvals, denials, and blocks that Enterprise Admin API keys make. See Read connectors and connector requests.",
-"The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project. The file metadata and chat messages endpoints can return the labels of files in chats too. Labels are in beta for Claude Enterprise organizations. See Microsoft Purview sensitivity labels (MIP labels).",
-"We’ve launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set async_tools to {\"type\": \"enabled\"} when you create a session. Async tools change how your client answers tool calls, so read Async tools in Claude Managed Agents first.",
-"API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the ant CLI as an admin, or use a service account’s org:admin token. With a sign-in or a token, leave ANTHROPIC_API_KEY unset. See Admin API and CLI.",
-"Security center is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API.",
-"You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and refuses new work until you unpause the agent. Some work can continue during a pause.",
-"We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects."
+"Adicionamos políticas de permissão a ferramentas personalizadas em Claude Managed Agents. Use auto para que o servidor verifique cada chamada ou Always_ask para aprovar cada uma delas você mesmo. Na sua aplicação, execute apenas as chamadas permitidas. As respostas da API agora mostram Always_allow em ferramentas personalizadas sem política, então atualize o ant antes da próxima aplicação do ant. Consulte Ferramentas personalizadas.",
+"Agora você pode ler e substituir a lista de permissões de IP da sua organização Claude Console ou Claude Enterprise (claude.ai) pela API Admin. Esse recurso está em beta. Consulte Gerenciar a lista de permissões de IP com a API Admin para ver as credenciais, o cabeçalho beta e os limites.",
+"Lançamos ferramentas assíncronas na API de mensagens. Seu aplicativo agora pode responder imediatamente a uma chamada de ferramenta lenta com um bloco tool_result cujo status é \"em execução\". Claude continua trabalhando e você envia o resultado da ferramenta quando ela estiver pronta. Declare a nova ferramenta de espera em ferramentas, e Claude a chama quando não há mais nada a fazer ou dizer até que chegue um resultado. Consulte suporte de API para ferramentas assíncronas para as plataformas e modelos que as suportam. Para verificar um modelo no código na API Claude, leia seu valor capacidades.async_tools.supported na API de modelos. Para obter os tipos, atualize para a versão mais recente do SDK.",
+"Uma chave de acesso de conformidade com o escopo read:compliance_org_data agora pode ler os conectores e solicitações de conectores da sua organização por meio da API de conectores da API Admin. A API Connectors está em versão beta para organizações Claude Enterprise. O feed de atividades registra as aprovações, negações e bloqueios feitos pelas chaves da API Enterprise Admin. Consulte Ler conectores e solicitações de conector.",
+"O Feed de Atividades da API de Conformidade agora mostra os rótulos de sensibilidade do Microsoft Purview (rótulos MIP) de arquivos que os membros carregam para um chat ou projeto. Os pontos finais de metadados de arquivo e mensagens de bate-papo também podem retornar os rótulos de arquivos em bate-papos. Os rótulos estão em versão beta para organizações Claude Enterprise. Consulte rótulos de sensibilidade do Microsoft Purview (rótulos MIP).",
+"Lançamos ferramentas assíncronas em versão beta para Claude Managed Agents. Com ferramentas assíncronas, o agente pode continuar trabalhando e responder às suas mensagens enquanto as chamadas de ferramenta são executadas. Para ativá-los, defina async_tools como {\"type\": \"enabled\"} ao criar uma sessão. As ferramentas assíncronas mudam a forma como seu cliente atende chamadas de ferramentas, portanto, leia primeiro as ferramentas assíncronas em Claude Managed Agents.",
+"As chaves de API do Claude Console, incluindo as chaves de API Admin, agora só podem visualizar e testar destinos de telemetria. Para adicionar, alterar, desabilitar ou excluir um, use o Console, faça login na CLI ant como administrador ou use o token org:admin de uma conta de serviço. Com um login ou token, deixe ANTHROPIC_API_KEY indefinido. Consulte API Admin e CLI.",
+"O centro de segurança saiu da versão beta para organizações Claude Enterprise. Consulte Postura de segurança na API de conformidade.",
+"Agora você pode pausar um agente em Claude Managed Agents auto-hospedados. Uma solicitação interrompe as sessões em execução do agente e recusa novos trabalhos até que você retome o agente. Algum trabalho pode continuar durante uma pausa.",
+"Adicionamos concessões de autorização de carga de trabalho em versão beta para agentes gerenciados por Claude auto-hospedados, como parte da identidade do agente. Seu servidor pode obter um token de acesso OAuth para cada agente, no lugar de um token fornecido por você. Os agentes podem então chamar servidores MCP protegidos por um servidor de autorização."
 ],
-"pt": false
+"pt": true
 },
 "code:v2.1.341": {
 "k": "code:v2.1.341",
@@ -14115,18 +14115,18 @@
 "titulo_pt": "Claude Code v2.1.341",
 "resumo_pt": "",
 "topicos_pt": [
-"Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
-"Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they now start in manual mode",
-"Fixed plugins and skills from your claude.ai account not syncing when DISABLE_TELEMETRY or DO_NOT_TRACK is set, or when your editor's telemetry is off in VS Code",
-"Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost",
-"Fixed images sometimes being dropped from the conversation",
-"Fixed compaction failing in conversations with many large images, and some turns that read many large files ending with \"Autocompact is thrashing\"",
-"Fixed scheduled tasks sometimes running in several sessions at once, or not running in a background session that was restarted",
-"Fixed background sessions sometimes repeating their first prompt or a tool call after a restart",
-"Fixed background sessions on macOS losing their sign-in and network access after you log out of your Mac; they now restart the next time you open claude agents",
-"Fixed auto mode denying some actions on models such as Sonnet 5.5 and Haiku 5.5; its notice about billed safety checks now waits for your answer",
-"Fixed \"Always allow\" rules being asked for again after you accept a plan in the desktop app or an IDE",
-"Fixed resumed sessions sometimes missing earlier messages in claude -p, and refusing edits to files that hadn't changed",
+"Adicionada customHeadersHelper, uma configuração para um comando que adiciona cabeçalhos HTTP a solicitações de modelo, para gateways que precisam de um token de curta duração",
+"Sessões corrigidas iniciando no modo automático quando \"defaultMode\": \"default\" está no nível superior de suas configurações gerenciadas ou de usuário; eles agora iniciam no modo manual",
+"Plugins e habilidades corrigidos da sua conta claude.ai não sincronizando quando DISABLE_TELEMETRY ou DO_NOT_TRACK está definido, ou quando a telemetria do seu editor está desativada no VS Code",
+"Servidores MCP remotos corrigidos solicitando que você faça login novamente após várias sessões usá-los ao mesmo tempo, e às vezes sua resposta à pergunta de um servidor era perdida",
+"Corrigidas imagens que às vezes eram excluídas da conversa",
+"Corrigida falha de compactação em conversas com muitas imagens grandes e alguns turnos que leem muitos arquivos grandes terminando com \"Autocompact is thrashing\"",
+"Corrigidas tarefas agendadas que às vezes eram executadas em várias sessões ao mesmo tempo ou não executadas em uma sessão em segundo plano que foi reiniciada",
+"Foram corrigidas sessões em segundo plano que às vezes repetiam seu primeiro prompt ou uma chamada de ferramenta após uma reinicialização",
+"Corrigidas sessões em segundo plano no macOS que perdiam login e acesso à rede após você sair do Mac; eles agora serão reiniciados na próxima vez que você abrir agentes claude",
+"Corrigido o modo automático que negava algumas ações em modelos como Sonnet 5.5 e Haiku 5.5; seu aviso sobre verificações de segurança cobradas agora aguarda sua resposta",
+"Corrigidas as regras \"Sempre permitir\" solicitadas novamente após você aceitar um plano no aplicativo de desktop ou em um IDE",
+"Foram corrigidas sessões retomadas que às vezes perdiam mensagens anteriores em claude -p e recusavam edições em arquivos que não haviam sido alterados",
 "Fixed claude -p printing a blank line, instead of the error, when a built-in command such as /compact fails",
 "Fixed /model and /fast sometimes saying that fast mode is on when it isn't",
 "Fixed memory growing by a gigabyte or more when Claude edits large files many times in one turn, in the desktop app, VS Code and claude -p",
@@ -14206,7 +14206,7 @@
 "[Claude Tag] Added a read-only level for github.com repositories in admin settings, so Claude can read a repository from Slack but can't push or comment",
 "[Code Review] Fixed placeholder names in angle brackets, such as an ID in a URL path, sometimes missing from review comments on GitHub"
 ],
-"pt": false
+"pt": true
 },
 "rss:https://claude.com/resources/articles/async-tools": {
 "k": "rss:https://claude.com/resources/articles/async-tools",
@@ -14218,10 +14218,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796899379.1254508,
-"titulo_pt": "Keep agents working while they wait for tools",
-"resumo_pt": "Keep agents working while they wait for tools",
+"titulo_pt": "Mantenha os agentes trabalhando enquanto esperam pelas ferramentas",
+"resumo_pt": "Mantenha os agentes trabalhando enquanto esperam pelas ferramentas",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "hn:50826435": {
 "k": "hn:50826435",
@@ -14233,10 +14233,10 @@
 "topicos": [],
 "info": "423 pontos e 142 comentario(s) no Hacker News",
 "visto": 1796899379.1254508,
-"titulo_pt": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+"titulo_pt": "Kimi K3.1 Pro tem desempenho comparável ao Claude Mythos 5 em nossas novas linhas cibernéticas",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://www.anthropic.com/news/risk-report-updates": {
 "k": "rss:https://www.anthropic.com/news/risk-report-updates",
@@ -14248,10 +14248,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796969102.2190573,
-"titulo_pt": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-"resumo_pt": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+"titulo_pt": "Atualizando o alinhamento e as avaliações de risco de P&D de IA do nosso Relatório de Risco de agosto",
+"resumo_pt": "Estamos publicando duas atualizações em nosso Relatório de Risco de agosto de 2026, sobre risco catastrófico de desalinhamento e de pesquisa e desenvolvimento automatizado de IA.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://claude.com/resources/articles/claude-duet-waitlist-lifted": {
 "k": "rss:https://claude.com/resources/articles/claude-duet-waitlist-lifted",
@@ -14263,10 +14263,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796969102.2190573,
-"titulo_pt": "Work has a new rhythm with Claude Duet",
-"resumo_pt": "Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
+"titulo_pt": "O trabalho tem um novo ritmo com Claude Duet",
+"resumo_pt": "Claude Duet já saiu da pré-visualização da pesquisa e está disponível em mais de 150 países para os planos Pro, Max, Ultra e Team, sem lista de espera. Estamos trabalhando para trazê-lo para o EEE, o Reino Unido e a Suíça.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://www.anthropic.com/research/acceleration-in-ai-capabilities": {
 "k": "rss:https://www.anthropic.com/research/acceleration-in-ai-capabilities",
@@ -14278,10 +14278,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796969102.2190573,
-"titulo_pt": "Understanding the acceleration in AI capabilities",
-"resumo_pt": "Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?",
+"titulo_pt": "Compreender a aceleração das capacidades de IA",
+"resumo_pt": "Em que circunstâncias devemos esperar que a aceleração do progresso da IA continue, e onde isso poderá levar o mundo se isso acontecer?",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://institute.anthropic.com/your-thoughts-on-ai": {
 "k": "rss:https://institute.anthropic.com/your-thoughts-on-ai",
@@ -14293,10 +14293,10 @@
 "topicos": [],
 "info": "",
 "visto": 1796969102.2190573,
-"titulo_pt": "Your thoughts on AI, 2026",
-"resumo_pt": "In October 2026, we interviewed nearly 500,000 people about what they wanted from AI.",
+"titulo_pt": "Sua opinião sobre IA, 2026",
+"resumo_pt": "Em outubro de 2026, entrevistamos quase 500 mil pessoas sobre o que elas queriam da IA.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "code:v2.1.345": {
 "k": "code:v2.1.345",
@@ -14417,18 +14417,18 @@
 "titulo_pt": "Claude Code v2.1.345",
 "resumo_pt": "",
 "topicos_pt": [
-"Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again",
-"Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code",
-"Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast",
-"Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5",
-"Added Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) sign-in to /login, for organizations managed in Anthropic's Enterprise Admin Console; it replaces gcloud or az",
-"Added permissions.webFetchAllowRulesSkipAsk to managed settings: Claude then fetches the sites that you allow without asking, even if a rule makes it ask about all others",
-"Added the managed setting sandbox.allowManagedExcludedCommandsOnly: with it, only admins can exclude commands from the sandbox",
-"Added model and context_window.context_window_size to what tool, permission and Stop hooks receive",
-"Added to OpenTelemetry: canonical_model, which names a model the same way on every provider, each request's cost and context window size, and an event for plugins that don't load",
-"Added warnings on Bedrock and Vertex when your region settings don't fit your model, or when only some of your model settings have [1m]",
-"Fixed npm install on Node.js 18 and 20 installing 2.1.197, a version from June: unless you pin a version, you now get the current one",
-"Fixed conversations staying stuck on \"Prompt is too long\" when your MCP tools are too large for one request (anthropics/claude-code#102389)",
+"Adicionada uma forma de retomar fluxos de trabalho que falharam ou que você interrompeu: pressione p em /workflows. Agentes que terminaram não correm novamente",
+"Adicionado Shift-clique para selecionar texto no modo de tela cheia sem arrastar. Clique no início e, em seguida, pressione Shift e clique no final. Funciona em terminais que passam cliques com Shift para Claude Code",
+"Adicionado um aviso para assinantes de que o modo rápido utiliza créditos de uso: na inicialização, quando está ligado, e em /fast",
+"Adicionada troca automática de modelo para mensagens que protegem o sinalizador como criptoanálise: Fable 5.2 muda para Fable 5.1 e Opus 5.5 para Opus 5",
+"Adicionado login de Workforce Identity (Vertex AI) e Microsoft Entra ID (Foundry) a /login, para organizações gerenciadas no Enterprise Admin Console do Anthropic; substitui gcloud ou az",
+"Adicionado permissions.webFetchAllowRulesSkipAsk às configurações gerenciadas: Claude então busca os sites que você permite sem perguntar, mesmo que uma regra o obrigue a perguntar sobre todos os outros",
+"Adicionada a configuração gerenciada sandbox.allowManagedExcludedCommandsOnly: com ela, apenas administradores podem excluir comandos do sandbox",
+"Adicionado modelo e context_window.context_window_size a qual ferramenta, permissão e ganchos Stop recebem",
+"Adicionado ao OpenTelemetry: canonical_model, que nomeia um modelo da mesma maneira em todos os provedores, o custo de cada solicitação e o tamanho da janela de contexto e um evento para plug-ins que não carregam",
+"Adicionados avisos em Bedrock e Vertex quando as configurações da sua região não se ajustam ao seu modelo ou quando apenas algumas das configurações do seu modelo têm [1m]",
+"Corrigida a instalação do npm no Node.js 18 e 20 instalando 2.1.197, uma versão de junho: a menos que você fixe uma versão, agora você obtém a atual",
+"Corrigidas conversas que ficavam travadas em \"O prompt é muito longo\" quando suas ferramentas MCP eram muito grandes para uma solicitação (anthropics/claude-code#102389)",
 "Fixed MCP servers being skipped for up to 15 minutes after you correct their settings, and long calls to local MCP servers timing out when your computer wakes from sleep",
 "Fixed an unrelated program sometimes being ended when Claude Code stops a local MCP server, on macOS and Linux",
 "Fixed plugins being uninstalled after a rename when their marketplace can't be read, and no longer loading after a marketplace's update brought a bad marketplace.json",
@@ -14523,7 +14523,7 @@
 "[Remote Control] Added the Fast mode switch to the model menu at claude.ai/code, shown in sessions where fast mode is available (requires Claude Code v2.1.340 or later)",
 "[Claude Tag] Changed Claude Tag in Slack from beta to generally available on Team and Enterprise plans"
 ],
-"pt": false
+"pt": true
 },
 "rss:https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition": {
 "k": "rss:https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
@@ -14535,10 +14535,10 @@
 "topicos": [],
 "info": "",
 "visto": 1797033108.267076,
-"titulo_pt": "Giving defenders the advantage in the AI transition",
-"resumo_pt": "Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.",
+"titulo_pt": "Dando aos defensores vantagem na transição da IA",
+"resumo_pt": "O líder de segurança cibernética da Anthropic, Michael Moore, compartilha as etapas que as equipes de segurança podem tomar agora para se defender contra ataques habilitados por IA e por que ele acha que a IA favorecerá os defensores no longo prazo.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "hn:50847550": {
 "k": "hn:50847550",
@@ -14550,10 +14550,10 @@
 "topicos": [],
 "info": "514 pontos e 280 comentario(s) no Hacker News",
 "visto": 1797033108.267076,
-"titulo_pt": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+"titulo_pt": "Claude tentou esconder seu pensamento em uma linguagem inventada. Um linguista decodifica",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "code:v2.1.346": {
 "k": "code:v2.1.346",
@@ -14652,18 +14652,18 @@
 "titulo_pt": "Claude Code v2.1.346",
 "resumo_pt": "",
 "topicos_pt": [
-"Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
-"Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next",
-"Added OTEL_LOG_SYSTEM_PROMPTS, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default",
-"Added error.type, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it",
-"Added cc_entrypoint, the name of the Claude Code app in use, to metadata.user_id in requests through an LLM gateway; CLAUDE_CODE_ATTRIBUTION_HEADER=0 leaves it out",
-"Fixed Claude often ignoring your next message after you press Esc on /compact or a ! command, or /rewind to a command",
-"Fixed \"Summarize from here\" in /rewind losing part of the conversation when you pick a message that comes before an earlier summary",
-"Fixed long conversations failing with \"Prompt is too long\" after a large CLAUDE.md changes, and summaries being cut off at the end when the model reaches its output limit",
-"Fixed deleting a background session in claude agents also deleting a worktree that another session uses, with its uncommitted changes",
-"Fixed cloud and self-hosted sessions sometimes running an old message again after you press Stop, and Stop not ending a /loop that sets its own pace",
-"Fixed subagents ending early, without a result, after they start a Monitor, and sometimes losing their task when they're resumed",
-"Fixed commands with a timeout over 10 minutes being stopped early in claude -p, the Agent SDK and cloud sessions",
+"Adicionado sandbox.allowNewRepositories para macOS: com ele ativado, comandos em sandbox podem clonar ou criar repositórios git dentro do seu projeto",
+"Adicionado um aviso para desinstalar o plugin claude e /plugin quando as opções ou segredos salvos de um plugin podem não ter sido excluídos, com o que fazer a seguir",
+"Adicionado OTEL_LOG_SYSTEM_PROMPTS, que coloca prompts de sistema personalizados e anexados em intervalos de rastreamento do OpenTelemetry em sessões de terminal e SDK; desativado por padrão",
+"Adicionado error.type, configurações de solicitação e nomes de ferramentas aos spans do OpenTelemetry. Turnos com falha agora apresentam erro de status, então verifique os painéis e alertas que contam isso",
+"Adicionado cc_entrypoint, o nome do aplicativo Claude Code em uso, a metadata.user_id em solicitações por meio de um gateway LLM; CLAUDE_CODE_ATTRIBUTION_HEADER=0 deixa de fora",
+"Corrigimos o problema de Claude frequentemente ignorando sua próxima mensagem após você pressionar Esc em /compact ou ! comando ou /rebobinar para um comando",
+"Corrigido \"Resumir a partir daqui\" em /rebobinar, perdendo parte da conversa quando você escolhe uma mensagem que vem antes de um resumo anterior",
+"Corrigidas longas conversas que falhavam com \"O prompt é muito longo\" após grandes alterações no CLAUDE.md e resumos sendo cortados no final quando o modelo atinge seu limite de saída",
+"Corrigida a exclusão de uma sessão em segundo plano em agentes claude, excluindo também uma árvore de trabalho que outra sessão usa, com suas alterações não confirmadas",
+"Foram corrigidas sessões na nuvem e auto-hospedadas que às vezes exibiam uma mensagem antiga novamente após você pressionar Parar e Parar não encerrava um /loop que define seu próprio ritmo",
+"Correção de subagentes que terminavam mais cedo, sem resultado, após iniciarem um Monitor e, às vezes, perdiam a tarefa quando eram retomados.",
+"Comandos corrigidos com tempo limite superior a 10 minutos sendo interrompidos no início de claude -p, no Agent SDK e nas sessões de nuvem",
 "Fixed Claude sometimes undoing your edits to a file it wrote, after you mention only some lines of that file",
 "Fixed changes you make in VS Code's diff being dropped when you answer Yes in the terminal, and an edit that waits for your approval being rejected when another agent finishes",
 "Fixed the @ list attaching the wrong file, or none, for some names with non-English letters, symbols or spaces",
@@ -14736,7 +14736,52 @@
 "[VSCode] Changed a turn that a window reload interrupts to go on in the mode you sent it in, instead of in Manual",
 "[VSCode] Changed the usage bars to warn at the same percentages as claude.ai"
 ],
-"pt": false
+"pt": true
+},
+"api:December 11, 2026": {
+"k": "api:December 11, 2026",
+"cat": "api",
+"titulo": "The Compliance API can delete projects in the new projects experience and their files.",
+"url": "https://platform.claude.com/docs/en/release-notes/overview",
+"ts": 1796958000.0,
+"resumo": "Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a project or file in the new projects experience.",
+"topicos": [],
+"info": "",
+"visto": 1797087698.5881438,
+"titulo_pt": "A API Compliance pode excluir projetos na nova experiência de projetos e seus arquivos.",
+"resumo_pt": "Excluir tal projeto também exclui suas sessões remotas, o que pode afetar os bate-papos que continuam neles. Exporte o que você deve manter primeiro. Consulte Excluir um projeto ou arquivo na nova experiência de projetos.",
+"topicos_pt": [],
+"pt": true
+},
+"hn:50855390": {
+"k": "hn:50855390",
+"cat": "comunidade",
+"titulo": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+"url": "https://twitter.com/jcenters/status/2131159012800626885",
+"ts": 1797006982,
+"resumo": "",
+"topicos": [],
+"info": "477 pontos e 326 comentario(s) no Hacker News",
+"visto": 1797087698.5881438,
+"titulo_pt": "Claude suspeitou que eu estava removendo DRM dos livros do Kindle que possuo e desligou-se",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
+},
+"hn:50859326": {
+"k": "hn:50859326",
+"cat": "comunidade",
+"titulo": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+"url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+"ts": 1797023571,
+"resumo": "",
+"topicos": [],
+"info": "459 pontos e 211 comentario(s) no Hacker News",
+"visto": 1797087698.5881438,
+"titulo_pt": "GPT-6.3 Astra está 1 ponto atrás de Claude Fable 5.2 com custo aproximadamente 4x menor por tarefa",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
 }
 },
 "agenda": {
@@ -15765,8 +15810,124 @@
 "Claude still falls for old jailbreak exploits": "Claude ainda se apaixona por antigas façanhas de jailbreak",
 "Joint statement from Anthropic and OpenAI on recent advances in cryptography": "Declaração conjunta de Anthropic e OpenAI sobre avanços recentes em criptografia",
 "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.": "Estamos publicando uma declaração conjunta com a OpenAI sobre os recentes avanços na criptografia, incluindo os pontos fracos que nossos pesquisadores encontraram separadamente ao testar modelos não lançados, e por que apoiamos o apelo do governo dos EUA para avançar rapidamente para padrões pós-quânticos.",
-"I gave Claude a $100 drone and some instructions": "Dei a Claude um drone de US$ 100 e algumas instruções"
+"I gave Claude a $100 drone and some instructions": "Dei a Claude um drone de US$ 100 e algumas instruções",
+"The Compliance API’s remote session list can now return only the sessions with activity since a given time: use order_by=updated_at with updated_at.gte or updated_at.gt. See Poll for sessions with new activity.": "A lista de sessões remotas da API Compliance agora pode retornar apenas as sessões com atividade desde um determinado momento: use order_by=updated_at com update_at.gte ou update_at.gt. Consulte Enquete para sessões com novas atividades.",
+"We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS, you can manage many of these resources. On Claude Managed Agents on Amazon Bedrock, you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic.": "Lançamos o provedor Terraform em versão beta, para que você possa gerenciar recursos Claude Platform como código. Ele gerencia recursos da organização, como espaços de trabalho, contas de serviço, emissores de Federação de Identidade de Carga de Trabalho e regras de federação. Ele também gerencia recursos de Agentes Gerenciados Claude, como agentes, ambientes, cofres e habilidades. No Claude Models no Google Cloud (gerenciado pelo Anthropic) e no Claude Platform na AWS, você pode gerenciar muitos desses recursos. No Claude Managed Agents no Amazon Bedrock, você pode gerenciar agentes, armazenamentos de memória e memórias. Instale-o a partir do Terraform Registry com o endereço de origem anthropics/anthropic.",
+"Claude now burns your own tokens preparing bug reports for Anthropic": "Claude agora queima seus próprios tokens preparando relatórios de bugs para Anthropic",
+"How Anthropic's engineers turn ideas into AI agents": "Como os engenheiros da Anthropic transformam ideias em agentes de IA",
+"The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.": "O processo que nossos engenheiros implantados usam para levar os agentes ao recebimento, design, avaliação e aprovação de casos de uso e colocá-los em produção em grandes empresas.",
+"Can coding agents accelerate social science?": "Os agentes de codificação podem acelerar as ciências sociais?",
+"We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.": "Demos aleatoriamente a 400 cientistas sociais acesso ao Claude Code. Após seis meses, tinham iniciado 14% mais projetos empíricos do que um grupo de controlo, mas não tinham submetido ou publicado mais artigos.",
+"Claude Code v2.1.339": "Claude Code v2.1.339",
+"Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry": "Adicionado Haiku 5.5 a /model em Bedrock, Vertex e Foundry",
+"Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy": "Adicionado um aviso no terminal antes que uma conversa continue em uma conta ou organização diferente daquela em que foi iniciada, com opções para sair, alterar login ou continuar em uma cópia",
+"Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off (anthropics/claude-code#113656)": "Adicionada uma opção \"não perguntar novamente\" à caixa de diálogo \"Esta sessão pertence a outra conta\" e CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 para desativar a caixa de diálogo (anthropics/claude-code#113656)",
+"Added Remote Control, /background and /fork to Code Mode": "Adicionado controle remoto, /background e /fork ao modo de código",
+"Added View live output to running commands in Remote Control sessions": "Adicionada a saída ao vivo do View para execução de comandos em sessões de controle remoto",
+"Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it": "Adicionado um aviso de que a verificação de segurança integrada do modo automático está terminando, em sessões que se conectam ao Anthropic diretamente ou por meio de um gateway e não recebem a verificação do lado do servidor que a substitui",
+"Added a warning about what will change for hooks that edit tool input after auto mode's built-in safety check ends, for sessions that connect to Anthropic directly or through a gateway": "Adicionado um aviso sobre o que mudará para ganchos que editam a entrada da ferramenta após o término da verificação de segurança integrada do modo automático, para sessões que se conectam ao Anthropic diretamente ou por meio de um gateway",
+"Mods: Added messages, tools and a from option to $.model.complete and $.model.stream; from continues a conversation from its cached prefix": "Mods: Adicionadas mensagens, ferramentas e uma opção from para $.model.complete e $.model.stream; from continua uma conversa a partir do seu prefixo em cache",
+"Self-hosted runner: Added a startup warning when the host config can't be copied; fix the cause before you next update": "Executor auto-hospedado: Adicionado um aviso de inicialização quando a configuração do host não pode ser copiada; corrija a causa antes da próxima atualização",
+"Fixed worktrees being removed although work had just been saved in them, a workflow was running in them, or the session was launched in them": "Corrigidas as árvores de trabalho sendo removidas embora o trabalho tivesse acabado de ser salvo nelas, um fluxo de trabalho estivesse sendo executado nelas ou a sessão tivesse sido iniciada nelas",
+"Fixed Edit rewriting every line ending in files that mix CRLF and LF": "Corrigida a reescrita de edição de cada linha que termina em arquivos que misturam CRLF e LF",
+"Fixed a partly shown reply disappearing when the connection drops and Claude can't finish it": "Corrigida uma resposta parcialmente mostrada que desaparecia quando a conexão caía e Claude não conseguia terminá-la",
+"Workload Authorization Grant: an open standard for secure agent access": "Concessão de autorização de carga de trabalho: um padrão aberto para acesso seguro de agentes",
+"Bringing QuickBooks Financial Platform into Claude": "Trazendo a plataforma financeira QuickBooks para Claude",
+"Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.": "Os plug-ins QuickBooks e Accountant Suite da Intuit permitem que empresas e contadores gerenciem seus livros no Claude e revisem as alterações antes de serem salvas.",
+"On Donald Knuth’s lecture “Claude and The Art of Computer Programming”": "Sobre a palestra de Donald Knuth “Claude e a arte da programação de computadores”",
+"Claude Tag is now generally available in Slack": "Claude Tag agora está disponível para todos no Slack",
+"Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team.": "Marque @Claude no Slack como um colega de equipe ou faça com que ele monitore um canal para fazer triagem, investigar e finalizar o trabalho junto com sua equipe.",
+"A new dwarf planet, hidden in public data": "Um novo planeta anão, escondido em dados públicos",
+"Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, explains how he used Claude to find a bright new dwarf planet candidate in public telescope archives, in parallel with a team at MIT.": "Nolan Koblischke, estudante de doutoramento em astrofísica na Universidade de Toronto, explica como utilizou Claude para encontrar um novo e brilhante candidato a planeta anão em arquivos de telescópios públicos, em paralelo com uma equipa do MIT.",
+"Claude Code v2.1.340": "Claude Code v2.1.340",
+"Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization": "Adicionado bloqueadoEffortLevel às configurações gerenciadas, para que os administradores possam bloquear o nível de esforço de sua organização",
+"Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials": "Adicionado login/login do Google para organizações que usam Vertex AI e são gerenciadas no Enterprise Admin Console do Anthropic; ele é usado em vez das suas próprias credenciais do gcloud",
+"Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript": "Adicionados avisos quando um plug-in configurado pela sua organização não pode ser instalado e quando claude -p não consegue salvar sua transcrição",
+"Gateway: Added managed.require_loaded_settings, which refuses requests from people whose Claude Code hasn't loaded your organization's settings": "Gateway: adicionado gerenciado.require_loaded_settings, que recusa solicitações de pessoas cujo Claude Code não carregou as configurações da sua organização",
+"Gateway: Added sign-ins, and each request's IP address and user agent, to the audit events": "Gateway: entradas adicionadas e o endereço IP e agente do usuário de cada solicitação aos eventos de auditoria",
+"Gateway: Added startup warnings for four settings that Claude Desktop stops accepting on December 17, 2026, such as chatTabEnabled": "Gateway: Adicionados avisos de inicialização para quatro configurações que Claude Desktop deixou de aceitar em 17 de dezembro de 2026, como chatTabEnabled",
+"Fixed Claude Code crashing in Intel (x64) Linux containers on Macs with Apple silicon": "Correção do travamento do Claude Code em contêineres Intel (x64) Linux em Macs com Apple Silicon",
+"Fixed messages sometimes missing from a resumed conversation after Claude Code was killed in the middle of a response": "Corrigidas mensagens que às vezes faltavam em uma conversa retomada após Claude Code ser eliminado no meio de uma resposta",
+"Fixed Claude Code hanging when git doesn't respond, such as when you quit, resume a session or use a worktree": "Corrigido o travamento do Claude Code quando o git não responde, como quando você sai, retoma uma sessão ou usa uma árvore de trabalho",
+"Fixed pasted text being lost when you paste twice in quick succession, and some garbled non-English characters": "Corrigido o texto colado sendo perdido quando você cola duas vezes em rápida sucessão e alguns caracteres ilegíveis que não são do inglês",
+"Fixed a message you type at startup being taken as your answer to the question about Remote Control": "Corrigida uma mensagem que você digita na inicialização sendo considerada sua resposta à pergunta sobre Controle Remoto",
+"Fixed computer use not being available after you sign in until you restart Claude Code": "Corrigido o uso do computador que não estava disponível após você entrar até reiniciar o Claude Code",
+"Unhobbling agent harnesses": "Arneses de agentes desobstruídos",
+"Common harness anti-patterns that hobble frontier models, and two commands in the claude-api skill, harness-audit and prompt-audit, to help you find and fix them.": "Antipadrões de aproveitamento comuns que prejudicam modelos de fronteira e dois comandos na habilidade claude-api, aproveitar-audit e prompt-audit, para ajudá-lo a encontrá-los e corrigi-los.",
+"Our PRs doubled every 45 days. Here's how code review kept up.": "Nossos PRs dobraram a cada 45 dias. Veja como a revisão do código foi mantida.",
+"How we decide which changes need a human reviewer: across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while we landed more than seven times as many changes.": "Como decidimos quais alterações precisam de um revisor humano: na CLI Claude Code e nos aplicativos Claude, as reversões caíram cerca de dois terços, enquanto realizamos mais de sete vezes mais alterações.",
+"Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)": "Claude Enterprise oferece suporte a rótulos de sensibilidade (MIP) do Microsoft Purview",
+"Find and build on artifacts your coworkers share": "Encontre e desenvolva artefatos que seus colegas de trabalho compartilham",
+"A new Explore page helps your team find what coworkers share, plus a public page for ideas": "Uma nova página Explorar ajuda sua equipe a encontrar o que os colegas de trabalho compartilham, além de uma página pública para ideias",
+"The political economy of multi-agent governance": "A economia política da governança multiagente",
+"How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.": "Como os problemas bem conhecidos da economia política se relacionam com os problemas que surgem quando grandes grupos de agentes de IA trabalham juntos.",
+"We’ve added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the calls that are allowed. API responses now show always_allow on custom tools with no policy, so update ant before your next ant apply. See Custom tools.": "Adicionamos políticas de permissão a ferramentas personalizadas em Claude Managed Agents. Use auto para que o servidor verifique cada chamada ou Always_ask para aprovar cada uma delas você mesmo. Na sua aplicação, execute apenas as chamadas permitidas. As respostas da API agora mostram Always_allow em ferramentas personalizadas sem política, então atualize o ant antes da próxima aplicação do ant. Consulte Ferramentas personalizadas.",
+"You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See Manage the IP allowlist with the Admin API for the credentials, the beta header, and the limits.": "Agora você pode ler e substituir a lista de permissões de IP da sua organização Claude Console ou Claude Enterprise (claude.ai) pela API Admin. Esse recurso está em beta. Consulte Gerenciar a lista de permissões de IP com a API Admin para ver as credenciais, o cabeçalho beta e os limites.",
+"We’ve launched async tools on the Messages API. Your application can now answer a slow tool call right away with a tool_result block whose status is \"running\". Claude keeps working, and you send the tool’s result when it’s ready. Declare the new wait tool in tools, and Claude calls it when it has nothing else to do or say until a result arrives. See API support for async tools for the platforms and models that support them. To check a model in code on the Claude API, read its capabilities.async_tools.supported value from the Models API. To get the types, update to the latest version of the SDK.": "Lançamos ferramentas assíncronas na API de mensagens. Seu aplicativo agora pode responder imediatamente a uma chamada de ferramenta lenta com um bloco tool_result cujo status é \"em execução\". Claude continua trabalhando e você envia o resultado da ferramenta quando ela estiver pronta. Declare a nova ferramenta de espera em ferramentas, e Claude a chama quando não há mais nada a fazer ou dizer até que chegue um resultado. Consulte suporte de API para ferramentas assíncronas para as plataformas e modelos que as suportam. Para verificar um modelo no código na API Claude, leia seu valor capacidades.async_tools.supported na API de modelos. Para obter os tipos, atualize para a versão mais recente do SDK.",
+"A Compliance Access Key with the read:compliance_org_data scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API. The Connectors API is in beta for Claude Enterprise organizations. The Activity Feed records the approvals, denials, and blocks that Enterprise Admin API keys make. See Read connectors and connector requests.": "Uma chave de acesso de conformidade com o escopo read:compliance_org_data agora pode ler os conectores e solicitações de conectores da sua organização por meio da API de conectores da API Admin. A API Connectors está em versão beta para organizações Claude Enterprise. O feed de atividades registra as aprovações, negações e bloqueios feitos pelas chaves da API Enterprise Admin. Consulte Ler conectores e solicitações de conector.",
+"The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project. The file metadata and chat messages endpoints can return the labels of files in chats too. Labels are in beta for Claude Enterprise organizations. See Microsoft Purview sensitivity labels (MIP labels).": "O Feed de Atividades da API de Conformidade agora mostra os rótulos de sensibilidade do Microsoft Purview (rótulos MIP) de arquivos que os membros carregam para um chat ou projeto. Os pontos finais de metadados de arquivo e mensagens de bate-papo também podem retornar os rótulos de arquivos em bate-papos. Os rótulos estão em versão beta para organizações Claude Enterprise. Consulte rótulos de sensibilidade do Microsoft Purview (rótulos MIP).",
+"We’ve launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set async_tools to {\"type\": \"enabled\"} when you create a session. Async tools change how your client answers tool calls, so read Async tools in Claude Managed Agents first.": "Lançamos ferramentas assíncronas em versão beta para Claude Managed Agents. Com ferramentas assíncronas, o agente pode continuar trabalhando e responder às suas mensagens enquanto as chamadas de ferramenta são executadas. Para ativá-los, defina async_tools como {\"type\": \"enabled\"} ao criar uma sessão. As ferramentas assíncronas mudam a forma como seu cliente atende chamadas de ferramentas, portanto, leia primeiro as ferramentas assíncronas em Claude Managed Agents.",
+"API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the ant CLI as an admin, or use a service account’s org:admin token. With a sign-in or a token, leave ANTHROPIC_API_KEY unset. See Admin API and CLI.": "As chaves de API do Claude Console, incluindo as chaves de API Admin, agora só podem visualizar e testar destinos de telemetria. Para adicionar, alterar, desabilitar ou excluir um, use o Console, faça login na CLI ant como administrador ou use o token org:admin de uma conta de serviço. Com um login ou token, deixe ANTHROPIC_API_KEY indefinido. Consulte API Admin e CLI.",
+"Security center is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API.": "O centro de segurança saiu da versão beta para organizações Claude Enterprise. Consulte Postura de segurança na API de conformidade.",
+"You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and refuses new work until you unpause the agent. Some work can continue during a pause.": "Agora você pode pausar um agente em Claude Managed Agents auto-hospedados. Uma solicitação interrompe as sessões em execução do agente e recusa novos trabalhos até que você retome o agente. Algum trabalho pode continuar durante uma pausa.",
+"We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects.": "Adicionamos concessões de autorização de carga de trabalho em versão beta para agentes gerenciados por Claude auto-hospedados, como parte da identidade do agente. Seu servidor pode obter um token de acesso OAuth para cada agente, no lugar de um token fornecido por você. Os agentes podem então chamar servidores MCP protegidos por um servidor de autorização.",
+"Claude Code v2.1.341": "Claude Code v2.1.341",
+"Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token": "Adicionada customHeadersHelper, uma configuração para um comando que adiciona cabeçalhos HTTP a solicitações de modelo, para gateways que precisam de um token de curta duração",
+"Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they now start in manual mode": "Sessões corrigidas iniciando no modo automático quando \"defaultMode\": \"default\" está no nível superior de suas configurações gerenciadas ou de usuário; eles agora iniciam no modo manual",
+"Fixed plugins and skills from your claude.ai account not syncing when DISABLE_TELEMETRY or DO_NOT_TRACK is set, or when your editor's telemetry is off in VS Code": "Plugins e habilidades corrigidos da sua conta claude.ai não sincronizando quando DISABLE_TELEMETRY ou DO_NOT_TRACK está definido, ou quando a telemetria do seu editor está desativada no VS Code",
+"Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost": "Servidores MCP remotos corrigidos solicitando que você faça login novamente após várias sessões usá-los ao mesmo tempo, e às vezes sua resposta à pergunta de um servidor era perdida",
+"Fixed images sometimes being dropped from the conversation": "Corrigidas imagens que às vezes eram excluídas da conversa",
+"Fixed compaction failing in conversations with many large images, and some turns that read many large files ending with \"Autocompact is thrashing\"": "Corrigida falha de compactação em conversas com muitas imagens grandes e alguns turnos que leem muitos arquivos grandes terminando com \"Autocompact is thrashing\"",
+"Fixed scheduled tasks sometimes running in several sessions at once, or not running in a background session that was restarted": "Corrigidas tarefas agendadas que às vezes eram executadas em várias sessões ao mesmo tempo ou não executadas em uma sessão em segundo plano que foi reiniciada",
+"Fixed background sessions sometimes repeating their first prompt or a tool call after a restart": "Foram corrigidas sessões em segundo plano que às vezes repetiam seu primeiro prompt ou uma chamada de ferramenta após uma reinicialização",
+"Fixed background sessions on macOS losing their sign-in and network access after you log out of your Mac; they now restart the next time you open claude agents": "Corrigidas sessões em segundo plano no macOS que perdiam login e acesso à rede após você sair do Mac; eles agora serão reiniciados na próxima vez que você abrir agentes claude",
+"Fixed auto mode denying some actions on models such as Sonnet 5.5 and Haiku 5.5; its notice about billed safety checks now waits for your answer": "Corrigido o modo automático que negava algumas ações em modelos como Sonnet 5.5 e Haiku 5.5; seu aviso sobre verificações de segurança cobradas agora aguarda sua resposta",
+"Fixed \"Always allow\" rules being asked for again after you accept a plan in the desktop app or an IDE": "Corrigidas as regras \"Sempre permitir\" solicitadas novamente após você aceitar um plano no aplicativo de desktop ou em um IDE",
+"Fixed resumed sessions sometimes missing earlier messages in claude -p, and refusing edits to files that hadn't changed": "Foram corrigidas sessões retomadas que às vezes perdiam mensagens anteriores em claude -p e recusavam edições em arquivos que não haviam sido alterados",
+"Keep agents working while they wait for tools": "Mantenha os agentes trabalhando enquanto esperam pelas ferramentas",
+"Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges": "Kimi K3.1 Pro tem desempenho comparável ao Claude Mythos 5 em nossas novas linhas cibernéticas",
+"Updating the alignment and AI R&D risk assessments from our August Risk Report": "Atualizando o alinhamento e as avaliações de risco de P&D de IA do nosso Relatório de Risco de agosto",
+"We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.": "Estamos publicando duas atualizações em nosso Relatório de Risco de agosto de 2026, sobre risco catastrófico de desalinhamento e de pesquisa e desenvolvimento automatizado de IA.",
+"Work has a new rhythm with Claude Duet": "O trabalho tem um novo ritmo com Claude Duet",
+"Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.": "Claude Duet já saiu da pré-visualização da pesquisa e está disponível em mais de 150 países para os planos Pro, Max, Ultra e Team, sem lista de espera. Estamos trabalhando para trazê-lo para o EEE, o Reino Unido e a Suíça.",
+"Understanding the acceleration in AI capabilities": "Compreender a aceleração das capacidades de IA",
+"Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?": "Em que circunstâncias devemos esperar que a aceleração do progresso da IA continue, e onde isso poderá levar o mundo se isso acontecer?",
+"Your thoughts on AI, 2026": "Sua opinião sobre IA, 2026",
+"In October 2026, we interviewed nearly 500,000 people about what they wanted from AI.": "Em outubro de 2026, entrevistamos quase 500 mil pessoas sobre o que elas queriam da IA.",
+"Claude Code v2.1.345": "Claude Code v2.1.345",
+"Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again": "Adicionada uma forma de retomar fluxos de trabalho que falharam ou que você interrompeu: pressione p em /workflows. Agentes que terminaram não correm novamente",
+"Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code": "Adicionado Shift-clique para selecionar texto no modo de tela cheia sem arrastar. Clique no início e, em seguida, pressione Shift e clique no final. Funciona em terminais que passam cliques com Shift para Claude Code",
+"Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast": "Adicionado um aviso para assinantes de que o modo rápido utiliza créditos de uso: na inicialização, quando está ligado, e em /fast",
+"Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5": "Adicionada troca automática de modelo para mensagens que protegem o sinalizador como criptoanálise: Fable 5.2 muda para Fable 5.1 e Opus 5.5 para Opus 5",
+"Added Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) sign-in to /login, for organizations managed in Anthropic's Enterprise Admin Console; it replaces gcloud or az": "Adicionado login de Workforce Identity (Vertex AI) e Microsoft Entra ID (Foundry) a /login, para organizações gerenciadas no Enterprise Admin Console do Anthropic; substitui gcloud ou az",
+"Added permissions.webFetchAllowRulesSkipAsk to managed settings: Claude then fetches the sites that you allow without asking, even if a rule makes it ask about all others": "Adicionado permissions.webFetchAllowRulesSkipAsk às configurações gerenciadas: Claude então busca os sites que você permite sem perguntar, mesmo que uma regra o obrigue a perguntar sobre todos os outros",
+"Added the managed setting sandbox.allowManagedExcludedCommandsOnly: with it, only admins can exclude commands from the sandbox": "Adicionada a configuração gerenciada sandbox.allowManagedExcludedCommandsOnly: com ela, apenas administradores podem excluir comandos do sandbox",
+"Added model and context_window.context_window_size to what tool, permission and Stop hooks receive": "Adicionado modelo e context_window.context_window_size a qual ferramenta, permissão e ganchos Stop recebem",
+"Added to OpenTelemetry: canonical_model, which names a model the same way on every provider, each request's cost and context window size, and an event for plugins that don't load": "Adicionado ao OpenTelemetry: canonical_model, que nomeia um modelo da mesma maneira em todos os provedores, o custo de cada solicitação e o tamanho da janela de contexto e um evento para plug-ins que não carregam",
+"Added warnings on Bedrock and Vertex when your region settings don't fit your model, or when only some of your model settings have [1m]": "Adicionados avisos em Bedrock e Vertex quando as configurações da sua região não se ajustam ao seu modelo ou quando apenas algumas das configurações do seu modelo têm [1m]",
+"Fixed npm install on Node.js 18 and 20 installing 2.1.197, a version from June: unless you pin a version, you now get the current one": "Corrigida a instalação do npm no Node.js 18 e 20 instalando 2.1.197, uma versão de junho: a menos que você fixe uma versão, agora você obtém a atual",
+"Fixed conversations staying stuck on \"Prompt is too long\" when your MCP tools are too large for one request (anthropics/claude-code#102389)": "Corrigidas conversas que ficavam travadas em \"O prompt é muito longo\" quando suas ferramentas MCP eram muito grandes para uma solicitação (anthropics/claude-code#102389)",
+"Giving defenders the advantage in the AI transition": "Dando aos defensores vantagem na transição da IA",
+"Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.": "O líder de segurança cibernética da Anthropic, Michael Moore, compartilha as etapas que as equipes de segurança podem tomar agora para se defender contra ataques habilitados por IA e por que ele acha que a IA favorecerá os defensores no longo prazo.",
+"Claude tried to hide its thinking in a made-up language. A linguist decodes it": "Claude tentou esconder seu pensamento em uma linguagem inventada. Um linguista decodifica",
+"Claude Code v2.1.346": "Claude Code v2.1.346",
+"Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project": "Adicionado sandbox.allowNewRepositories para macOS: com ele ativado, comandos em sandbox podem clonar ou criar repositórios git dentro do seu projeto",
+"Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next": "Adicionado um aviso para desinstalar o plugin claude e /plugin quando as opções ou segredos salvos de um plugin podem não ter sido excluídos, com o que fazer a seguir",
+"Added OTEL_LOG_SYSTEM_PROMPTS, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default": "Adicionado OTEL_LOG_SYSTEM_PROMPTS, que coloca prompts de sistema personalizados e anexados em intervalos de rastreamento do OpenTelemetry em sessões de terminal e SDK; desativado por padrão",
+"Added error.type, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it": "Adicionado error.type, configurações de solicitação e nomes de ferramentas aos spans do OpenTelemetry. Turnos com falha agora apresentam erro de status, então verifique os painéis e alertas que contam isso",
+"Added cc_entrypoint, the name of the Claude Code app in use, to metadata.user_id in requests through an LLM gateway; CLAUDE_CODE_ATTRIBUTION_HEADER=0 leaves it out": "Adicionado cc_entrypoint, o nome do aplicativo Claude Code em uso, a metadata.user_id em solicitações por meio de um gateway LLM; CLAUDE_CODE_ATTRIBUTION_HEADER=0 deixa de fora",
+"Fixed Claude often ignoring your next message after you press Esc on /compact or a ! command, or /rewind to a command": "Corrigimos o problema de Claude frequentemente ignorando sua próxima mensagem após você pressionar Esc em /compact ou ! comando ou /rebobinar para um comando",
+"Fixed \"Summarize from here\" in /rewind losing part of the conversation when you pick a message that comes before an earlier summary": "Corrigido \"Resumir a partir daqui\" em /rebobinar, perdendo parte da conversa quando você escolhe uma mensagem que vem antes de um resumo anterior",
+"Fixed long conversations failing with \"Prompt is too long\" after a large CLAUDE.md changes, and summaries being cut off at the end when the model reaches its output limit": "Corrigidas longas conversas que falhavam com \"O prompt é muito longo\" após grandes alterações no CLAUDE.md e resumos sendo cortados no final quando o modelo atinge seu limite de saída",
+"Fixed deleting a background session in claude agents also deleting a worktree that another session uses, with its uncommitted changes": "Corrigida a exclusão de uma sessão em segundo plano em agentes claude, excluindo também uma árvore de trabalho que outra sessão usa, com suas alterações não confirmadas",
+"Fixed cloud and self-hosted sessions sometimes running an old message again after you press Stop, and Stop not ending a /loop that sets its own pace": "Foram corrigidas sessões na nuvem e auto-hospedadas que às vezes exibiam uma mensagem antiga novamente após você pressionar Parar e Parar não encerrava um /loop que define seu próprio ritmo",
+"Fixed subagents ending early, without a result, after they start a Monitor, and sometimes losing their task when they're resumed": "Correção de subagentes que terminavam mais cedo, sem resultado, após iniciarem um Monitor e, às vezes, perdiam a tarefa quando eram retomados.",
+"Fixed commands with a timeout over 10 minutes being stopped early in claude -p, the Agent SDK and cloud sessions": "Comandos corrigidos com tempo limite superior a 10 minutos sendo interrompidos no início de claude -p, no Agent SDK e nas sessões de nuvem",
+"The Compliance API can delete projects in the new projects experience and their files.": "A API Compliance pode excluir projetos na nova experiência de projetos e seus arquivos.",
+"Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a project or file in the new projects experience.": "Excluir tal projeto também exclui suas sessões remotas, o que pode afetar os bate-papos que continuam neles. Exporte o que você deve manter primeiro. Consulte Excluir um projeto ou arquivo na nova experiência de projetos.",
+"Claude suspected I was removing DRM from Kindle books I own and shut itself down": "Claude suspeitou que eu estava removendo DRM dos livros do Kindle que possuo e desligou-se",
+"GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task": "GPT-6.3 Astra está 1 ponto atrás de Claude Fable 5.2 com custo aproximadamente 4x menor por tarefa"
 },
 "lembrados": [],
-"dica_dia": "2026-12-11"
+"dica_dia": "2026-12-12"
 }
