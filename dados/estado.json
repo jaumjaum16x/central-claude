@@ -16122,6 +16122,21 @@
 "[Code Review] Fixed some new pull requests never getting a review when Claude didn't receive the notice that they opened; a label, reviewer or edit soon after can now start one"
 ],
 "pt": true
+},
+"hn:50938868": {
+"k": "hn:50938868",
+"cat": "comunidade",
+"titulo": "Claude Conjectures",
+"url": "https://www.anthropic.com/conjectures",
+"ts": 1797527134,
+"resumo": "",
+"topicos": [],
+"info": "436 pontos e 247 comentario(s) no Hacker News",
+"visto": 1797551289.4469206,
+"titulo_pt": "Cláudio Conjecturas",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
 }
 },
 "agenda": {
@@ -17374,7 +17389,8 @@
 "Added a warning at startup when CLAUDE_CONFIG_DIR starts with ~: it isn't expanded, so each project gets its own config folder": "Adicionado um aviso na inicialização quando CLAUDE_CONFIG_DIR começa com ~: não é expandido, então cada projeto recebe sua própria pasta de configuração",
 "Added warnings to /doctor and claude doctor when macOS's file-watching service uses too much memory or your shell is slow to start even without its startup files": "Adicionados avisos a /doctor e claude doctor quando o serviço de observação de arquivos do macOS usa muita memória ou seu shell demora para iniciar mesmo sem os arquivos de inicialização",
 "Fixed Claude in Chrome replacing a page you were filling in more often than before when you asked for another website after /compact (regression in 2.1.349)": "Corrigido o Claude in Chrome substituindo uma página que você preenchia com mais frequência do que antes quando solicitava outro site após /compact (regressão em 2.1.349)",
-"Fixed git commands asking every time below a home folder that is a git repository: the prompt now names a command that lets you trust that repository and end the questions (regression in 2.1.349)": "Corrigidos comandos git perguntando sempre abaixo de uma pasta inicial que é um repositório git: o prompt agora nomeia um comando que permite confiar naquele repositório e encerrar as perguntas (regressão em 2.1.349)"
+"Fixed git commands asking every time below a home folder that is a git repository: the prompt now names a command that lets you trust that repository and end the questions (regression in 2.1.349)": "Corrigidos comandos git perguntando sempre abaixo de uma pasta inicial que é um repositório git: o prompt agora nomeia um comando que permite confiar naquele repositório e encerrar as perguntas (regressão em 2.1.349)",
+"Claude Conjectures": "Cláudio Conjecturas"
 },
 "lembrados": [],
 "dica_dia": "2026-12-17"
