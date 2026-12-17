@@ -12603,23 +12603,25 @@
 "api:December 3, 2026": {
 "k": "api:December 3, 2026",
 "cat": "api",
-"titulo": "2 updates to the API and Console",
+"titulo": "3 updates to the API and Console",
 "url": "https://platform.claude.com/docs/en/release-notes/overview",
 "ts": 1796266800.0,
 "resumo": "",
 "topicos": [
+"The Claude Tag API can now read and replace the GitHub repositories and the plugins in an Access bundle. The endpoints are in beta for Claude Enterprise organizations, with the experimental-claude-tag-2026-10-21 beta header. See Manage a Claude Tag Bundle’s repositories and Manage a Claude Tag Bundle’s plugins.",
 "The Compliance API’s remote session list can now return only the sessions with activity since a given time: use order_by=updated_at with updated_at.gte or updated_at.gt. See Poll for sessions with new activity.",
 "We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS, you can manage many of these resources. On Claude Managed Agents on Amazon Bedrock, you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic."
 ],
 "info": "",
 "visto": 1796334288.81631,
-"titulo_pt": "2 atualizações na API e no Console",
+"titulo_pt": "3 atualizações na API e no Console",
 "resumo_pt": "",
 "topicos_pt": [
+"The Claude Tag API can now read and replace the GitHub repositories and the plugins in an Access bundle. The endpoints are in beta for Claude Enterprise organizations, with the experimental-claude-tag-2026-10-21 beta header. See Manage a Claude Tag Bundle’s repositories and Manage a Claude Tag Bundle’s plugins.",
 "A lista de sessões remotas da API Compliance agora pode retornar apenas as sessões com atividade desde um determinado momento: use order_by=updated_at com update_at.gte ou update_at.gt. Consulte Enquete para sessões com novas atividades.",
 "Lançamos o provedor Terraform em versão beta, para que você possa gerenciar recursos Claude Platform como código. Ele gerencia recursos da organização, como espaços de trabalho, contas de serviço, emissores de Federação de Identidade de Carga de Trabalho e regras de federação. Ele também gerencia recursos de Agentes Gerenciados Claude, como agentes, ambientes, cofres e habilidades. No Claude Models no Google Cloud (gerenciado pelo Anthropic) e no Claude Platform na AWS, você pode gerenciar muitos desses recursos. No Claude Managed Agents no Amazon Bedrock, você pode gerenciar agentes, armazenamentos de memória e memórias. Instale-o a partir do Terraform Registry com o endereço de origem anthropics/anthropic."
 ],
-"pt": true
+"pt": false
 },
 "code:v2.1.336": {
 "k": "code:v2.1.336",
@@ -15486,7 +15488,7 @@
 "api:December 16, 2026": {
 "k": "api:December 16, 2026",
 "cat": "api",
-"titulo": "7 updates to the API and Console",
+"titulo": "8 updates to the API and Console",
 "url": "https://platform.claude.com/docs/en/release-notes/overview",
 "ts": 1797390000.0,
 "resumo": "",
@@ -15497,11 +15499,12 @@
 "You can now create an app for signing in with Claude in the Claude Console without requesting access. Test it with up to 10 test users, and then publish it for review. See Set up and publish your sign-in app.",
 "API tracing now covers the advisor tool’s calls to its model. Each call has an anthropic.model_request span with the advisor’s model and token usage.",
 "API tracing now covers compactions in Managed Agents sessions. A compaction’s model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See anthropic.compaction.",
-"We’ve launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To install it from crates.io, run cargo add anthropic. You can authenticate with an API key, Workload Identity Federation, or an ant CLI profile. The SDK also works with Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed and Google managed), and Microsoft Foundry. Until version 1.0, minor releases can include breaking changes."
+"We’ve launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To install it from crates.io, run cargo add anthropic. You can authenticate with an API key, Workload Identity Federation, or an ant CLI profile. The SDK also works with Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed and Google managed), and Microsoft Foundry. Until version 1.0, minor releases can include breaking changes.",
+"The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise organizations. See Include chat and session tags in a report."
 ],
 "info": "",
 "visto": 1797462791.4175708,
-"titulo_pt": "7 atualizações na API e no Console",
+"titulo_pt": "8 atualizações na API e no Console",
 "resumo_pt": "",
 "topicos_pt": [
 "A exportação do OpenTelemetry saiu da versão beta e a API de destinos de telemetria não requer mais o cabeçalho telemetry-destinations-2026-08-11 beta. Consulte Migrar da versão beta.",
@@ -15510,9 +15513,10 @@
 "Agora você pode criar um aplicativo para fazer login com Claude no Claude Console sem solicitar acesso. Teste-o com até 10 usuários de teste e publique-o para revisão. Consulte Configurar e publicar seu aplicativo de login.",
 "O rastreamento de API agora cobre as chamadas da ferramenta do consultor para seu modelo. Cada chamada tem um intervalo anthropic.model_request com o modelo do orientador e uso de token.",
 "O rastreamento de API agora abrange compactações em sessões de Agentes Gerenciados. O modelo de compactação e o uso de token agora estão nos intervalos para suas solicitações de modelo, portanto, atualize todas as consultas que os lêem no intervalo de compactação. Veja compactação antrópica.",
-"Lançamos o Rust SDK em versão beta pública. Você pode chamar a API Claude do Rust com solicitações e respostas digitadas, streaming, saídas estruturadas, novas tentativas, paginação e rastreamento OpenTelemetry. Para instalá-lo a partir do crates.io, execute cargo add anthropic. É possível autenticar com uma chave de API, uma Federação de Identidade de Carga de Trabalho ou um perfil Ant CLI. O SDK também funciona com Amazon Bedrock, Claude Platform na AWS, Claude Models no Google Cloud (Anthropic gerenciado e gerenciado pelo Google) e Microsoft Foundry. Até a versão 1.0, versões secundárias podem incluir alterações significativas."
+"Lançamos o Rust SDK em versão beta pública. Você pode chamar a API Claude do Rust com solicitações e respostas digitadas, streaming, saídas estruturadas, novas tentativas, paginação e rastreamento OpenTelemetry. Para instalá-lo a partir do crates.io, execute cargo add anthropic. É possível autenticar com uma chave de API, uma Federação de Identidade de Carga de Trabalho ou um perfil Ant CLI. O SDK também funciona com Amazon Bedrock, Claude Platform na AWS, Claude Models no Google Cloud (Anthropic gerenciado e gerenciado pelo Google) e Microsoft Foundry. Até a versão 1.0, versões secundárias podem incluir alterações significativas.",
+"The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise organizations. See Include chat and session tags in a report."
 ],
-"pt": true
+"pt": false
 },
 "code:v2.1.349": {
 "k": "code:v2.1.349",
@@ -15723,6 +15727,40 @@
 "Correções de bugs e melhorias de confiabilidade"
 ],
 "pt": true
+},
+"code:v2.1.351": {
+"k": "code:v2.1.351",
+"cat": "code",
+"titulo": "Claude Code v2.1.351",
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+"ts": 1797462914.0,
+"resumo": "",
+"topicos": [
+"Bug fixes and reliability improvements"
+],
+"info": "1 mudanca(s) nesta versao",
+"visto": 1797488860.5929918,
+"titulo_pt": "Claude Code v2.1.351",
+"resumo_pt": "",
+"topicos_pt": [
+"Correções de bugs e melhorias de confiabilidade"
+],
+"pt": false
+},
+"hn:50927814": {
+"k": "hn:50927814",
+"cat": "comunidade",
+"titulo": "I don't want your goddamn Claude output",
+"url": "https://news.ycombinator.com/item?id=50927814",
+"ts": 1797463720,
+"resumo": "",
+"topicos": [],
+"info": "1368 pontos e 616 comentario(s) no Hacker News",
+"visto": 1797488860.5929918,
+"titulo_pt": "I don't want your goddamn Claude output",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": false
 }
 },
 "agenda": {
@@ -16923,7 +16961,6 @@
 "Let users sign up and connect to your plugin with their Claude account": "Permita que os usuários se inscrevam e se conectem ao seu plugin com a conta Claude",
 "Developers can now add Claude as a sign in option for their plugin. Available today in beta.": "Os desenvolvedores agora podem adicionar Claude como uma opção de login para seu plugin. Disponível hoje em beta.",
 "Advancing Claude for Microsoft 365": "Avançando Claude para Microsoft 365",
-"7 updates to the API and Console": "7 atualizações na API e no Console",
 "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header. See Migrate from the beta.": "A exportação do OpenTelemetry saiu da versão beta e a API de destinos de telemetria não requer mais o cabeçalho telemetry-destinations-2026-08-11 beta. Consulte Migrar da versão beta.",
 "In the Compliance API Activity Feed, platform_telemetry_destination_created and platform_telemetry_destination_updated activities now record only the scheme, host, and any port of each destination URL, such as https://collector.example.com. Activities recorded before this change keep the whole URL.": "No feed de atividades da API de conformidade, as atividades platform_telemetry_destination_created e platform_telemetry_destination_updated agora registram apenas o esquema, o host e qualquer porta de cada URL de destino, como https://collector.example.com. As atividades registradas antes dessa alteração mantêm o URL inteiro.",
 "We’ve launched support for signing in with Claude in beta. Your users can sign up or sign in with their Claude account from your connector, app, or website.": "Lançamos suporte para login com Claude na versão beta. Seus usuários podem se inscrever ou fazer login com a conta Claude no seu conector, aplicativo ou site.",
