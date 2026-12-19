@@ -16526,6 +16526,21 @@
 "resumo_pt": "Nosso responsável por escalonamento, Sam McCandlish, explica por que o Anthropic bloqueará a pesquisa de pré-treinamento em nosso próximo modelo Opus e retardará a rapidez com que Claude melhora na pesquisa e desenvolvimento do LLM.",
 "topicos_pt": [],
 "pt": true
+},
+"hn:50966598": {
+"k": "hn:50966598",
+"cat": "comunidade",
+"titulo": "MIT + NO CLAUDE License (MITNC-1.0)",
+"url": "https://github.com/the-shop/mitnc",
+"ts": 1797696891,
+"resumo": "",
+"topicos": [],
+"info": "1538 pontos e 390 comentario(s) no Hacker News",
+"visto": 1797722505.3950496,
+"titulo_pt": "Licença MIT + NO CLAUDE (MITNC-1.0)",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
 }
 },
 "agenda": {
@@ -17805,7 +17820,8 @@
 "Fixed an invalid managed sandbox value, such as false, turning the sandbox on and blocking all sites on macOS (regression in 2.1.352)": "Corrigido um valor de sandbox gerenciado inválido, como false, ativando o sandbox e bloqueando todos os sites no macOS (regressão em 2.1.352)",
 "Fixed a plugin's settings, secrets and data being deleted before managed pluginRedirects could move the plugin, when its old marketplace stopped listing it and forceRemoveDeletedPlugins was on": "Foram corrigidas as configurações, segredos e dados de um plug-in sendo excluídos antes que pluginRedirects gerenciados pudessem mover o plug-in, quando seu antigo mercado parava de listá-lo e forceRemoveDeletedPlugins estava ativado",
 "Expanding our safeguards on AI research": "Expandindo nossas salvaguardas na pesquisa de IA",
-"Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.": "Nosso responsável por escalonamento, Sam McCandlish, explica por que o Anthropic bloqueará a pesquisa de pré-treinamento em nosso próximo modelo Opus e retardará a rapidez com que Claude melhora na pesquisa e desenvolvimento do LLM."
+"Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.": "Nosso responsável por escalonamento, Sam McCandlish, explica por que o Anthropic bloqueará a pesquisa de pré-treinamento em nosso próximo modelo Opus e retardará a rapidez com que Claude melhora na pesquisa e desenvolvimento do LLM.",
+"MIT + NO CLAUDE License (MITNC-1.0)": "Licença MIT + NO CLAUDE (MITNC-1.0)"
 },
 "lembrados": [],
 "dica_dia": "2026-12-19"
