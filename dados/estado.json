@@ -16541,6 +16541,21 @@
 "resumo_pt": "",
 "topicos_pt": [],
 "pt": true
+},
+"hn:50971112": {
+"k": "hn:50971112",
+"cat": "comunidade",
+"titulo": "Don't pay Claude API rates",
+"url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+"ts": 1797720427,
+"resumo": "",
+"topicos": [],
+"info": "605 pontos e 282 comentario(s) no Hacker News",
+"visto": 1797744739.4230597,
+"titulo_pt": "Não pague taxas de API Claude",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
 }
 },
 "agenda": {
@@ -17821,7 +17836,8 @@
 "Fixed a plugin's settings, secrets and data being deleted before managed pluginRedirects could move the plugin, when its old marketplace stopped listing it and forceRemoveDeletedPlugins was on": "Foram corrigidas as configurações, segredos e dados de um plug-in sendo excluídos antes que pluginRedirects gerenciados pudessem mover o plug-in, quando seu antigo mercado parava de listá-lo e forceRemoveDeletedPlugins estava ativado",
 "Expanding our safeguards on AI research": "Expandindo nossas salvaguardas na pesquisa de IA",
 "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.": "Nosso responsável por escalonamento, Sam McCandlish, explica por que o Anthropic bloqueará a pesquisa de pré-treinamento em nosso próximo modelo Opus e retardará a rapidez com que Claude melhora na pesquisa e desenvolvimento do LLM.",
-"MIT + NO CLAUDE License (MITNC-1.0)": "Licença MIT + NO CLAUDE (MITNC-1.0)"
+"MIT + NO CLAUDE License (MITNC-1.0)": "Licença MIT + NO CLAUDE (MITNC-1.0)",
+"Don't pay Claude API rates": "Não pague taxas de API Claude"
 },
 "lembrados": [],
 "dica_dia": "2026-12-19"
