@@ -16556,6 +16556,21 @@
 "resumo_pt": "",
 "topicos_pt": [],
 "pt": true
+},
+"hn:50984048": {
+"k": "hn:50984048",
+"cat": "comunidade",
+"titulo": "Anthropic to block Claude from being used to pretrain new AI models",
+"url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+"ts": 1797816652,
+"resumo": "",
+"topicos": [],
+"info": "331 pontos e 61 comentario(s) no Hacker News",
+"visto": 1797833284.2511559,
+"titulo_pt": "Anthropic to block Claude from being used to pretrain new AI models",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": false
 }
 },
 "agenda": {
