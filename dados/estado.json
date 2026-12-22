@@ -12266,7 +12266,7 @@
 "On November 24, 2026, a fix for an undercount of project activity in the Claude Enterprise Analytics API will go live. The Get Chat Project Usage endpoint leaves out some messages in project chats. One example is messages sent after a chat moves into a Cowork cloud session. After the fix, it will count most of those messages. message_count, distinct_conversation_count, and distinct_user_count can then be higher, and more projects can appear in the results.",
 "The List User Activity endpoint will change in the same way when you filter by project_id. message_count and distinct_conversation_count can be higher, last_activity_date can be later, and more users can appear. Without the filter, some of these messages count in chat_cowork_unified_metrics.sessions.message_count. So the chat message_count for a user can be higher with the filter than without it.",
 "The project fix will apply to data for November 20, 2026 (UTC), and later, so counts that you already pulled for those days can change. It does not recount earlier days.",
-"We announced the deprecation of the Claude Opus 4.5 model (claude-opus-4-5-20251101 and claude-opus-4-5), with retirement on the Claude API scheduled for January 22, 2027. We recommend migrating to Claude Opus 5.5. See Migrating from Claude Opus 4.5 or earlier. To check which dates apply on other platforms, see Model deprecations.",
+"We announced the deprecation of the Claude Opus 4.5 model (claude-opus-4-5-20251101 and claude-opus-4-5), with retirement on the Claude API scheduled for January 22, 2027. We recommend migrating to Claude Opus 5.5. To check which dates apply on other platforms, see Model deprecations.",
 "We’ve launched Enterprise Frontier Safeguards (EFS) in beta on Claude Platform, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed). EFS is Zero Data Retention (ZDR) for eligible organizations that use Claude’s most capable models. Anthropic doesn’t retain your prompts and responses. Encrypted copies of them, called Sealed Safety Data, go to a bucket in your own cloud account. A workspace on Anthropic-managed storage isn’t on EFS, because Anthropic stores that workspace’s Sealed Safety Data. To get access, see Setup guide.",
 "We’ve added two event types to organization webhooks, which are in beta. We send external_storage.failed when a bucket that you use as customer-owned storage fails our daily check, and external_storage.recovered when it passes again."
 ],
@@ -12282,7 +12282,7 @@
 "Em 24 de novembro de 2026, uma correção para uma contagem insuficiente de atividades de projeto na API Claude Enterprise Analytics será lançada. O endpoint Get Chat Project Usage deixa de fora algumas mensagens nos chats do projeto. Um exemplo são as mensagens enviadas depois que um bate-papo passa para uma sessão na nuvem Cowork. Após a correção, a maioria dessas mensagens será contada. message_count, distinto_conversation_count e distinto_user_count podem então ser maiores e mais projetos podem aparecer nos resultados.",
 "O endpoint Listar atividades do usuário mudará da mesma maneira quando você filtrar por project_id. message_count e distinto_conversation_count podem ser maiores, last_activity_date pode ser posterior e mais usuários podem aparecer. Sem o filtro, algumas dessas mensagens contam em chat_cowork_unified_metrics.sessions.message_count. Portanto, o message_count do chat para um usuário pode ser maior com o filtro do que sem ele.",
 "A correção do projeto será aplicada aos dados de 20 de novembro de 2026 (UTC) e posteriores, portanto, as contagens que você já extraiu para esses dias podem mudar. Não conta dias anteriores.",
-"Anunciamos a descontinuação do modelo Claude Opus 4.5 (claude-opus-4-5-20251101 e claude-opus-4-5), com descontinuação da API Claude agendada para 22 de janeiro de 2027. Recomendamos a migração para Claude Opus 5.5. Consulte Migrando do Claude Opus 4.5 ou anterior. Para verificar quais datas se aplicam a outras plataformas, consulte Suspensões de uso do modelo.",
+"Anunciamos a descontinuação do modelo Claude Opus 4.5 (claude-opus-4-5-20251101 e claude-opus-4-5), com descontinuação da API Claude agendada para 22 de janeiro de 2027. Recomendamos a migração para Claude Opus 5.5. Para verificar quais datas se aplicam a outras plataformas, consulte Suspensões de uso do modelo.",
 "Lançamos Enterprise Frontier Safeguards (EFS) em versão beta no Claude Platform, Claude Platform na AWS e Claude Models no Google Cloud (gerenciado pelo Anthropic). EFS é Zero Data Retention (ZDR) para organizações qualificadas que usam os modelos mais capazes de Claude. Anthropic não retém suas solicitações e respostas. Cópias criptografadas deles, chamadas de Dados de Segurança Selados, vão para um depósito em sua própria conta na nuvem. Um espaço de trabalho no armazenamento gerenciado pelo Anthropic não está no EFS, porque o Anthropic armazena os dados de segurança selados desse espaço de trabalho. Para obter acesso, consulte o guia de configuração.",
 "Adicionamos dois tipos de eventos aos webhooks da organização, que estão em versão beta. Enviamos external_storage.failed quando um bucket que você usa como armazenamento de propriedade do cliente falha em nossa verificação diária e external_storage.recovered quando passa novamente."
 ],
@@ -16567,10 +16567,10 @@
 "topicos": [],
 "info": "331 pontos e 61 comentario(s) no Hacker News",
 "visto": 1797833284.2511559,
-"titulo_pt": "Anthropic to block Claude from being used to pretrain new AI models",
+"titulo_pt": "Anthropic para impedir que Claude seja usado para pré-treinar novos modelos de IA",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://www.anthropic.com/news/updating-claudes-constitution": {
 "k": "rss:https://www.anthropic.com/news/updating-claudes-constitution",
@@ -16582,10 +16582,10 @@
 "topicos": [],
 "info": "",
 "visto": 1797894769.2070124,
-"titulo_pt": "Updating Claude’s constitution",
-"resumo_pt": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+"titulo_pt": "Atualizando a constituição de Claude",
+"resumo_pt": "Atualizamos a constituição de Claude, que descreve o caráter e o comportamento que buscamos no treinamento de Claude.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
 "k": "rss:https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
@@ -16597,10 +16597,10 @@
 "topicos": [],
 "info": "",
 "visto": 1797894769.2070124,
-"titulo_pt": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-"resumo_pt": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
+"titulo_pt": "Apresentando Claude Opus 5.6 e Claude Sonnet 5.6",
+"resumo_pt": "Modelos mais inteligentes para codificação, análise e trabalho visual. Claude Opus 5.6 traz nova profundidade para codificação complexa, trabalho de conhecimento e artefatos interativos, e Claude Sonnet 5.6 oferece maior qualidade para relatórios diários, análises e correções de bugs.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://claude.com/resources/articles/claude-3d-builds": {
 "k": "rss:https://claude.com/resources/articles/claude-3d-builds",
@@ -16612,10 +16612,10 @@
 "topicos": [],
 "info": "",
 "visto": 1797894769.2070124,
-"titulo_pt": "Turn ideas into physical objects with Claude 3D Builds",
-"resumo_pt": "Go from idea to 3D model with Claude 3D Builds, now in beta.",
+"titulo_pt": "Transforme ideias em objetos físicos com Claude 3D Builds",
+"resumo_pt": "Vá da ideia ao modelo 3D com Claude 3D Builds, agora em versão beta.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://www.anthropic.com/research/aligning-claude": {
 "k": "rss:https://www.anthropic.com/research/aligning-claude",
@@ -16627,10 +16627,10 @@
 "topicos": [],
 "info": "",
 "visto": 1797894769.2070124,
-"titulo_pt": "Sharing our current approach to aligning Claude",
-"resumo_pt": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+"titulo_pt": "Compartilhando nossa abordagem atual para alinhar Claude",
+"resumo_pt": "Estamos publicando dois relatórios técnicos sobre nosso processo de alinhamento. Um fornece uma visão geral dos nossos métodos de treinamento de alinhamento e o outro descreve nossas avaliações de alinhamento.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "api:December 21, 2026": {
 "k": "api:December 21, 2026",
@@ -16654,22 +16654,22 @@
 ],
 "info": "",
 "visto": 1797894769.2070124,
-"titulo_pt": "11 updates to the API and Console",
+"titulo_pt": "11 atualizações na API e no Console",
 "resumo_pt": "",
 "topicos_pt": [
-"We’ve launched Claude Opus 5.6 (claude-opus-5-6), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), Claude Models on Google Cloud (Google managed), and Claude in Microsoft Foundry. To get started, see What’s new in Claude Opus 5.6 and Prompting Claude Opus 5.6.",
-"Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR). If you use ZDR or a cloud platform, check that you meet the data retention requirement.",
-"Code written for Claude Opus 5.5 can break on Claude Opus 5.6, for example, if it edits a conversation’s system prompt, tools, or earlier messages. On the new model, thinking summaries arrive after the reasoning ends, so if you show them live, add another progress indicator. Before you switch, work through the Claude Opus 5.6 migration checklist.",
-"We’ve launched Claude Sonnet 5.6 (claude-sonnet-5-6), built for well-scoped coding, agent, and enterprise workloads. It costs $2 USD per MTok of input and $10 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), Claude Models on Google Cloud (Google managed), and Claude in Microsoft Foundry. To get started, see What’s new in Claude Sonnet 5.6 and Prompting Claude Sonnet 5.6.",
-"On Claude Sonnet 5.6, thinking is always on and the default effort is medium. If you rely on Claude Sonnet 5.5’s high default, test several levels and set one explicitly.",
-"Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation’s system prompt, tools, or earlier messages. On the new model, thinking summaries arrive after the reasoning ends, so if you show them live, add another progress indicator. Before you switch, work through the Claude Sonnet 5.6 migration checklist.",
-"On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed. It means that the output never matched your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Structured outputs on later models.",
-"Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them. The endpoint takes an Enterprise Admin API key with the read:academy scope. It isn’t available to organizations with HIPAA readiness enabled. See Read Claude Academy enrollments with the Admin API.",
-"On Claude Models on Google Cloud (Anthropic managed), we’ve launched fast mode for Claude Opus 5.6. To get faster output at premium pricing, set speed: \"fast\".",
-"On Claude Models on Google Cloud (Google managed), we’ve launched fast mode for Claude Opus 5.6. To get faster output at premium pricing, set speed: \"fast\" on a Messages API request. Google Cloud sets the prices.",
-"We’ve launched thinking titles in beta on Claude 4 and later models. These short status lines show your users what Claude is working on while it thinks. To get them in place of the thinking summary, set thinking.display to \"titles\" on a streaming request with the thinking-display-titles-2026-12-01 beta header."
+"Lançamos o Claude Opus 5.6 (claude-opus-5-6), desenvolvido para codificação agente de longa duração e trabalho de conhecimento. Custa US$ 4 por MTok de entrada e US$ 20 por MTok de produção. O modelo está disponível na API Claude, Amazon Bedrock (bedrock-runtime), Claude Platform na AWS, Claude Models no Google Cloud (gerenciado pelo Anthropic), Claude Models no Google Cloud (gerenciado pelo Google) e Claude no Microsoft Foundry. Para começar, consulte Novidades em Claude Opus 5.6 e Prompting Claude Opus 5.6.",
+"Claude Opus 5.6 exige retenção de dados por 30 dias, a menos que sua organização seja elegível para usá-lo com retenção zero de dados (ZDR). Se você usa ZDR ou uma plataforma em nuvem, verifique se atende ao requisito de retenção de dados.",
+"O código escrito para Claude Opus 5.5 pode falhar no Claude Opus 5.6, por exemplo, se editar o prompt do sistema, ferramentas ou mensagens anteriores de uma conversa. No novo modelo, os resumos de pensamento chegam após o término do raciocínio, portanto, se você mostrá-los ao vivo, adicione outro indicador de progresso. Antes de mudar, analise a lista de verificação de migração do Claude Opus 5.6.",
+"Lançamos o Claude Sonnet 5.6 (claude-sonnet-5-6), desenvolvido para codificação, agente e cargas de trabalho empresariais com escopo bem definido. Custa US$ 2 por MTok de entrada e US$ 10 por MTok de produção. O modelo está disponível na API Claude, Amazon Bedrock (bedrock-runtime), Claude Platform na AWS, Claude Models no Google Cloud (gerenciado pelo Anthropic), Claude Models no Google Cloud (gerenciado pelo Google) e Claude no Microsoft Foundry. Para começar, consulte Novidades em Claude Sonnet 5.6 e Prompting Claude Sonnet 5.6.",
+"No Claude Sonnet 5.6, o pensamento está sempre ativado e o esforço padrão é médio. Se você confiar no padrão alto do Claude Sonnet 5.5, teste vários níveis e defina um explicitamente.",
+"O código escrito para Claude Sonnet 5.5 pode falhar no Claude Sonnet 5.6, por exemplo, se desligar o pensamento ou editar o prompt do sistema, ferramentas ou mensagens anteriores de uma conversa. No novo modelo, os resumos de pensamento chegam após o término do raciocínio, portanto, se você mostrá-los ao vivo, adicione outro indicador de progresso. Antes de mudar, analise a lista de verificação de migração do Claude Sonnet 5.6.",
+"Em modelos posteriores ao Claude 5.5, uma resposta com saídas estruturadas ou chamadas de ferramenta estritas pode parar com o novo motivo de parada schema_enforcement_failed. Isso significa que a saída nunca correspondeu ao seu esquema. Antes de trocar de modelo, lide com esse motivo de parada em seu código, atualize seu SDK e consulte Saídas estruturadas em modelos posteriores.",
+"As organizações Claude Enterprise agora podem usar a API Admin para ler quais membros fizeram quais cursos da Claude Academy e quem os concluiu. O endpoint usa uma chave de API Enterprise Admin com o escopo read:academy. Não está disponível para organizações com preparação para HIPAA habilitada. Consulte Leia as inscrições da Claude Academy com a API Admin.",
+"No Claude Models no Google Cloud (gerenciado pelo Anthropic), lançamos o modo rápido para Claude Opus 5.6. Para obter resultados mais rápidos com preços premium, defina a velocidade: \"rápida\".",
+"No Claude Models no Google Cloud (gerenciado pelo Google), lançamos o modo rápido para Claude Opus 5.6. Para obter resultados mais rápidos com preços premium, defina speed: \"fast\" em uma solicitação da API de mensagens. O Google Cloud define os preços.",
+"Lançamos títulos pensantes em beta no Claude 4 e modelos posteriores. Essas pequenas linhas de status mostram aos usuários no que Claude está trabalhando enquanto pensa. Para colocá-los no lugar do resumo de pensamento, defina thinking.display como \"titles\" em uma solicitação de streaming com o cabeçalho beta thinking-display-titles-2026-12-01."
 ],
-"pt": false
+"pt": true
 },
 "hn:50994725": {
 "k": "hn:50994725",
@@ -16681,10 +16681,10 @@
 "topicos": [],
 "info": "393 pontos e 82 comentario(s) no Hacker News",
 "visto": 1797894769.2070124,
-"titulo_pt": "Claude sabotaged latest Strata release?",
+"titulo_pt": "Claude sabotou o último lançamento do Strata?",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "code:v2.1.354": {
 "k": "code:v2.1.354",
@@ -16860,18 +16860,18 @@
 "titulo_pt": "Claude Code v2.1.354",
 "resumo_pt": "",
 "topicos_pt": [
-"Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
-"Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",
-"Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use /model claude-opus-5-5",
-"Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't carry over. Set it again with /effort or /autocompact",
-"On Enterprise plans, Opus 5.6 and Sonnet 5.6 are off at first, and an admin can turn them on. opus, sonnet and saved 5.5 picks then use them; the default stays on Opus 5.5 for now",
-"Opus 5.6 and Sonnet 5.6 aren't available yet on Amazon Bedrock's Mantle endpoint (bedrock-mantle)",
-"Added fast mode for Opus 5.6 on Google Cloud's Agent Platform (Vertex) and Claude Models on Google Cloud (Anthropic managed)",
-"Changed new sessions with fast mode on, in the terminal and VS Code, to stay on Opus 5.5 where Opus 5.6 can't run fast; pick Opus 5.6 in the model menu to switch",
-"Changed the default Opus to one that requires data retention, unless your organization is confirmed for zero data retention with it; to stay on Opus 5.5, set ANTHROPIC_DEFAULT_OPUS_MODEL",
-"Changed the Claude apps gateway to stay on the 5.5 models: auto_include_builtin_models leaves out Opus 5.6 and Sonnet 5.6, which are refused until an admin lists them under models",
-"Changed the default model on Microsoft Foundry to Sonnet 5.6. Deploy claude-sonnet-5-6, or set ANTHROPIC_DEFAULT_SONNET_MODEL to a model you have deployed",
-"Changed Amazon Bedrock to stay on an older Opus and Sonnet in the EU, Japan and Australia while they have no 5.6 profile; ANTHROPIC_BEDROCK_REGION_PREFIX=global moves all models to global profiles",
+"Adicionado Claude Opus 5.6 (claude-opus-5-6), agora o modelo Opus padrão na maioria dos planos e provedores — contexto de 1 milhão, US$ 4/US$ 20 por Mtok",
+"Adicionado Claude Sonnet 5.6 (claude-sonnet-5-6), agora o modelo Sonnet padrão na maioria dos planos e provedores — contexto de 1 milhão, US$ 2/US$ 10 por Mtok",
+"As escolhas do Opus 5.5 e Sonnet 5.5 salvas em sua conta foram alteradas para 5.6 (no Enterprise, assim que um administrador permitir); os IDs dos modelos nas configurações permanecem. Para voltar, use /model claude-opus-5-5",
+"Esforço alterado para começar no médio no Opus 5.6 e Sonnet 5.6: um nível ou janela de compactação automática que você salvou para Opus 5.5 ou Sonnet 5.5 não é transferido. Configure novamente com /effort ou /autocompact",
+"Nos planos Enterprise, o Opus 5.6 e o Sonnet 5.6 estão inicialmente desativados e um administrador pode ativá-los. opus, soneto e 5,5 escolhas salvas e depois use-as; o padrão permanece em Opus 5.5 por enquanto",
+"Opus 5.6 e Sonnet 5.6 ainda não estão disponíveis no endpoint Mantle do Amazon Bedrock (bedrock-mantle)",
+"Adicionado modo rápido para Opus 5.6 na Agent Platform do Google Cloud (Vertex) e Claude Models no Google Cloud (gerenciado pelo Anthropic)",
+"Alteradas novas sessões com modo rápido ativado, no terminal e no VS Code, para permanecer no Opus 5.5 onde o Opus 5.6 não pode rodar rápido; escolha Opus 5.6 no menu do modelo para mudar",
+"Alterado o Opus padrão para um que requer retenção de dados, a menos que sua organização seja confirmada para retenção zero de dados com ele; para permanecer no Opus 5.5, defina ANTHROPIC_DEFAULT_OPUS_MODEL",
+"Alterado o gateway de aplicativos Claude para permanecer nos modelos 5.5: auto_include_builtin_models deixa de fora Opus 5.6 e Sonnet 5.6, que são recusados até que um administrador os liste nos modelos",
+"Alterado o modelo padrão no Microsoft Foundry para Sonnet 5.6. Implante claude-sonnet-5-6 ou defina ANTHROPIC_DEFAULT_SONNET_MODEL para um modelo que você implantou",
+"Amazon Bedrock alterado para permanecer em um Opus e Sonnet mais antigo na UE, Japão e Austrália, embora eles não tenham perfil 5.6; ANTHROPIC_BEDROCK_REGION_PREFIX=global move todos os modelos para perfis globais",
 "Changed Opus and Sonnet to 5.6 on Google Cloud's Agent Platform and most Bedrock regions. With no quota, requests fail or hang: set ANTHROPIC_DEFAULT_OPUS_MODEL and ANTHROPIC_DEFAULT_SONNET_MODEL",
 "Changed sonnet and opusplan to Sonnet 5.6 in most Bedrock regions (was 4.5) and on Claude Platform on AWS (was 4.6), which turns the to-do list off; CLAUDE_CODE_ENABLE_TODO_TOOLS=1 keeps it",
 "Changed terminal and VS Code sessions moved to Sonnet 5.6 on Amazon Bedrock to start in auto mode if no mode is set; set disableAutoMode to \"disable\" to stop it",
@@ -17021,7 +17021,71 @@
 "[Remote Control] Fixed some sessions ending for good if you opened them while your computer had been asleep for several hours; they can now continue once it wakes up",
 "[Code Review] Added optional monthly spend limits per repository in Code Review admin settings: set a default for each repository, or a limit for just one, so a busy one doesn't use up your budget"
 ],
-"pt": false
+"pt": true
+},
+"rss:https://www.anthropic.com/news/piloting-a-speed-limit": {
+"k": "rss:https://www.anthropic.com/news/piloting-a-speed-limit",
+"cat": "noticia",
+"titulo": "Piloting a speed limit on AI self-improvement",
+"url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+"ts": 1797811200.0,
+"resumo": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+"topicos": [],
+"info": "",
+"visto": 1797922694.1029842,
+"titulo_pt": "Pilotando um limite de velocidade para o autoaperfeiçoamento da IA",
+"resumo_pt": "O que aprendemos ao reter um novo modelo de fronteira a partir da pesquisa de capacidades durante 14 dias.",
+"topicos_pt": [],
+"pt": true
+},
+"rss:https://www.anthropic.com/research/ai-changing-ai-research": {
+"k": "rss:https://www.anthropic.com/research/ai-changing-ai-research",
+"cat": "pesquisa",
+"titulo": "How AI is changing AI research",
+"url": "https://www.anthropic.com/research/ai-changing-ai-research",
+"ts": 1797811200.0,
+"resumo": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+"topicos": [],
+"info": "",
+"visto": 1797922694.1029842,
+"titulo_pt": "Como a IA está mudando a pesquisa em IA",
+"resumo_pt": "Compartilhamos novos dados sobre como o trabalho de pesquisa está mudando no Anthropic. Os seres humanos atuam cada vez mais como gestores de agentes de IA e nenhuma área da nossa investigação é totalmente automatizada.",
+"topicos_pt": [],
+"pt": true
+},
+"hn:50999634": {
+"k": "hn:50999634",
+"cat": "comunidade",
+"titulo": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+"url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+"ts": 1797898179,
+"resumo": "",
+"topicos": [],
+"info": "317 pontos e 52 comentario(s) no Hacker News",
+"visto": 1797922694.1029842,
+"titulo_pt": "Claude 5.6 Sonnet e Opus, desde que Anthropic os deixe trabalhar para você",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
+},
+"code:v2.1.355": {
+"k": "code:v2.1.355",
+"cat": "code",
+"titulo": "Claude Code v2.1.355",
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+"ts": 1797918945.0,
+"resumo": "",
+"topicos": [
+"Bug fixes and reliability improvements"
+],
+"info": "1 mudanca(s) nesta versao",
+"visto": 1797922694.1029842,
+"titulo_pt": "Claude Code v2.1.355",
+"resumo_pt": "",
+"topicos_pt": [
+"Correções de bugs e melhorias de confiabilidade"
+],
+"pt": true
 }
 },
 "agenda": {
@@ -17994,7 +18058,6 @@
 "On November 24, 2026, a fix for an undercount of project activity in the Claude Enterprise Analytics API will go live. The Get Chat Project Usage endpoint leaves out some messages in project chats. One example is messages sent after a chat moves into a Cowork cloud session. After the fix, it will count most of those messages. message_count, distinct_conversation_count, and distinct_user_count can then be higher, and more projects can appear in the results.": "Em 24 de novembro de 2026, uma correção para uma contagem insuficiente de atividades de projeto na API Claude Enterprise Analytics será lançada. O endpoint Get Chat Project Usage deixa de fora algumas mensagens nos chats do projeto. Um exemplo são as mensagens enviadas depois que um bate-papo passa para uma sessão na nuvem Cowork. Após a correção, a maioria dessas mensagens será contada. message_count, distinto_conversation_count e distinto_user_count podem então ser maiores e mais projetos podem aparecer nos resultados.",
 "The List User Activity endpoint will change in the same way when you filter by project_id. message_count and distinct_conversation_count can be higher, last_activity_date can be later, and more users can appear. Without the filter, some of these messages count in chat_cowork_unified_metrics.sessions.message_count. So the chat message_count for a user can be higher with the filter than without it.": "O endpoint Listar atividades do usuário mudará da mesma maneira quando você filtrar por project_id. message_count e distinto_conversation_count podem ser maiores, last_activity_date pode ser posterior e mais usuários podem aparecer. Sem o filtro, algumas dessas mensagens contam em chat_cowork_unified_metrics.sessions.message_count. Portanto, o message_count do chat para um usuário pode ser maior com o filtro do que sem ele.",
 "The project fix will apply to data for November 20, 2026 (UTC), and later, so counts that you already pulled for those days can change. It does not recount earlier days.": "A correção do projeto será aplicada aos dados de 20 de novembro de 2026 (UTC) e posteriores, portanto, as contagens que você já extraiu para esses dias podem mudar. Não conta dias anteriores.",
-"We announced the deprecation of the Claude Opus 4.5 model (claude-opus-4-5-20251101 and claude-opus-4-5), with retirement on the Claude API scheduled for January 22, 2027. We recommend migrating to Claude Opus 5.5. See Migrating from Claude Opus 4.5 or earlier. To check which dates apply on other platforms, see Model deprecations.": "Anunciamos a descontinuação do modelo Claude Opus 4.5 (claude-opus-4-5-20251101 e claude-opus-4-5), com descontinuação da API Claude agendada para 22 de janeiro de 2027. Recomendamos a migração para Claude Opus 5.5. Consulte Migrando do Claude Opus 4.5 ou anterior. Para verificar quais datas se aplicam a outras plataformas, consulte Suspensões de uso do modelo.",
 "We’ve launched Enterprise Frontier Safeguards (EFS) in beta on Claude Platform, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed). EFS is Zero Data Retention (ZDR) for eligible organizations that use Claude’s most capable models. Anthropic doesn’t retain your prompts and responses. Encrypted copies of them, called Sealed Safety Data, go to a bucket in your own cloud account. A workspace on Anthropic-managed storage isn’t on EFS, because Anthropic stores that workspace’s Sealed Safety Data. To get access, see Setup guide.": "Lançamos Enterprise Frontier Safeguards (EFS) em versão beta no Claude Platform, Claude Platform na AWS e Claude Models no Google Cloud (gerenciado pelo Anthropic). EFS é Zero Data Retention (ZDR) para organizações qualificadas que usam os modelos mais capazes de Claude. Anthropic não retém suas solicitações e respostas. Cópias criptografadas deles, chamadas de Dados de Segurança Selados, vão para um depósito em sua própria conta na nuvem. Um espaço de trabalho no armazenamento gerenciado pelo Anthropic não está no EFS, porque o Anthropic armazena os dados de segurança selados desse espaço de trabalho. Para obter acesso, consulte o guia de configuração.",
 "We’ve added two event types to organization webhooks, which are in beta. We send external_storage.failed when a bucket that you use as customer-owned storage fails our daily check, and external_storage.recovered when it passes again.": "Adicionamos dois tipos de eventos aos webhooks da organização, que estão em versão beta. Enviamos external_storage.failed quando um bucket que você usa como armazenamento de propriedade do cliente falha em nossa verificação diária e external_storage.recovered quando passa novamente.",
 "Joint statement on transition to post-quantum cryptography": "Declaração conjunta sobre a transição para a criptografia pós-quântica",
@@ -18303,7 +18366,49 @@
 "Expanding our safeguards on AI research": "Expandindo nossas salvaguardas na pesquisa de IA",
 "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.": "Nosso responsável por escalonamento, Sam McCandlish, explica por que o Anthropic bloqueará a pesquisa de pré-treinamento em nosso próximo modelo Opus e retardará a rapidez com que Claude melhora na pesquisa e desenvolvimento do LLM.",
 "MIT + NO CLAUDE License (MITNC-1.0)": "Licença MIT + NO CLAUDE (MITNC-1.0)",
-"Don't pay Claude API rates": "Não pague taxas de API Claude"
+"Don't pay Claude API rates": "Não pague taxas de API Claude",
+"We announced the deprecation of the Claude Opus 4.5 model (claude-opus-4-5-20251101 and claude-opus-4-5), with retirement on the Claude API scheduled for January 22, 2027. We recommend migrating to Claude Opus 5.5. To check which dates apply on other platforms, see Model deprecations.": "Anunciamos a descontinuação do modelo Claude Opus 4.5 (claude-opus-4-5-20251101 e claude-opus-4-5), com descontinuação da API Claude agendada para 22 de janeiro de 2027. Recomendamos a migração para Claude Opus 5.5. Para verificar quais datas se aplicam a outras plataformas, consulte Suspensões de uso do modelo.",
+"Anthropic to block Claude from being used to pretrain new AI models": "Anthropic para impedir que Claude seja usado para pré-treinar novos modelos de IA",
+"Updating Claude’s constitution": "Atualizando a constituição de Claude",
+"We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.": "Atualizamos a constituição de Claude, que descreve o caráter e o comportamento que buscamos no treinamento de Claude.",
+"Introducing Claude Opus 5.6 and Claude Sonnet 5.6": "Apresentando Claude Opus 5.6 e Claude Sonnet 5.6",
+"More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.": "Modelos mais inteligentes para codificação, análise e trabalho visual. Claude Opus 5.6 traz nova profundidade para codificação complexa, trabalho de conhecimento e artefatos interativos, e Claude Sonnet 5.6 oferece maior qualidade para relatórios diários, análises e correções de bugs.",
+"Turn ideas into physical objects with Claude 3D Builds": "Transforme ideias em objetos físicos com Claude 3D Builds",
+"Go from idea to 3D model with Claude 3D Builds, now in beta.": "Vá da ideia ao modelo 3D com Claude 3D Builds, agora em versão beta.",
+"Sharing our current approach to aligning Claude": "Compartilhando nossa abordagem atual para alinhar Claude",
+"We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.": "Estamos publicando dois relatórios técnicos sobre nosso processo de alinhamento. Um fornece uma visão geral dos nossos métodos de treinamento de alinhamento e o outro descreve nossas avaliações de alinhamento.",
+"11 updates to the API and Console": "11 atualizações na API e no Console",
+"We’ve launched Claude Opus 5.6 (claude-opus-5-6), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), Claude Models on Google Cloud (Google managed), and Claude in Microsoft Foundry. To get started, see What’s new in Claude Opus 5.6 and Prompting Claude Opus 5.6.": "Lançamos o Claude Opus 5.6 (claude-opus-5-6), desenvolvido para codificação agente de longa duração e trabalho de conhecimento. Custa US$ 4 por MTok de entrada e US$ 20 por MTok de produção. O modelo está disponível na API Claude, Amazon Bedrock (bedrock-runtime), Claude Platform na AWS, Claude Models no Google Cloud (gerenciado pelo Anthropic), Claude Models no Google Cloud (gerenciado pelo Google) e Claude no Microsoft Foundry. Para começar, consulte Novidades em Claude Opus 5.6 e Prompting Claude Opus 5.6.",
+"Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR). If you use ZDR or a cloud platform, check that you meet the data retention requirement.": "Claude Opus 5.6 exige retenção de dados por 30 dias, a menos que sua organização seja elegível para usá-lo com retenção zero de dados (ZDR). Se você usa ZDR ou uma plataforma em nuvem, verifique se atende ao requisito de retenção de dados.",
+"Code written for Claude Opus 5.5 can break on Claude Opus 5.6, for example, if it edits a conversation’s system prompt, tools, or earlier messages. On the new model, thinking summaries arrive after the reasoning ends, so if you show them live, add another progress indicator. Before you switch, work through the Claude Opus 5.6 migration checklist.": "O código escrito para Claude Opus 5.5 pode falhar no Claude Opus 5.6, por exemplo, se editar o prompt do sistema, ferramentas ou mensagens anteriores de uma conversa. No novo modelo, os resumos de pensamento chegam após o término do raciocínio, portanto, se você mostrá-los ao vivo, adicione outro indicador de progresso. Antes de mudar, analise a lista de verificação de migração do Claude Opus 5.6.",
+"We’ve launched Claude Sonnet 5.6 (claude-sonnet-5-6), built for well-scoped coding, agent, and enterprise workloads. It costs $2 USD per MTok of input and $10 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), Claude Models on Google Cloud (Google managed), and Claude in Microsoft Foundry. To get started, see What’s new in Claude Sonnet 5.6 and Prompting Claude Sonnet 5.6.": "Lançamos o Claude Sonnet 5.6 (claude-sonnet-5-6), desenvolvido para codificação, agente e cargas de trabalho empresariais com escopo bem definido. Custa US$ 2 por MTok de entrada e US$ 10 por MTok de produção. O modelo está disponível na API Claude, Amazon Bedrock (bedrock-runtime), Claude Platform na AWS, Claude Models no Google Cloud (gerenciado pelo Anthropic), Claude Models no Google Cloud (gerenciado pelo Google) e Claude no Microsoft Foundry. Para começar, consulte Novidades em Claude Sonnet 5.6 e Prompting Claude Sonnet 5.6.",
+"On Claude Sonnet 5.6, thinking is always on and the default effort is medium. If you rely on Claude Sonnet 5.5’s high default, test several levels and set one explicitly.": "No Claude Sonnet 5.6, o pensamento está sempre ativado e o esforço padrão é médio. Se você confiar no padrão alto do Claude Sonnet 5.5, teste vários níveis e defina um explicitamente.",
+"Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation’s system prompt, tools, or earlier messages. On the new model, thinking summaries arrive after the reasoning ends, so if you show them live, add another progress indicator. Before you switch, work through the Claude Sonnet 5.6 migration checklist.": "O código escrito para Claude Sonnet 5.5 pode falhar no Claude Sonnet 5.6, por exemplo, se desligar o pensamento ou editar o prompt do sistema, ferramentas ou mensagens anteriores de uma conversa. No novo modelo, os resumos de pensamento chegam após o término do raciocínio, portanto, se você mostrá-los ao vivo, adicione outro indicador de progresso. Antes de mudar, analise a lista de verificação de migração do Claude Sonnet 5.6.",
+"On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed. It means that the output never matched your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Structured outputs on later models.": "Em modelos posteriores ao Claude 5.5, uma resposta com saídas estruturadas ou chamadas de ferramenta estritas pode parar com o novo motivo de parada schema_enforcement_failed. Isso significa que a saída nunca correspondeu ao seu esquema. Antes de trocar de modelo, lide com esse motivo de parada em seu código, atualize seu SDK e consulte Saídas estruturadas em modelos posteriores.",
+"Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them. The endpoint takes an Enterprise Admin API key with the read:academy scope. It isn’t available to organizations with HIPAA readiness enabled. See Read Claude Academy enrollments with the Admin API.": "As organizações Claude Enterprise agora podem usar a API Admin para ler quais membros fizeram quais cursos da Claude Academy e quem os concluiu. O endpoint usa uma chave de API Enterprise Admin com o escopo read:academy. Não está disponível para organizações com preparação para HIPAA habilitada. Consulte Leia as inscrições da Claude Academy com a API Admin.",
+"On Claude Models on Google Cloud (Anthropic managed), we’ve launched fast mode for Claude Opus 5.6. To get faster output at premium pricing, set speed: \"fast\".": "No Claude Models no Google Cloud (gerenciado pelo Anthropic), lançamos o modo rápido para Claude Opus 5.6. Para obter resultados mais rápidos com preços premium, defina a velocidade: \"rápida\".",
+"On Claude Models on Google Cloud (Google managed), we’ve launched fast mode for Claude Opus 5.6. To get faster output at premium pricing, set speed: \"fast\" on a Messages API request. Google Cloud sets the prices.": "No Claude Models no Google Cloud (gerenciado pelo Google), lançamos o modo rápido para Claude Opus 5.6. Para obter resultados mais rápidos com preços premium, defina speed: \"fast\" em uma solicitação da API de mensagens. O Google Cloud define os preços.",
+"We’ve launched thinking titles in beta on Claude 4 and later models. These short status lines show your users what Claude is working on while it thinks. To get them in place of the thinking summary, set thinking.display to \"titles\" on a streaming request with the thinking-display-titles-2026-12-01 beta header.": "Lançamos títulos pensantes em beta no Claude 4 e modelos posteriores. Essas pequenas linhas de status mostram aos usuários no que Claude está trabalhando enquanto pensa. Para colocá-los no lugar do resumo de pensamento, defina thinking.display como \"titles\" em uma solicitação de streaming com o cabeçalho beta thinking-display-titles-2026-12-01.",
+"Claude sabotaged latest Strata release?": "Claude sabotou o último lançamento do Strata?",
+"Claude Code v2.1.354": "Claude Code v2.1.354",
+"Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok": "Adicionado Claude Opus 5.6 (claude-opus-5-6), agora o modelo Opus padrão na maioria dos planos e provedores — contexto de 1 milhão, US$ 4/US$ 20 por Mtok",
+"Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok": "Adicionado Claude Sonnet 5.6 (claude-sonnet-5-6), agora o modelo Sonnet padrão na maioria dos planos e provedores — contexto de 1 milhão, US$ 2/US$ 10 por Mtok",
+"Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use /model claude-opus-5-5": "As escolhas do Opus 5.5 e Sonnet 5.5 salvas em sua conta foram alteradas para 5.6 (no Enterprise, assim que um administrador permitir); os IDs dos modelos nas configurações permanecem. Para voltar, use /model claude-opus-5-5",
+"Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't carry over. Set it again with /effort or /autocompact": "Esforço alterado para começar no médio no Opus 5.6 e Sonnet 5.6: um nível ou janela de compactação automática que você salvou para Opus 5.5 ou Sonnet 5.5 não é transferido. Configure novamente com /effort ou /autocompact",
+"On Enterprise plans, Opus 5.6 and Sonnet 5.6 are off at first, and an admin can turn them on. opus, sonnet and saved 5.5 picks then use them; the default stays on Opus 5.5 for now": "Nos planos Enterprise, o Opus 5.6 e o Sonnet 5.6 estão inicialmente desativados e um administrador pode ativá-los. opus, soneto e 5,5 escolhas salvas e depois use-as; o padrão permanece em Opus 5.5 por enquanto",
+"Opus 5.6 and Sonnet 5.6 aren't available yet on Amazon Bedrock's Mantle endpoint (bedrock-mantle)": "Opus 5.6 e Sonnet 5.6 ainda não estão disponíveis no endpoint Mantle do Amazon Bedrock (bedrock-mantle)",
+"Added fast mode for Opus 5.6 on Google Cloud's Agent Platform (Vertex) and Claude Models on Google Cloud (Anthropic managed)": "Adicionado modo rápido para Opus 5.6 na Agent Platform do Google Cloud (Vertex) e Claude Models no Google Cloud (gerenciado pelo Anthropic)",
+"Changed new sessions with fast mode on, in the terminal and VS Code, to stay on Opus 5.5 where Opus 5.6 can't run fast; pick Opus 5.6 in the model menu to switch": "Alteradas novas sessões com modo rápido ativado, no terminal e no VS Code, para permanecer no Opus 5.5 onde o Opus 5.6 não pode rodar rápido; escolha Opus 5.6 no menu do modelo para mudar",
+"Changed the default Opus to one that requires data retention, unless your organization is confirmed for zero data retention with it; to stay on Opus 5.5, set ANTHROPIC_DEFAULT_OPUS_MODEL": "Alterado o Opus padrão para um que requer retenção de dados, a menos que sua organização seja confirmada para retenção zero de dados com ele; para permanecer no Opus 5.5, defina ANTHROPIC_DEFAULT_OPUS_MODEL",
+"Changed the Claude apps gateway to stay on the 5.5 models: auto_include_builtin_models leaves out Opus 5.6 and Sonnet 5.6, which are refused until an admin lists them under models": "Alterado o gateway de aplicativos Claude para permanecer nos modelos 5.5: auto_include_builtin_models deixa de fora Opus 5.6 e Sonnet 5.6, que são recusados até que um administrador os liste nos modelos",
+"Changed the default model on Microsoft Foundry to Sonnet 5.6. Deploy claude-sonnet-5-6, or set ANTHROPIC_DEFAULT_SONNET_MODEL to a model you have deployed": "Alterado o modelo padrão no Microsoft Foundry para Sonnet 5.6. Implante claude-sonnet-5-6 ou defina ANTHROPIC_DEFAULT_SONNET_MODEL para um modelo que você implantou",
+"Changed Amazon Bedrock to stay on an older Opus and Sonnet in the EU, Japan and Australia while they have no 5.6 profile; ANTHROPIC_BEDROCK_REGION_PREFIX=global moves all models to global profiles": "Amazon Bedrock alterado para permanecer em um Opus e Sonnet mais antigo na UE, Japão e Austrália, embora eles não tenham perfil 5.6; ANTHROPIC_BEDROCK_REGION_PREFIX=global move todos os modelos para perfis globais",
+"Piloting a speed limit on AI self-improvement": "Pilotando um limite de velocidade para o autoaperfeiçoamento da IA",
+"What we learned from holding a new frontier model back from capabilities research for 14 days.": "O que aprendemos ao reter um novo modelo de fronteira a partir da pesquisa de capacidades durante 14 dias.",
+"How AI is changing AI research": "Como a IA está mudando a pesquisa em IA",
+"We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.": "Compartilhamos novos dados sobre como o trabalho de pesquisa está mudando no Anthropic. Os seres humanos atuam cada vez mais como gestores de agentes de IA e nenhuma área da nossa investigação é totalmente automatizada.",
+"Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you": "Claude 5.6 Sonnet e Opus, desde que Anthropic os deixe trabalhar para você",
+"Claude Code v2.1.355": "Claude Code v2.1.355"
 },
 "lembrados": [],
 "dica_dia": "2026-12-21"
