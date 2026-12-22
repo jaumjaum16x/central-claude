@@ -16597,10 +16597,10 @@
 "topicos": [],
 "info": "",
 "visto": 1797894769.2070124,
-"titulo_pt": "Claude Opus 5.6 and Claude Sonnet 5.6",
-"resumo_pt": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+"titulo_pt": "Claude Opus 5.6 e Claude Sonnet 5.6",
+"resumo_pt": "Modelos mais completos e mais perceptivos para as equipes de trabalho são os que mais funcionam. Claude Opus 5.6 traz nova profundidade para codificação complexa e design 3D, e Claude Sonnet 5.6 pode trazer maior qualidade para relatórios diários, análises e correções de bugs.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "rss:https://claude.com/resources/articles/claude-3d-builds": {
 "k": "rss:https://claude.com/resources/articles/claude-3d-builds",
@@ -17097,10 +17097,10 @@
 "topicos": [],
 "info": "",
 "visto": 1797955513.607269,
-"titulo_pt": "Getting the most out of Opus 5.6",
-"resumo_pt": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.",
+"titulo_pt": "Aproveitando ao máximo o Opus 5.6",
+"resumo_pt": "Como realizar trabalhos maiores do Opus 5.6, trabalhar a partir de desenhos e capturas de tela e manter as longas tiragens sob controle.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "hn:51002442": {
 "k": "hn:51002442",
@@ -17112,10 +17112,10 @@
 "topicos": [],
 "info": "1311 pontos e 381 comentario(s) no Hacker News",
 "visto": 1797955513.607269,
-"titulo_pt": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+"titulo_pt": "Claude não terminará uma auditoria XSS em meu próprio site sem “Acesso de Defesa”",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "hn:51002896": {
 "k": "hn:51002896",
@@ -17127,10 +17127,74 @@
 "topicos": [],
 "info": "821 pontos e 364 comentario(s) no Hacker News",
 "visto": 1797955513.607269,
-"titulo_pt": "Ask HN: Where did you move to from Claude Code",
+"titulo_pt": "Pergunte a HN: Para onde você se mudou de Claude Code",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
+},
+"rss:https://www.anthropic.com/research/will-claude-discover-dark-matter": {
+"k": "rss:https://www.anthropic.com/research/will-claude-discover-dark-matter",
+"cat": "pesquisa",
+"titulo": "Will Claude discover dark matter? No, but it can help (a lot)",
+"url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+"ts": 1797897600.0,
+"resumo": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
+"topicos": [],
+"info": "",
+"visto": 1797975524.6842017,
+"titulo_pt": "Claude descobrirá a matéria escura? Não, mas pode ajudar (muito)",
+"resumo_pt": "Neste post convidado, Ben Safdi, professor teórico de física de partículas na UC Berkeley que se concentra na compreensão da natureza microscópica da matéria escura, compartilha como ele e seus colaboradores estão usando Claude para acelerar o processo de descoberta da matéria escura, desenvolvendo o experimento Cal Axion LC (CAL).",
+"topicos_pt": [],
+"pt": true
+},
+"hn:51009951": {
+"k": "hn:51009951",
+"cat": "comunidade",
+"titulo": "Claude Opus 5.6 requires data retention by default",
+"url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+"ts": 1797960092,
+"resumo": "",
+"topicos": [],
+"info": "555 pontos e 252 comentario(s) no Hacker News",
+"visto": 1797975524.6842017,
+"titulo_pt": "Claude Opus 5.6 requer retenção de dados por padrão",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
+},
+"hn:51010756": {
+"k": "hn:51010756",
+"cat": "comunidade",
+"titulo": "Ask HN: Are you going to stop using Claude at work?",
+"url": "https://news.ycombinator.com/item?id=51010756",
+"ts": 1797963238,
+"resumo": "",
+"topicos": [],
+"info": "426 pontos e 428 comentario(s) no Hacker News",
+"visto": 1797975524.6842017,
+"titulo_pt": "Pergunte ao HN: Você vai parar de usar o Claude no trabalho?",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
+},
+"code:v2.1.356": {
+"k": "code:v2.1.356",
+"cat": "code",
+"titulo": "Claude Code v2.1.356",
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+"ts": 1797965118.0,
+"resumo": "",
+"topicos": [
+"Bug fixes and reliability improvements"
+],
+"info": "1 mudanca(s) nesta versao",
+"visto": 1797975524.6842017,
+"titulo_pt": "Claude Code v2.1.356",
+"resumo_pt": "",
+"topicos_pt": [
+"Correções de bugs e melhorias de confiabilidade"
+],
+"pt": true
 }
 },
 "agenda": {
@@ -18451,7 +18515,18 @@
 "How AI is changing AI research": "Como a IA está mudando a pesquisa em IA",
 "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.": "Compartilhamos novos dados sobre como o trabalho de pesquisa está mudando no Anthropic. Os seres humanos atuam cada vez mais como gestores de agentes de IA e nenhuma área da nossa investigação é totalmente automatizada.",
 "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you": "Claude 5.6 Sonnet e Opus, desde que Anthropic os deixe trabalhar para você",
-"Claude Code v2.1.355": "Claude Code v2.1.355"
+"Claude Code v2.1.355": "Claude Code v2.1.355",
+"Claude Opus 5.6 and Claude Sonnet 5.6": "Claude Opus 5.6 e Claude Sonnet 5.6",
+"More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.": "Modelos mais completos e mais perceptivos para as equipes de trabalho são os que mais funcionam. Claude Opus 5.6 traz nova profundidade para codificação complexa e design 3D, e Claude Sonnet 5.6 pode trazer maior qualidade para relatórios diários, análises e correções de bugs.",
+"Getting the most out of Opus 5.6": "Aproveitando ao máximo o Opus 5.6",
+"How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.": "Como realizar trabalhos maiores do Opus 5.6, trabalhar a partir de desenhos e capturas de tela e manter as longas tiragens sob controle.",
+"Claude won't finish an XSS audit on my own website without “Defense Access”": "Claude não terminará uma auditoria XSS em meu próprio site sem “Acesso de Defesa”",
+"Ask HN: Where did you move to from Claude Code": "Pergunte a HN: Para onde você se mudou de Claude Code",
+"Will Claude discover dark matter? No, but it can help (a lot)": "Claude descobrirá a matéria escura? Não, mas pode ajudar (muito)",
+"In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.": "Neste post convidado, Ben Safdi, professor teórico de física de partículas na UC Berkeley que se concentra na compreensão da natureza microscópica da matéria escura, compartilha como ele e seus colaboradores estão usando Claude para acelerar o processo de descoberta da matéria escura, desenvolvendo o experimento Cal Axion LC (CAL).",
+"Claude Opus 5.6 requires data retention by default": "Claude Opus 5.6 requer retenção de dados por padrão",
+"Ask HN: Are you going to stop using Claude at work?": "Pergunte ao HN: Você vai parar de usar o Claude no trabalho?",
+"Claude Code v2.1.356": "Claude Code v2.1.356"
 },
 "lembrados": [],
 "dica_dia": "2026-12-22"
