@@ -16663,13 +16663,13 @@
 "Lançamos o Claude Sonnet 5.6 (claude-sonnet-5-6), desenvolvido para codificação, agente e cargas de trabalho empresariais com escopo bem definido. Custa US$ 2 por MTok de entrada e US$ 10 por MTok de produção. O modelo está disponível na API Claude, Amazon Bedrock (bedrock-runtime), Claude Platform na AWS, Claude Models no Google Cloud (gerenciado pelo Anthropic), Claude Models no Google Cloud (gerenciado pelo Google) e Claude no Microsoft Foundry. Para começar, consulte Novidades em Claude Sonnet 5.6 e Prompting Claude Sonnet 5.6.",
 "No Claude Sonnet 5.6, o pensamento está sempre ativado e o esforço padrão é médio. Se você confiar no padrão alto do Claude Sonnet 5.5, teste vários níveis e defina um explicitamente.",
 "O código escrito para Claude Sonnet 5.5 pode falhar no Claude Sonnet 5.6, por exemplo, se desligar o pensamento ou editar o prompt do sistema, ferramentas ou mensagens anteriores de uma conversa. No novo modelo, os resumos de pensamento chegam após o término do raciocínio, portanto, se você mostrá-los ao vivo, adicione outro indicador de progresso. Antes de mudar, analise a lista de verificação de migração do Claude Sonnet 5.6.",
-"In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed. It means that the output didn’t match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Troubleshooting structured outputs and Nonstandard keywords.",
+"Em casos raros em modelos posteriores a Claude 5.5, uma resposta com saídas estruturadas ou chamadas de ferramentas estritas pode parar com o novo motivo de parada schema_enforcement_failed. Isso significa que a saída não corresponde ao seu esquema. Antes de trocar de modelo, lide com esse motivo de parada em seu código, atualize seu SDK e consulte Solução de problemas de saídas estruturadas e palavras-chave não padrão.",
 "As organizações Claude Enterprise agora podem usar a API Admin para ler quais membros fizeram quais cursos da Claude Academy e quem os concluiu. O endpoint usa uma chave de API Enterprise Admin com o escopo read:academy. Não está disponível para organizações com preparação para HIPAA habilitada. Consulte Leia as inscrições da Claude Academy com a API Admin.",
 "No Claude Models no Google Cloud (gerenciado pelo Anthropic), lançamos o modo rápido para Claude Opus 5.6. Para obter resultados mais rápidos com preços premium, defina a velocidade: \"rápida\".",
 "No Claude Models no Google Cloud (gerenciado pelo Google), lançamos o modo rápido para Claude Opus 5.6. Para obter resultados mais rápidos com preços premium, defina speed: \"fast\" em uma solicitação da API de mensagens. O Google Cloud define os preços.",
 "Lançamos títulos pensantes em beta no Claude 4 e modelos posteriores. Essas pequenas linhas de status mostram aos usuários no que Claude está trabalhando enquanto pensa. Para colocá-los no lugar do resumo de pensamento, defina thinking.display como \"titles\" em uma solicitação de streaming com o cabeçalho beta thinking-display-titles-2026-12-01."
 ],
-"pt": false
+"pt": true
 },
 "hn:50994725": {
 "k": "hn:50994725",
@@ -17206,10 +17206,10 @@
 "topicos": [],
 "info": "325 pontos e 171 comentario(s) no Hacker News",
 "visto": 1798026330.5086882,
-"titulo_pt": "Anthropic is speedrunning the \"trust\" problem",
+"titulo_pt": "Anthropic está resolvendo rapidamente o problema da “confiança”",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "code:v2.1.357": {
 "k": "code:v2.1.357",
@@ -17228,7 +17228,7 @@
 "topicos_pt": [
 "Correções de bugs e melhorias de confiabilidade"
 ],
-"pt": false
+"pt": true
 },
 "hn:51019938": {
 "k": "hn:51019938",
@@ -17240,10 +17240,25 @@
 "topicos": [],
 "info": "323 pontos e 117 comentario(s) no Hacker News",
 "visto": 1798026330.5086882,
-"titulo_pt": "Tell HN: Claude Is Stopping My Everything",
+"titulo_pt": "Diga a HN: Claude está impedindo tudo de mim",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
+},
+"hn:51022703": {
+"k": "hn:51022703",
+"cat": "comunidade",
+"titulo": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+"url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+"ts": 1798031960,
+"resumo": "",
+"topicos": [],
+"info": "547 pontos e 159 comentario(s) no Hacker News",
+"visto": 1798053296.4929132,
+"titulo_pt": "Claude 5.6 elimina saídas JSON garantidas e cobra quando falha",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
 }
 },
 "agenda": {
@@ -18574,8 +18589,13 @@
 "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.": "Neste post convidado, Ben Safdi, professor teórico de física de partículas na UC Berkeley que se concentra na compreensão da natureza microscópica da matéria escura, compartilha como ele e seus colaboradores estão usando Claude para acelerar o processo de descoberta da matéria escura, desenvolvendo o experimento Cal Axion LC (CAL).",
 "Claude Opus 5.6 requires data retention by default": "Claude Opus 5.6 requer retenção de dados por padrão",
 "Ask HN: Are you going to stop using Claude at work?": "Pergunte ao HN: Você vai parar de usar o Claude no trabalho?",
-"Claude Code v2.1.356": "Claude Code v2.1.356"
+"Claude Code v2.1.356": "Claude Code v2.1.356",
+"In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed. It means that the output didn’t match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Troubleshooting structured outputs and Nonstandard keywords.": "Em casos raros em modelos posteriores a Claude 5.5, uma resposta com saídas estruturadas ou chamadas de ferramentas estritas pode parar com o novo motivo de parada schema_enforcement_failed. Isso significa que a saída não corresponde ao seu esquema. Antes de trocar de modelo, lide com esse motivo de parada em seu código, atualize seu SDK e consulte Solução de problemas de saídas estruturadas e palavras-chave não padrão.",
+"Anthropic is speedrunning the \"trust\" problem": "Anthropic está resolvendo rapidamente o problema da “confiança”",
+"Claude Code v2.1.357": "Claude Code v2.1.357",
+"Tell HN: Claude Is Stopping My Everything": "Diga a HN: Claude está impedindo tudo de mim",
+"Claude 5.6 kills guaranteed JSON outputs and bills you when it fails": "Claude 5.6 elimina saídas JSON garantidas e cobra quando falha"
 },
 "lembrados": [],
-"dica_dia": "2026-12-22"
+"dica_dia": "2026-12-23"
 }
