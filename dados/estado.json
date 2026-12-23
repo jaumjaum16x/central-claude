@@ -16646,7 +16646,7 @@
 "We’ve launched Claude Sonnet 5.6 (claude-sonnet-5-6), built for well-scoped coding, agent, and enterprise workloads. It costs $2 USD per MTok of input and $10 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), Claude Models on Google Cloud (Google managed), and Claude in Microsoft Foundry. To get started, see What’s new in Claude Sonnet 5.6 and Prompting Claude Sonnet 5.6.",
 "On Claude Sonnet 5.6, thinking is always on and the default effort is medium. If you rely on Claude Sonnet 5.5’s high default, test several levels and set one explicitly.",
 "Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation’s system prompt, tools, or earlier messages. On the new model, thinking summaries arrive after the reasoning ends, so if you show them live, add another progress indicator. Before you switch, work through the Claude Sonnet 5.6 migration checklist.",
-"On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed. It means that the output didn’t match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Structured outputs on later models.",
+"In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed. It means that the output didn’t match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Troubleshooting structured outputs and Nonstandard keywords.",
 "Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them. The endpoint takes an Enterprise Admin API key with the read:academy scope. It isn’t available to organizations with HIPAA readiness enabled. See Read Claude Academy enrollments with the Admin API.",
 "On Claude Models on Google Cloud (Anthropic managed), we’ve launched fast mode for Claude Opus 5.6. To get faster output at premium pricing, set speed: \"fast\".",
 "On Claude Models on Google Cloud (Google managed), we’ve launched fast mode for Claude Opus 5.6. To get faster output at premium pricing, set speed: \"fast\" on a Messages API request. Google Cloud sets the prices.",
@@ -16663,7 +16663,7 @@
 "Lançamos o Claude Sonnet 5.6 (claude-sonnet-5-6), desenvolvido para codificação, agente e cargas de trabalho empresariais com escopo bem definido. Custa US$ 2 por MTok de entrada e US$ 10 por MTok de produção. O modelo está disponível na API Claude, Amazon Bedrock (bedrock-runtime), Claude Platform na AWS, Claude Models no Google Cloud (gerenciado pelo Anthropic), Claude Models no Google Cloud (gerenciado pelo Google) e Claude no Microsoft Foundry. Para começar, consulte Novidades em Claude Sonnet 5.6 e Prompting Claude Sonnet 5.6.",
 "No Claude Sonnet 5.6, o pensamento está sempre ativado e o esforço padrão é médio. Se você confiar no padrão alto do Claude Sonnet 5.5, teste vários níveis e defina um explicitamente.",
 "O código escrito para Claude Sonnet 5.5 pode falhar no Claude Sonnet 5.6, por exemplo, se desligar o pensamento ou editar o prompt do sistema, ferramentas ou mensagens anteriores de uma conversa. No novo modelo, os resumos de pensamento chegam após o término do raciocínio, portanto, se você mostrá-los ao vivo, adicione outro indicador de progresso. Antes de mudar, analise a lista de verificação de migração do Claude Sonnet 5.6.",
-"On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed. It means that the output didn’t match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Structured outputs on later models.",
+"In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed. It means that the output didn’t match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Troubleshooting structured outputs and Nonstandard keywords.",
 "As organizações Claude Enterprise agora podem usar a API Admin para ler quais membros fizeram quais cursos da Claude Academy e quem os concluiu. O endpoint usa uma chave de API Enterprise Admin com o escopo read:academy. Não está disponível para organizações com preparação para HIPAA habilitada. Consulte Leia as inscrições da Claude Academy com a API Admin.",
 "No Claude Models no Google Cloud (gerenciado pelo Anthropic), lançamos o modo rápido para Claude Opus 5.6. Para obter resultados mais rápidos com preços premium, defina a velocidade: \"rápida\".",
 "No Claude Models no Google Cloud (gerenciado pelo Google), lançamos o modo rápido para Claude Opus 5.6. Para obter resultados mais rápidos com preços premium, defina speed: \"fast\" em uma solicitação da API de mensagens. O Google Cloud define os preços.",
@@ -17195,6 +17195,55 @@
 "Correções de bugs e melhorias de confiabilidade"
 ],
 "pt": true
+},
+"hn:51010557": {
+"k": "hn:51010557",
+"cat": "comunidade",
+"titulo": "Anthropic is speedrunning the \"trust\" problem",
+"url": "https://news.ycombinator.com/item?id=51010557",
+"ts": 1797962400,
+"resumo": "",
+"topicos": [],
+"info": "325 pontos e 171 comentario(s) no Hacker News",
+"visto": 1798026330.5086882,
+"titulo_pt": "Anthropic is speedrunning the \"trust\" problem",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": false
+},
+"code:v2.1.357": {
+"k": "code:v2.1.357",
+"cat": "code",
+"titulo": "Claude Code v2.1.357",
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+"ts": 1797995104.0,
+"resumo": "",
+"topicos": [
+"Bug fixes and reliability improvements"
+],
+"info": "1 mudanca(s) nesta versao",
+"visto": 1798026330.5086882,
+"titulo_pt": "Claude Code v2.1.357",
+"resumo_pt": "",
+"topicos_pt": [
+"Correções de bugs e melhorias de confiabilidade"
+],
+"pt": false
+},
+"hn:51019938": {
+"k": "hn:51019938",
+"cat": "comunidade",
+"titulo": "Tell HN: Claude Is Stopping My Everything",
+"url": "https://news.ycombinator.com/item?id=51019938",
+"ts": 1798013228,
+"resumo": "",
+"topicos": [],
+"info": "323 pontos e 117 comentario(s) no Hacker News",
+"visto": 1798026330.5086882,
+"titulo_pt": "Tell HN: Claude Is Stopping My Everything",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": false
 }
 },
 "agenda": {
