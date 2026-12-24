@@ -17274,6 +17274,25 @@
 "resumo_pt": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
 "topicos_pt": [],
 "pt": false
+},
+"code:v2.1.358": {
+"k": "code:v2.1.358",
+"cat": "code",
+"titulo": "Claude Code v2.1.358",
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+"ts": 1798084501.0,
+"resumo": "",
+"topicos": [
+"Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing"
+],
+"info": "1 mudanca(s) nesta versao",
+"visto": 1798103611.9799197,
+"titulo_pt": "Claude Code v2.1.358",
+"resumo_pt": "",
+"topicos_pt": [
+"Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing"
+],
+"pt": false
 }
 },
 "agenda": {
