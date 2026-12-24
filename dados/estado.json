@@ -17259,6 +17259,21 @@
 "resumo_pt": "",
 "topicos_pt": [],
 "pt": true
+},
+"rss:https://www.anthropic.com/research/tools-for-a-golden-library": {
+"k": "rss:https://www.anthropic.com/research/tools-for-a-golden-library",
+"cat": "pesquisa",
+"titulo": "Tools for building a golden library for all of mathematics",
+"url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+"ts": 1797984000.0,
+"resumo": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+"topicos": [],
+"info": "",
+"visto": 1798072890.746246,
+"titulo_pt": "Tools for building a golden library for all of mathematics",
+"resumo_pt": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+"topicos_pt": [],
+"pt": false
 }
 },
 "agenda": {
