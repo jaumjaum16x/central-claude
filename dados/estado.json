@@ -17270,10 +17270,10 @@
 "topicos": [],
 "info": "",
 "visto": 1798072890.746246,
-"titulo_pt": "Tools for building a golden library for all of mathematics",
-"resumo_pt": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+"titulo_pt": "Ferramentas para construir uma biblioteca de ouro para toda a matemática",
+"resumo_pt": "Nossos engenheiros têm trabalhado com matemáticos para formalizar o estado atual da topologia quântica em Lean. Em um post convidado, o topologista quântico David Jordan discute a construção desta biblioteca e como ele espera que ela possa ajudar os matemáticos.",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "code:v2.1.358": {
 "k": "code:v2.1.358",
@@ -17290,9 +17290,9 @@
 "titulo_pt": "Claude Code v2.1.358",
 "resumo_pt": "",
 "topicos_pt": [
-"Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing"
+"Windows: modo automático aprimorado para verificar um rm no Git Bash cujo destino não está escrito, como cd out && rm -rf *, em vez de perguntar ou recusar"
 ],
-"pt": false
+"pt": true
 }
 },
 "agenda": {
@@ -18628,8 +18628,12 @@
 "Anthropic is speedrunning the \"trust\" problem": "Anthropic está resolvendo rapidamente o problema da “confiança”",
 "Claude Code v2.1.357": "Claude Code v2.1.357",
 "Tell HN: Claude Is Stopping My Everything": "Diga a HN: Claude está impedindo tudo de mim",
-"Claude 5.6 kills guaranteed JSON outputs and bills you when it fails": "Claude 5.6 elimina saídas JSON garantidas e cobra quando falha"
+"Claude 5.6 kills guaranteed JSON outputs and bills you when it fails": "Claude 5.6 elimina saídas JSON garantidas e cobra quando falha",
+"Tools for building a golden library for all of mathematics": "Ferramentas para construir uma biblioteca de ouro para toda a matemática",
+"Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.": "Nossos engenheiros têm trabalhado com matemáticos para formalizar o estado atual da topologia quântica em Lean. Em um post convidado, o topologista quântico David Jordan discute a construção desta biblioteca e como ele espera que ela possa ajudar os matemáticos.",
+"Claude Code v2.1.358": "Claude Code v2.1.358",
+"Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing": "Windows: modo automático aprimorado para verificar um rm no Git Bash cujo destino não está escrito, como cd out && rm -rf *, em vez de perguntar ou recusar"
 },
 "lembrados": [],
-"dica_dia": "2026-12-23"
+"dica_dia": "2026-12-24"
 }
