@@ -17293,6 +17293,21 @@
 "Windows: modo automático aprimorado para verificar um rm no Git Bash cujo destino não está escrito, como cd out && rm -rf *, em vez de perguntar ou recusar"
 ],
 "pt": true
+},
+"hn:51050528": {
+"k": "hn:51050528",
+"cat": "comunidade",
+"titulo": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+"url": "https://news.ycombinator.com/item?id=51050528",
+"ts": 1798212861,
+"resumo": "",
+"topicos": [],
+"info": "306 pontos e 204 comentario(s) no Hacker News",
+"visto": 1798275493.3801324,
+"titulo_pt": "Pergunte a HN: O Anthropic usa rastreamentos de Claude desativados para construir ambientes RL?",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
 }
 },
 "agenda": {
@@ -18632,7 +18647,8 @@
 "Tools for building a golden library for all of mathematics": "Ferramentas para construir uma biblioteca de ouro para toda a matemática",
 "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.": "Nossos engenheiros têm trabalhado com matemáticos para formalizar o estado atual da topologia quântica em Lean. Em um post convidado, o topologista quântico David Jordan discute a construção desta biblioteca e como ele espera que ela possa ajudar os matemáticos.",
 "Claude Code v2.1.358": "Claude Code v2.1.358",
-"Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing": "Windows: modo automático aprimorado para verificar um rm no Git Bash cujo destino não está escrito, como cd out && rm -rf *, em vez de perguntar ou recusar"
+"Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing": "Windows: modo automático aprimorado para verificar um rm no Git Bash cujo destino não está escrito, como cd out && rm -rf *, em vez de perguntar ou recusar",
+"Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?": "Pergunte a HN: O Anthropic usa rastreamentos de Claude desativados para construir ambientes RL?"
 },
 "lembrados": [],
 "dica_dia": "2026-12-25"
