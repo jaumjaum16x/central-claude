@@ -17323,6 +17323,36 @@
 "resumo_pt": "",
 "topicos_pt": [],
 "pt": false
+},
+"hn:51079241": {
+"k": "hn:51079241",
+"cat": "comunidade",
+"titulo": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+"url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+"ts": 1798412755,
+"resumo": "",
+"topicos": [],
+"info": "559 pontos e 406 comentario(s) no Hacker News",
+"visto": 1798485750.0611594,
+"titulo_pt": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": false
+},
+"hn:51080871": {
+"k": "hn:51080871",
+"cat": "comunidade",
+"titulo": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+"url": "https://news.ycombinator.com/item?id=51080871",
+"ts": 1798425429,
+"resumo": "",
+"topicos": [],
+"info": "326 pontos e 104 comentario(s) no Hacker News",
+"visto": 1798485750.0611594,
+"titulo_pt": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": false
 }
 },
 "agenda": {
@@ -18666,5 +18696,5 @@
 "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?": "Pergunte a HN: O Anthropic usa rastreamentos de Claude desativados para construir ambientes RL?"
 },
 "lembrados": [],
-"dica_dia": "2026-12-27"
+"dica_dia": "2026-12-28"
 }
