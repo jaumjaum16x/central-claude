@@ -17308,6 +17308,21 @@
 "resumo_pt": "",
 "topicos_pt": [],
 "pt": true
+},
+"hn:51080837": {
+"k": "hn:51080837",
+"cat": "comunidade",
+"titulo": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+"url": "https://twitter.com/addyosmani/status/2137276318526148657",
+"ts": 1798425135,
+"resumo": "",
+"topicos": [],
+"info": "966 pontos e 271 comentario(s) no Hacker News",
+"visto": 1798442233.1025925,
+"titulo_pt": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": false
 }
 },
 "agenda": {
