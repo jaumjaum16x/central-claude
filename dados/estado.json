@@ -17394,10 +17394,40 @@
 "topicos": [],
 "info": "814 pontos e 583 comentario(s) no Hacker News",
 "visto": 1798549104.6136177,
-"titulo_pt": "Removing a fraud prevention test from Claude",
+"titulo_pt": "Removendo um teste de prevenção de fraude de Claude",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
+},
+"hn:51101985": {
+"k": "hn:51101985",
+"cat": "comunidade",
+"titulo": "Anthropic removes Claude feature that silently scanned your devices",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+"ts": 1798542773,
+"resumo": "",
+"topicos": [],
+"info": "609 pontos e 237 comentario(s) no Hacker News",
+"visto": 1798579674.6190898,
+"titulo_pt": "Anthropic remove o recurso Claude que escaneava silenciosamente seus dispositivos",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
+},
+"hn:51104148": {
+"k": "hn:51104148",
+"cat": "comunidade",
+"titulo": "I'm starting to feel like I need a lawyer present when talking to Claude",
+"url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+"ts": 1798554414,
+"resumo": "",
+"topicos": [],
+"info": "834 pontos e 373 comentario(s) no Hacker News",
+"visto": 1798579674.6190898,
+"titulo_pt": "Estou começando a sentir que preciso de um advogado presente quando converso com Claude",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
 }
 },
 "agenda": {
@@ -18743,7 +18773,10 @@
 "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"": "Engenheiro Anthropic: “Claude deveria ter permissão para matar em algumas circunstâncias”",
 "Anthropic trying to hide submissions on HN wrt kill authority for Claude": "Anthropic tentando esconder submissões sobre HN wrt kill autoridade para Claude",
 "Time to DeClaude": "Hora de DeClaude",
-"Check if Claude Desktop's hidden device check ran on your computer": "Verifique se a verificação de dispositivo oculto do Claude Desktop foi executada no seu computador"
+"Check if Claude Desktop's hidden device check ran on your computer": "Verifique se a verificação de dispositivo oculto do Claude Desktop foi executada no seu computador",
+"Removing a fraud prevention test from Claude": "Removendo um teste de prevenção de fraude de Claude",
+"Anthropic removes Claude feature that silently scanned your devices": "Anthropic remove o recurso Claude que escaneava silenciosamente seus dispositivos",
+"I'm starting to feel like I need a lawyer present when talking to Claude": "Estou começando a sentir que preciso de um advogado presente quando converso com Claude"
 },
 "lembrados": [],
 "dica_dia": "2026-12-29"
