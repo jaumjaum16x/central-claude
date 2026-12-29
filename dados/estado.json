@@ -17319,10 +17319,10 @@
 "topicos": [],
 "info": "966 pontos e 271 comentario(s) no Hacker News",
 "visto": 1798442233.1025925,
-"titulo_pt": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+"titulo_pt": "Engenheiro Anthropic confirma colocação de trojan no Claude Desktop",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "hn:51079241": {
 "k": "hn:51079241",
@@ -17334,10 +17334,10 @@
 "topicos": [],
 "info": "559 pontos e 406 comentario(s) no Hacker News",
 "visto": 1798485750.0611594,
-"titulo_pt": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+"titulo_pt": "Engenheiro Anthropic: “Claude deveria ter permissão para matar em algumas circunstâncias”",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
 },
 "hn:51080871": {
 "k": "hn:51080871",
@@ -17349,10 +17349,40 @@
 "topicos": [],
 "info": "326 pontos e 104 comentario(s) no Hacker News",
 "visto": 1798485750.0611594,
-"titulo_pt": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+"titulo_pt": "Anthropic tentando esconder submissões sobre HN wrt kill autoridade para Claude",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
+},
+"hn:51093837": {
+"k": "hn:51093837",
+"cat": "comunidade",
+"titulo": "Time to DeClaude",
+"url": "https://de-claude.net/",
+"ts": 1798490167,
+"resumo": "",
+"topicos": [],
+"info": "1331 pontos e 292 comentario(s) no Hacker News",
+"visto": 1798513816.8424978,
+"titulo_pt": "Hora de DeClaude",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
+},
+"hn:51093851": {
+"k": "hn:51093851",
+"cat": "comunidade",
+"titulo": "Check if Claude Desktop's hidden device check ran on your computer",
+"url": "https://github.com/LayoutXML/Umber-Finch-check",
+"ts": 1798490216,
+"resumo": "",
+"topicos": [],
+"info": "742 pontos e 264 comentario(s) no Hacker News",
+"visto": 1798513816.8424978,
+"titulo_pt": "Verifique se a verificação de dispositivo oculto do Claude Desktop foi executada no seu computador",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
 }
 },
 "agenda": {
@@ -18693,7 +18723,12 @@
 "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.": "Nossos engenheiros têm trabalhado com matemáticos para formalizar o estado atual da topologia quântica em Lean. Em um post convidado, o topologista quântico David Jordan discute a construção desta biblioteca e como ele espera que ela possa ajudar os matemáticos.",
 "Claude Code v2.1.358": "Claude Code v2.1.358",
 "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing": "Windows: modo automático aprimorado para verificar um rm no Git Bash cujo destino não está escrito, como cd out && rm -rf *, em vez de perguntar ou recusar",
-"Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?": "Pergunte a HN: O Anthropic usa rastreamentos de Claude desativados para construir ambientes RL?"
+"Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?": "Pergunte a HN: O Anthropic usa rastreamentos de Claude desativados para construir ambientes RL?",
+"Anthropic engineer confirms putting a trojan in Claude Desktop": "Engenheiro Anthropic confirma colocação de trojan no Claude Desktop",
+"Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"": "Engenheiro Anthropic: “Claude deveria ter permissão para matar em algumas circunstâncias”",
+"Anthropic trying to hide submissions on HN wrt kill authority for Claude": "Anthropic tentando esconder submissões sobre HN wrt kill autoridade para Claude",
+"Time to DeClaude": "Hora de DeClaude",
+"Check if Claude Desktop's hidden device check ran on your computer": "Verifique se a verificação de dispositivo oculto do Claude Desktop foi executada no seu computador"
 },
 "lembrados": [],
 "dica_dia": "2026-12-28"
