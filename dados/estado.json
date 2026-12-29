@@ -17383,6 +17383,21 @@
 "resumo_pt": "",
 "topicos_pt": [],
 "pt": true
+},
+"hn:51097445": {
+"k": "hn:51097445",
+"cat": "comunidade",
+"titulo": "Removing a fraud prevention test from Claude",
+"url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+"ts": 1798507133,
+"resumo": "",
+"topicos": [],
+"info": "814 pontos e 583 comentario(s) no Hacker News",
+"visto": 1798549104.6136177,
+"titulo_pt": "Removing a fraud prevention test from Claude",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": false
 }
 },
 "agenda": {
@@ -18731,5 +18746,5 @@
 "Check if Claude Desktop's hidden device check ran on your computer": "Verifique se a verificação de dispositivo oculto do Claude Desktop foi executada no seu computador"
 },
 "lembrados": [],
-"dica_dia": "2026-12-28"
+"dica_dia": "2026-12-29"
 }
