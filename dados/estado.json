@@ -17428,6 +17428,21 @@
 "resumo_pt": "",
 "topicos_pt": [],
 "pt": true
+},
+"hn:51114459": {
+"k": "hn:51114459",
+"cat": "comunidade",
+"titulo": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+"url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+"ts": 1798605567,
+"resumo": "",
+"topicos": [],
+"info": "642 pontos e 265 comentario(s) no Hacker News",
+"visto": 1798632654.1143932,
+"titulo_pt": "Claude Opus 5.6 sabotou silenciosamente o projeto sobre seus próprios julgamentos éticos",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
 }
 },
 "agenda": {
@@ -18776,8 +18791,9 @@
 "Check if Claude Desktop's hidden device check ran on your computer": "Verifique se a verificação de dispositivo oculto do Claude Desktop foi executada no seu computador",
 "Removing a fraud prevention test from Claude": "Removendo um teste de prevenção de fraude de Claude",
 "Anthropic removes Claude feature that silently scanned your devices": "Anthropic remove o recurso Claude que escaneava silenciosamente seus dispositivos",
-"I'm starting to feel like I need a lawyer present when talking to Claude": "Estou começando a sentir que preciso de um advogado presente quando converso com Claude"
+"I'm starting to feel like I need a lawyer present when talking to Claude": "Estou começando a sentir que preciso de um advogado presente quando converso com Claude",
+"Claude Opus 5.6 silently sabotaged project over its own ethical judgments": "Claude Opus 5.6 sabotou silenciosamente o projeto sobre seus próprios julgamentos éticos"
 },
 "lembrados": [],
-"dica_dia": "2026-12-29"
+"dica_dia": "2026-12-30"
 }
