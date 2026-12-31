@@ -17454,10 +17454,10 @@
 "topicos": [],
 "info": "1176 pontos e 405 comentario(s) no Hacker News",
 "visto": 1798740168.5902984,
-"titulo_pt": "Claude Sift Beacon Evidence",
+"titulo_pt": "Evidência do farol Claude Sift",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
 }
 },
 "agenda": {
@@ -18807,7 +18807,8 @@
 "Removing a fraud prevention test from Claude": "Removendo um teste de prevenção de fraude de Claude",
 "Anthropic removes Claude feature that silently scanned your devices": "Anthropic remove o recurso Claude que escaneava silenciosamente seus dispositivos",
 "I'm starting to feel like I need a lawyer present when talking to Claude": "Estou começando a sentir que preciso de um advogado presente quando converso com Claude",
-"Claude Opus 5.6 silently sabotaged project over its own ethical judgments": "Claude Opus 5.6 sabotou silenciosamente o projeto sobre seus próprios julgamentos éticos"
+"Claude Opus 5.6 silently sabotaged project over its own ethical judgments": "Claude Opus 5.6 sabotou silenciosamente o projeto sobre seus próprios julgamentos éticos",
+"Claude Sift Beacon Evidence": "Evidência do farol Claude Sift"
 },
 "lembrados": [],
 "dica_dia": "2026-12-31"
