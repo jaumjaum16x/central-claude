@@ -17443,6 +17443,21 @@
 "resumo_pt": "",
 "topicos_pt": [],
 "pt": true
+},
+"hn:51130170": {
+"k": "hn:51130170",
+"cat": "comunidade",
+"titulo": "Claude Sift Beacon Evidence",
+"url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+"ts": 1798707046,
+"resumo": "",
+"topicos": [],
+"info": "1176 pontos e 405 comentario(s) no Hacker News",
+"visto": 1798740168.5902984,
+"titulo_pt": "Claude Sift Beacon Evidence",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": false
 }
 },
 "agenda": {
@@ -18795,5 +18810,5 @@
 "Claude Opus 5.6 silently sabotaged project over its own ethical judgments": "Claude Opus 5.6 sabotou silenciosamente o projeto sobre seus próprios julgamentos éticos"
 },
 "lembrados": [],
-"dica_dia": "2026-12-30"
+"dica_dia": "2026-12-31"
 }
