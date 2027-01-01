@@ -17458,6 +17458,21 @@
 "resumo_pt": "",
 "topicos_pt": [],
 "pt": true
+},
+"hn:51139409": {
+"k": "hn:51139409",
+"cat": "comunidade",
+"titulo": "Ask HN: Good alternatives to Claude?",
+"url": "https://news.ycombinator.com/item?id=51139409",
+"ts": 1798754700,
+"resumo": "",
+"topicos": [],
+"info": "499 pontos e 309 comentario(s) no Hacker News",
+"visto": 1798822374.8205643,
+"titulo_pt": "Ask HN: Good alternatives to Claude?",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": false
 }
 },
 "agenda": {
@@ -18811,5 +18826,5 @@
 "Claude Sift Beacon Evidence": "Evidência do farol Claude Sift"
 },
 "lembrados": [],
-"dica_dia": "2026-12-31"
+"dica_dia": "2027-01-01"
 }
