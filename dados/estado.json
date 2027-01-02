@@ -17469,10 +17469,25 @@
 "topicos": [],
 "info": "499 pontos e 309 comentario(s) no Hacker News",
 "visto": 1798822374.8205643,
-"titulo_pt": "Ask HN: Good alternatives to Claude?",
+"titulo_pt": "Pergunte a HN: Boas alternativas para Claude?",
 "resumo_pt": "",
 "topicos_pt": [],
-"pt": false
+"pt": true
+},
+"hn:51145835": {
+"k": "hn:51145835",
+"cat": "comunidade",
+"titulo": "Tell HN: You can't ever change your Anthropic email",
+"url": "https://news.ycombinator.com/item?id=51145835",
+"ts": 1798804957,
+"resumo": "",
+"topicos": [],
+"info": "412 pontos e 267 comentario(s) no Hacker News",
+"visto": 1798848003.9667923,
+"titulo_pt": "Diga ao HN: você nunca poderá alterar seu e-mail Anthropic",
+"resumo_pt": "",
+"topicos_pt": [],
+"pt": true
 }
 },
 "agenda": {
@@ -18823,7 +18838,9 @@
 "Anthropic removes Claude feature that silently scanned your devices": "Anthropic remove o recurso Claude que escaneava silenciosamente seus dispositivos",
 "I'm starting to feel like I need a lawyer present when talking to Claude": "Estou começando a sentir que preciso de um advogado presente quando converso com Claude",
 "Claude Opus 5.6 silently sabotaged project over its own ethical judgments": "Claude Opus 5.6 sabotou silenciosamente o projeto sobre seus próprios julgamentos éticos",
-"Claude Sift Beacon Evidence": "Evidência do farol Claude Sift"
+"Claude Sift Beacon Evidence": "Evidência do farol Claude Sift",
+"Ask HN: Good alternatives to Claude?": "Pergunte a HN: Boas alternativas para Claude?",
+"Tell HN: You can't ever change your Anthropic email": "Diga ao HN: você nunca poderá alterar seu e-mail Anthropic"
 },
 "lembrados": [],
 "dica_dia": "2027-01-01"
